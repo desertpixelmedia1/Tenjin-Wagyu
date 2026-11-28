@@ -1,0 +1,2032 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tenjin Wagyu — Premium Wagyu Burgers in Fukuoka</title>
+<meta name="description" content="Tenjin Wagyu — 100% halal premium Wagyu burgers in Tenjin, Fukuoka. Dine in, order on Uber Eats, get directions or call to reserve.">
+<meta name="theme-color" content="#D00201">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Tenjin Wagyu — A good burger. A better experience.">
+<meta property="og:description" content="Premium 100% halal Wagyu burgers in Tenjin, Fukuoka, Japan.">
+<meta property="og:image" content="https://i.ibb.co/84Kf0PZS/cover-photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://i.ibb.co/fVcD0vF9/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://i.ibb.co">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link rel="preload" as="image" href="https://i.ibb.co/84Kf0PZS/cover-photo.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   TENJIN WAGYU
+   Brand colours extracted from the official logo:
+   red #D00201 · yellow #FDDB03 · amber #FDA602 · white #FDFDFD
+   ========================================================== */
+:root{
+  --red:#D00201;
+  --red-deep:#A50101;
+  --yellow:#FDDB03;
+  --amber:#FDA602;
+  --ink:#1A1512;
+  --ink-2:#5A5049;
+  --line:#EAE3DA;
+  --paper:#FFFFFF;
+  --cream:#FBF7F1;
+  --dark:#141110;
+  --ue:#06C167;
+  --radius:4px;
+  --nav-h:72px;
+  --container:1180px;
+  --pad:clamp(20px,5vw,40px);
+  --section-y:clamp(64px,9vw,116px);
+  --font:'Noto Sans','Noto Sans JP',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-jp:'Noto Sans JP','Noto Sans',system-ui,sans-serif;
+  --font-ar:'Noto Sans Arabic','Noto Sans',system-ui,sans-serif;
+  --shadow:0 18px 50px -22px rgba(26,21,18,.35);
+  --shadow-sm:0 8px 26px -16px rgba(26,21,18,.4);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:16px;
+  line-height:1.65;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+html[lang="ja"] body{font-family:var(--font-jp)}
+html[lang="ar"] body{font-family:var(--font-ar)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.08;letter-spacing:-.02em;font-weight:800}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--pad)}
+.section{padding-block:var(--section-y);position:relative}
+.section--cream{background:var(--cream)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{
+  position:absolute;inset-inline-start:16px;top:-70px;z-index:200;
+  background:var(--red);color:#fff;padding:12px 20px;border-radius:0 0 var(--radius) var(--radius);
+  font-weight:700;font-size:14px;transition:top .2s ease;
+}
+.skip:focus{top:0}
+
+/* ---------- typography helpers ---------- */
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--red);margin-bottom:18px;
+}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red);flex:none}
+.kicker--light{color:var(--yellow)}
+.kicker--light::before{background:var(--yellow)}
+.sec-title{
+  font-size:clamp(30px,5.4vw,58px);
+  font-weight:900;letter-spacing:-.03em;text-transform:uppercase;
+  text-wrap:balance;
+}
+.sec-sub{
+  margin-top:16px;font-size:clamp(16px,2vw,20px);
+  color:var(--ink-2);font-weight:500;
+}
+.sec-copy{margin-top:14px;max-width:60ch;color:var(--ink-2);font-size:16.5px}
+.sec-head{max-width:760px}
+.sec-head--center{margin-inline:auto;text-align:center}
+.sec-head--center .kicker{justify-content:center}
+.sec-head--center .kicker::before{display:none}
+.sec-head--center .sec-copy{margin-inline:auto}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 30px;border-radius:999px;
+  font-size:13.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  line-height:1;white-space:nowrap;
+  transition:transform .18s ease,background-color .18s ease,color .18s ease,box-shadow .18s ease,border-color .18s ease;
+  border:2px solid transparent;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn--red{background:var(--red);color:#fff;box-shadow:0 12px 26px -14px rgba(208,2,1,.85)}
+.btn--red:hover{background:var(--red-deep)}
+.btn--yellow{background:var(--yellow);color:var(--red-deep);box-shadow:0 12px 26px -14px rgba(253,219,3,.9)}
+.btn--yellow:hover{background:#F5C400}
+.btn--ghost{border-color:rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn--ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+.btn--outline{border-color:var(--ink);color:var(--ink)}
+.btn--outline:hover{background:var(--ink);color:#fff}
+.btn--white{background:#fff;color:var(--red)}
+.btn--white:hover{background:var(--yellow);color:var(--red-deep)}
+.btn--ue{background:var(--ue);color:#062B17;box-shadow:0 12px 26px -14px rgba(6,193,103,.9)}
+.btn--ue:hover{background:#05A85A;color:#fff}
+.btn--sm{padding:12px 22px;font-size:12.5px}
+.btn__ico{width:16px;height:16px;flex:none}
+
+/* ---------- badges ---------- */
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--yellow);color:var(--red-deep);
+  padding:9px 18px;border-radius:999px;
+  font-size:12.5px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.6);
+  line-height:1;
+}
+.badge svg{width:14px;height:14px;flex:none}
+.badge--red{background:var(--red);color:#fff}
+.badge--outline{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+
+/* ---------- navigation ---------- */
+.nav{
+  position:fixed;inset-inline:0;top:0;z-index:100;
+  transition:background-color .3s ease,box-shadow .3s ease,border-color .3s ease;
+  border-bottom:1px solid transparent;
+}
+.nav__inner{
+  display:flex;align-items:center;gap:clamp(12px,2vw,26px);
+  height:var(--nav-h);
+}
+.nav__logo{display:flex;align-items:center;flex:none;position:relative}
+.nav__logo img{height:46px;width:auto;transition:height .3s ease}
+.nav__logo .logo-fallback{
+  display:none;font-weight:900;letter-spacing:-.02em;font-size:17px;
+  color:var(--red);text-transform:uppercase;line-height:1.05;
+}
+.nav__logo.img-failed img{display:none}
+.nav__logo.img-failed .logo-fallback{display:block}
+.nav__links{display:flex;align-items:center;gap:clamp(4px,1.4vw,20px);margin-inline-start:auto}
+.nav__link{
+  position:relative;padding:9px 2px;font-size:13.5px;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92;
+  transition:opacity .2s ease,color .2s ease;
+}
+.nav__link::after{
+  content:"";position:absolute;inset-inline:0;bottom:2px;height:2px;
+  background:var(--yellow);transform:scaleX(0);transform-origin:left;
+  transition:transform .25s ease;
+}
+.nav__link:hover{opacity:1}
+.nav__link:hover::after,.nav__link.is-active::after{transform:scaleX(1)}
+.nav__actions{display:flex;align-items:center;gap:12px;flex:none}
+.nav__halal{padding:7px 14px;font-size:11px;letter-spacing:.1em}
+
+/* language switcher */
+.lang{display:flex;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px;backdrop-filter:blur(6px)}
+.lang button{
+  padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;
+  color:#fff;opacity:.8;transition:background-color .2s ease,color .2s ease,opacity .2s ease;line-height:1;
+}
+.lang button:hover{opacity:1}
+.lang button[aria-pressed="true"]{background:var(--yellow);color:var(--red-deep);opacity:1}
+
+/* scrolled state */
+.nav.is-scrolled{background:rgba(255,255,255,.96);backdrop-filter:blur(14px);box-shadow:0 10px 30px -22px rgba(0,0,0,.5);border-bottom-color:var(--line)}
+.nav.is-scrolled .nav__link{color:var(--ink);opacity:.78}
+.nav.is-scrolled .nav__link:hover,.nav.is-scrolled .nav__link.is-active{opacity:1;color:var(--red)}
+.nav.is-scrolled .lang{background:var(--cream);border-color:var(--line)}
+.nav.is-scrolled .lang button{color:var(--ink-2)}
+.nav.is-scrolled .lang button[aria-pressed="true"]{background:var(--red);color:#fff}
+.nav.is-scrolled .nav__logo img{height:42px}
+
+/* burger */
+.burger{
+  display:none;width:44px;height:44px;border-radius:999px;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+}
+.nav.is-scrolled .burger{background:var(--cream);border-color:var(--line)}
+.burger span{display:block;width:18px;height:2px;background:#fff;border-radius:2px;transition:transform .28s ease,opacity .2s ease}
+.nav.is-scrolled .burger span{background:var(--ink)}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.burger[aria-expanded="true"] span{background:var(--ink)}
+
+/* mobile panel */
+.mobile{
+  position:fixed;inset:0;z-index:99;background:var(--paper);
+  padding:calc(var(--nav-h) + 24px) var(--pad) 40px;
+  display:flex;flex-direction:column;gap:8px;
+  opacity:0;visibility:hidden;transform:translateY(-12px);
+  transition:opacity .3s ease,transform .3s ease,visibility .3s;
+  overflow-y:auto;
+}
+.mobile.is-open{opacity:1;visibility:visible;transform:translateY(0)}
+.mobile a.mlink{
+  padding:16px 4px;font-size:24px;font-weight:800;letter-spacing:-.01em;
+  text-transform:uppercase;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  transition:color .2s ease,padding-inline-start .2s ease;
+}
+.mobile a.mlink:hover{color:var(--red);padding-inline-start:8px}
+.mobile a.mlink span.mnum{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.1em}
+.mobile__cta{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.mobile__cta .btn{width:100%}
+.mobile__foot{margin-top:auto;padding-top:28px;font-size:13px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.mobile__foot a{font-weight:700;color:var(--red)}
+</style>
+<style>
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;
+  padding-block:calc(var(--nav-h) + 18px) 64px;
+  background:linear-gradient(140deg,#7d0101 0%,#D00201 45%,#FDA602 100%);
+  overflow:hidden;isolation:isolate;
+}
+.hero__media{position:absolute;inset:0;z-index:-2}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.hero__scrim{
+  position:absolute;inset:0;z-index:1;
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 54%,rgba(6,5,4,.48) 0%,rgba(6,5,4,.26) 54%,rgba(6,5,4,.06) 80%),
+    linear-gradient(to bottom,rgba(6,5,4,.86) 0%,rgba(6,5,4,.54) 34%,rgba(6,5,4,.64) 70%,rgba(6,5,4,.93) 100%),
+    linear-gradient(to right,rgba(6,5,4,.56) 0%,rgba(6,5,4,.26) 60%,rgba(6,5,4,.42) 100%);
+}
+html[dir="rtl"] .hero__scrim{
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 54%,rgba(6,5,4,.48) 0%,rgba(6,5,4,.26) 54%,rgba(6,5,4,.06) 80%),
+    linear-gradient(to bottom,rgba(6,5,4,.86) 0%,rgba(6,5,4,.54) 34%,rgba(6,5,4,.64) 70%,rgba(6,5,4,.93) 100%),
+    linear-gradient(to left,rgba(6,5,4,.56) 0%,rgba(6,5,4,.26) 60%,rgba(6,5,4,.42) 100%);
+}
+.hero__inner{width:100%;max-width:920px;margin-inline:auto;text-align:center;color:#fff}
+.hero__logo{
+  width:clamp(108px,min(17vw,19vh),184px);height:auto;margin-inline:auto;
+  filter:drop-shadow(0 16px 34px rgba(0,0,0,.5));
+}
+.hero__logo-wrap{position:relative;display:inline-block}
+.hero__badge{position:absolute;inset-inline-end:-14px;bottom:-10px;transform:rotate(-4deg)}
+html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
+.hero__title{
+  margin-top:clamp(18px,3vh,34px);font-size:clamp(34px,min(7.2vw,9.4vh),86px);font-weight:900;
+  letter-spacing:-.035em;text-transform:uppercase;line-height:1.02;
+  text-shadow:0 10px 40px rgba(0,0,0,.55);
+}
+.hero__title span{display:block}
+.hero__title span:last-child{color:var(--yellow)}
+.hero__sub{
+  margin-top:clamp(14px,2.4vh,22px);font-size:clamp(16px,min(2.3vw,2.9vh),23px);font-weight:600;
+  color:rgba(255,255,255,.97);text-wrap:balance;
+}
+.hero__support{
+  margin-top:clamp(8px,1.4vh,12px);font-size:clamp(14.5px,1.7vw,17px);
+  color:rgba(255,255,255,.82);font-weight:400;
+}
+.hero__cta{margin-top:clamp(22px,3.6vh,36px);display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.hero__meta{
+  margin-top:clamp(18px,3.2vh,34px);display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;
+  font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(255,255,255,.76);
+}
+.hero__meta span{display:inline-flex;align-items:center;gap:8px}
+.hero__meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--yellow)}
+.hero__scroll{
+  position:absolute;inset-inline-start:50%;bottom:22px;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:7px;
+  color:rgba(255,255,255,.7);font-size:10.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;
+  transition:color .2s ease;
+}
+.hero__scroll:hover{color:var(--yellow)}
+.hero__scroll i{display:block;width:1px;height:34px;background:linear-gradient(to bottom,rgba(255,255,255,.7),transparent);animation:scrollpulse 2.2s ease-in-out infinite}
+@keyframes scrollpulse{0%,100%{opacity:.35;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+.img-failed{opacity:0!important}
+
+/* ---------- menu ---------- */
+.menu__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px}
+.menu__frame{
+  margin-top:44px;position:relative;border:1px solid var(--line);border-radius:10px;
+  overflow:hidden;background:var(--cream);box-shadow:var(--shadow);
+}
+.menu__bar{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding:14px 18px;background:var(--paper);border-bottom:1px solid var(--line);
+}
+.menu__bar-l{display:flex;align-items:center;gap:11px;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.menu__dots{display:flex;gap:6px}
+.menu__dots i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
+.menu__dots i:first-child{background:var(--red)}
+.menu__dots i:nth-child(2){background:var(--yellow)}
+.menu__dots i:nth-child(3){background:var(--amber)}
+.menu__frame iframe{display:block;width:100%;height:clamp(430px,72vh,780px);border:0;background:var(--cream)}
+.menu__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px}
+.menu__note{font-size:13.5px;color:var(--ink-2);max-width:52ch}
+.menu__fallback{
+  display:none;padding:34px 22px;text-align:center;background:var(--cream);
+  border:1px dashed var(--line);border-radius:8px;margin-top:20px;
+}
+.menu__fallback.is-shown{display:block}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,64px);align-items:center}
+.about__media{position:relative}
+.about__img{
+  width:100%;aspect-ratio:4/3.9;object-fit:cover;object-position:38% 62%;
+  border-radius:8px;box-shadow:var(--shadow);background:linear-gradient(150deg,#D00201,#FDA602);
+}
+.about__stamp{
+  position:absolute;inset-inline-end:-18px;bottom:-18px;
+  background:var(--red);color:#fff;border-radius:8px;padding:18px 22px;
+  box-shadow:var(--shadow);max-width:230px;
+}
+.about__stamp b{display:block;font-size:clamp(26px,3vw,34px);font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--yellow)}
+.about__stamp small{display:block;margin-top:7px;font-size:11.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;opacity:.92;line-height:1.5}
+.about__body p{margin-top:18px;color:var(--ink-2);font-size:17px;line-height:1.75}
+.about__body p:first-child{color:var(--ink);font-size:clamp(18px,2.2vw,21px);font-weight:600;line-height:1.6}
+.about__list{margin-top:30px;display:grid;gap:14px}
+.about__list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--ink-2)}
+.about__list li::before{
+  content:"";flex:none;width:22px;height:22px;border-radius:50%;margin-top:2px;
+  background:var(--yellow);
+  -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='black' d='M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z'/></svg>") center/13px no-repeat, linear-gradient(#000,#000);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='black' d='M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z'/></svg>") center/13px no-repeat;
+}
+
+/* ---------- halal ---------- */
+.halal{background:var(--red);color:#fff;overflow:hidden;position:relative}
+.halal::after{
+  content:"";position:absolute;inset-inline-end:-90px;top:-90px;
+  width:340px;height:340px;border-radius:50%;
+  border:44px solid rgba(255,255,255,.06);pointer-events:none;
+}
+.halal__grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,70px);align-items:center;position:relative;z-index:1}
+.seal{
+  width:clamp(190px,24vw,258px);aspect-ratio:1;border-radius:50%;
+  background:var(--yellow);color:var(--red-deep);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;flex:none;position:relative;
+  box-shadow:0 26px 60px -28px rgba(0,0,0,.7);
+}
+.seal::before{content:"";position:absolute;inset:11px;border:2.5px solid var(--red);border-radius:50%;opacity:.85}
+.seal b{font-size:clamp(46px,7vw,66px);font-weight:900;line-height:.9;letter-spacing:-.05em}
+.seal span{font-size:clamp(17px,2.4vw,23px);font-weight:900;letter-spacing:.24em;text-transform:uppercase;margin-top:8px}
+.seal svg{width:26px;height:26px;margin-top:12px;opacity:.9}
+.halal__title{font-size:clamp(30px,5.2vw,56px);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1.05}
+.halal__sub{margin-top:18px;font-size:clamp(17px,2.2vw,22px);font-weight:700;color:var(--yellow)}
+.halal__copy{margin-top:14px;max-width:58ch;color:rgba(255,255,255,.88);font-size:16.5px;line-height:1.75}
+.halal__tags{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.halal__tags span{
+  border:1.5px solid rgba(255,255,255,.42);border-radius:999px;
+  padding:8px 17px;font-size:12px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;
+}
+</style>
+<style>
+/* ---------- reviews ---------- */
+.rev__top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px}
+.gscore{
+  display:flex;align-items:center;gap:16px;background:var(--paper);
+  border:1px solid var(--line);border-radius:12px;padding:16px 22px;box-shadow:var(--shadow-sm);
+}
+.gscore__num{font-size:38px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.gscore__meta{display:flex;flex-direction:column;gap:3px}
+.stars{display:flex;gap:2px}
+.stars svg{width:15px;height:15px}
+.gscore__label{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);display:flex;align-items:center;gap:7px}
+.carousel{margin-top:40px;position:relative}
+.carousel__track{
+  display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;
+  padding-bottom:10px;scrollbar-width:none;-ms-overflow-style:none;
+  scroll-padding-inline-start:2px;
+}
+.carousel__track::-webkit-scrollbar{display:none}
+.rcard{
+  flex:0 0 min(400px,84vw);scroll-snap-align:start;
+  background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:26px;display:flex;flex-direction:column;gap:16px;
+  box-shadow:var(--shadow-sm);transition:box-shadow .25s ease,transform .25s ease;
+}
+.rcard:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.rcard__head{display:flex;align-items:center;gap:13px}
+.rcard__ava{
+  width:48px;height:48px;border-radius:50%;flex:none;object-fit:cover;
+  background:linear-gradient(140deg,var(--red),var(--amber));
+}
+.rcard__ava-fb{
+  width:48px;height:48px;border-radius:50%;flex:none;display:none;
+  align-items:center;justify-content:center;background:linear-gradient(140deg,var(--red),var(--amber));
+  color:#fff;font-weight:900;font-size:19px;
+}
+.rcard__who{min-width:0;display:flex;flex-direction:column;gap:3px}
+.rcard__name{display:block;font-weight:800;font-size:15.5px;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rcard__time{display:block;font-size:12.5px;color:var(--ink-2);font-weight:600}
+.rcard__g{margin-inline-start:auto;flex:none;opacity:.9}
+.rcard__stars{display:flex;align-items:center;gap:10px}
+.rcard__stars .stars svg{width:16px;height:16px}
+.rcard__score{font-size:13px;font-weight:800;color:var(--ink-2)}
+.rcard__text{font-size:15px;line-height:1.72;color:var(--ink-2);white-space:pre-line;flex:1}
+.carousel__nav{display:flex;gap:10px;justify-content:flex-end;margin-top:22px}
+.cbtn{
+  width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);
+  display:flex;align-items:center;justify-content:center;background:var(--paper);
+  transition:background-color .2s ease,border-color .2s ease,color .2s ease,opacity .2s ease;
+}
+.cbtn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.cbtn[disabled]{opacity:.35;pointer-events:none}
+.cbtn svg{width:17px;height:17px}
+.rev__cta{margin-top:30px;display:flex;justify-content:center}
+
+/* ---------- location ---------- */
+.loc{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(30px,5vw,58px);align-items:center}
+.loc__map{
+  border-radius:12px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:var(--cream);min-height:400px;position:relative;
+}
+.loc__map iframe{display:block;width:100%;height:clamp(400px,58vh,540px);border:0}
+.loc__addr{
+  margin-top:28px;display:flex;gap:14px;align-items:flex-start;
+  padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:10px;
+}
+.loc__addr svg{width:20px;height:20px;flex:none;color:var(--red);margin-top:2px}
+.loc__addr b{display:block;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--red);margin-bottom:5px}
+.loc__addr p{font-size:15.5px;color:var(--ink);line-height:1.6;font-weight:500}
+.loc__cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---------- hours ---------- */
+.hours{margin-top:42px;border-top:1px solid var(--line)}
+.hours__row{
+  display:grid;grid-template-columns:1fr auto;gap:14px 26px;align-items:center;
+  padding:17px 4px;border-bottom:1px solid var(--line);
+  transition:background-color .2s ease;
+}
+.hours__row:hover{background:var(--cream)}
+.hours__day{font-weight:800;font-size:16.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:13px}
+.hours__day i{
+  width:8px;height:8px;border-radius:50%;background:var(--line);flex:none;transition:background-color .2s ease;
+}
+.hours__row:hover .hours__day i{background:var(--red)}
+.hours__times{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.hours__times span{
+  background:var(--cream);border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.hours__row:hover .hours__times span{background:var(--paper)}
+.hours__note{margin-top:22px;font-size:14px;color:var(--ink-2);display:flex;gap:10px;align-items:flex-start}
+.hours__note svg{width:17px;height:17px;flex:none;color:var(--red);margin-top:2px}
+
+/* ---------- reservation ---------- */
+.res{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.res::before,.res::after{
+  content:"";position:absolute;border-radius:50%;border:40px solid rgba(255,255,255,.055);pointer-events:none;
+}
+.res::before{width:300px;height:300px;inset-inline-start:-110px;bottom:-130px}
+.res::after{width:230px;height:230px;inset-inline-end:-80px;top:-90px}
+.res__inner{position:relative;z-index:1;max-width:760px;margin-inline:auto}
+.res__phone{
+  display:inline-block;margin-top:30px;font-size:clamp(30px,6vw,58px);font-weight:900;
+  letter-spacing:-.035em;color:var(--yellow);line-height:1;font-variant-numeric:tabular-nums;
+  transition:opacity .2s ease;
+}
+.res__phone:hover{opacity:.85}
+.res__cta{margin-top:32px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.res__hint{margin-top:20px;font-size:14px;color:rgba(255,255,255,.8)}
+
+/* ---------- uber eats ---------- */
+.ue{background:var(--dark);color:#fff}
+.ue__grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,5vw,60px);align-items:center}
+.ue__logo{
+  display:block;border-radius:22px;overflow:hidden;flex:none;
+  box-shadow:0 24px 54px -26px rgba(6,193,103,.85);
+  transition:transform .25s ease;line-height:0;
+}
+.ue__logo:hover{transform:translateY(-4px) scale(1.02)}
+.ue__logo img{width:clamp(150px,17vw,196px);height:auto}
+.ue__title{font-size:clamp(28px,4.6vw,50px);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1.06}
+.ue__copy{margin-top:18px;color:rgba(255,255,255,.76);font-size:17px;line-height:1.7;max-width:52ch}
+.ue__copy b{color:#fff;font-weight:700}
+.ue__cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.ue__note{font-size:13px;color:rgba(255,255,255,.5);font-weight:600;letter-spacing:.05em}
+
+/* ---------- payments ---------- */
+.pay__grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(16px,2vw,24px);margin-top:clamp(34px,5vw,54px);
+}
+.pay__card{
+  background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:clamp(20px,2.6vw,28px);box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;gap:16px;
+}
+.pay__card--off{background:#F5F2EC;border-style:dashed;box-shadow:none}
+.pay__head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.pay__ico{
+  width:46px;height:46px;border-radius:11px;flex:none;
+  background:var(--red);color:#fff;display:grid;place-items:center;
+}
+.pay__ico svg{width:24px;height:24px}
+.pay__card--off .pay__ico{background:#C6BEB3}
+.pay__status{
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  padding:7px 13px;border-radius:999px;line-height:1;
+  font-size:11px;font-weight:900;letter-spacing:.11em;text-transform:uppercase;
+}
+.pay__status svg{width:13px;height:13px;flex:none}
+.pay__status--yes{background:var(--yellow);color:var(--red-deep)}
+.pay__status--no{background:#E4DED4;color:#79706A}
+.pay__name{font-size:clamp(17px,2vw,20px);font-weight:900;letter-spacing:-.01em}
+.pay__meta{font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+.pay__logos{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto}
+.plogo{
+  background:#fff;border:1px solid var(--line);border-radius:9px;
+  min-width:74px;height:50px;padding:0 12px;display:grid;place-items:center;
+}
+.pay__card--off .plogo{background:#FBF9F6;border-style:dashed}
+.plogo img{display:block;object-fit:contain}
+.lg-w{height:21px;width:auto;max-width:72px}
+.lg-tall{height:30px;width:auto;max-width:78px}
+.lg-wide{height:26px;width:auto;max-width:92px}
+.lg-m{height:32px;width:auto;max-width:44px}
+.plogo--na{color:#B3AAA0}
+.plogo--na svg{width:30px;height:30px}
+.pay__note{
+  margin:clamp(22px,3vw,30px) auto 0;display:flex;gap:10px;align-items:flex-start;
+  max-width:66ch;font-size:14.5px;color:var(--ink-2);
+}
+.pay__note svg{width:17px;height:17px;flex:none;margin-top:3px;color:var(--red)}
+
+/* ---------- footer share ---------- */
+.foot__share{margin-top:30px}
+.share{display:flex;gap:10px}
+.share__btn{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  color:#fff;transition:background-color .2s ease,transform .2s ease,border-color .2s ease;
+}
+.share__btn svg{width:18px;height:18px}
+.share__btn:hover{transform:translateY(-2px)}
+.share__btn--fb:hover{background:#1877F2;border-color:#1877F2}
+.share__btn--x:hover{background:#000;border-color:rgba(255,255,255,.5)}
+
+/* ---------- footer ---------- */
+.foot{background:var(--dark);color:rgba(255,255,255,.72);border-top:1px solid rgba(255,255,255,.1);padding-block:clamp(50px,7vw,76px) 34px}
+.foot__grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:clamp(30px,5vw,56px)}
+.foot__brand img{width:132px;height:auto;margin-bottom:20px}
+.foot__name{font-size:clamp(24px,3vw,32px);font-weight:900;letter-spacing:-.03em;text-transform:uppercase;color:#fff;line-height:1.1}
+.foot__tag{margin-top:12px;font-size:15.5px;color:rgba(255,255,255,.66);max-width:34ch}
+.foot__loc{margin-top:16px;display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;color:var(--yellow);letter-spacing:.05em}
+.foot__loc svg{width:16px;height:16px}
+.foot h4{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);margin-bottom:18px}
+.foot__list{display:flex;flex-direction:column;gap:11px}
+.foot__list a{font-size:15px;font-weight:600;color:rgba(255,255,255,.74);transition:color .2s ease,padding-inline-start .2s ease;display:inline-flex;align-items:center;gap:9px}
+.foot__list a:hover{color:var(--yellow);padding-inline-start:5px}
+.foot__list a svg{width:14px;height:14px;opacity:.7}
+.foot__phone{font-size:clamp(19px,2.4vw,24px);font-weight:900;color:#fff;letter-spacing:-.02em;display:inline-block;font-variant-numeric:tabular-nums}
+.foot__phone:hover{color:var(--yellow)}
+.foot__bottom{
+  margin-top:clamp(38px,5vw,56px);padding-top:24px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;
+  font-size:12.5px;color:rgba(255,255,255,.48);
+}
+.foot__bottom a:hover{color:var(--yellow)}
+.foot__badges{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.reveal.is-in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav__links{display:none}
+  .nav__halal{display:none}
+  .burger{display:flex}
+  .nav__actions{margin-inline-start:auto}
+}
+@media (max-width:900px){
+  .about,.loc,.ue__grid{grid-template-columns:1fr}
+  .pay__grid{grid-template-columns:1fr 1fr}
+  .about__stamp{inset-inline-end:14px;bottom:-14px}
+  .halal__grid{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .halal__copy{margin-inline:auto}
+  .halal__tags{justify-content:center}
+  .seal{width:clamp(180px,52vw,230px)}
+  .foot__grid{grid-template-columns:1fr 1fr}
+  .foot__brand{grid-column:1/-1}
+  .loc__map{order:-1}
+}
+@media (max-width:640px){
+  :root{--nav-h:64px}
+  .nav__logo img{height:40px}
+  .nav.is-scrolled .nav__logo img{height:37px}
+  .lang button{padding:6px 10px;font-size:11.5px}
+  .hero{min-height:100svh;padding-block:calc(var(--nav-h) + 14px) 56px}
+  .hero__cta{flex-direction:column;align-items:stretch}
+  .hero__cta .btn{width:100%}
+  .hero__badge{inset-inline-end:-6px;bottom:-8px;transform:rotate(-4deg) scale(.86)}
+  html[dir="rtl"] .hero__badge{transform:rotate(4deg) scale(.86)}
+  .hero__scroll{display:none}
+  .menu__foot{flex-direction:column;align-items:stretch}
+  .menu__foot .btn{width:100%}
+  .about__img{aspect-ratio:4/3.4}
+  .rcard{flex-basis:86vw;padding:22px}
+  .carousel__nav{justify-content:center}
+  .hours__row{grid-template-columns:1fr;gap:11px}
+  .hours__times{justify-content:flex-start}
+  .pay__grid{grid-template-columns:1fr}
+  .plogo{flex:1 1 calc(33.333% - 9px)}
+  .foot__grid{grid-template-columns:1fr}
+  .foot__bottom{justify-content:center;text-align:center}
+  .gscore{width:100%;justify-content:center}
+  .rev__top{flex-direction:column;align-items:stretch}
+}
+@media (max-width:400px){
+  .btn{padding:14px 22px;font-size:12.5px}
+  .seal b{font-size:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{.nav,.mobile,.hero__scroll,.carousel__nav{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<!-- ============================ NAV ============================ -->
+<header class="nav" id="nav">
+  <div class="nav__inner container">
+    <a class="nav__logo" href="#home" aria-label="Tenjin Wagyu — home" data-i18n-aria="a11y.home">
+      <img src="https://i.ibb.co/fVcD0vF9/logo.png" alt="Tenjin Wagyu Burger logo" data-img="logo" width="46" height="46">
+      <span class="logo-fallback">Tenjin<br>Wagyu</span>
+    </a>
+
+    <span class="badge nav__halal" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1.4 15.2-3.6-3.6 1.4-1.4 2.2 2.2 5-5 1.4 1.4-6.4 6.4z"/></svg>
+      <span data-i18n="badge.halal">100% HALAL</span>
+    </span>
+
+    <nav class="nav__links" aria-label="Primary" data-i18n-aria="a11y.primary">
+      <a class="nav__link" href="#home" data-nav="home" data-i18n="nav.home">Home</a>
+      <a class="nav__link" href="#menu" data-nav="menu" data-i18n="nav.menu">Menu</a>
+      <a class="nav__link" href="#about" data-nav="about" data-i18n="nav.about">About</a>
+      <a class="nav__link" href="#halal" data-nav="halal" data-i18n="nav.halal">Halal</a>
+      <a class="nav__link" href="#reviews" data-nav="reviews" data-i18n="nav.reviews">Reviews</a>
+      <a class="nav__link" href="#location" data-nav="location" data-i18n="nav.location">Location</a>
+    </nav>
+
+    <div class="nav__actions">
+      <div class="lang" role="group" aria-label="Choose language" data-i18n-aria="a11y.lang">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="ja" aria-pressed="false" lang="ja">JP</button>
+        <button type="button" data-lang="ar" aria-pressed="false" lang="ar">AR</button>
+      </div>
+
+      <a class="btn btn--red btn--sm nav__order" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" data-i18n="nav.order">Order</a>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu" data-i18n-aria="a11y.openMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= MOBILE MENU ======================= -->
+<div class="mobile" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Site menu" data-i18n-aria="a11y.mobile">
+  <a class="mlink" href="#home"><span data-i18n="nav.home">Home</span><span class="mnum">01</span></a>
+  <a class="mlink" href="#menu"><span data-i18n="nav.menu">Menu</span><span class="mnum">02</span></a>
+  <a class="mlink" href="#about"><span data-i18n="nav.about">About</span><span class="mnum">03</span></a>
+  <a class="mlink" href="#halal"><span data-i18n="nav.halal">Halal</span><span class="mnum">04</span></a>
+  <a class="mlink" href="#reviews"><span data-i18n="nav.reviews">Reviews</span><span class="mnum">05</span></a>
+  <a class="mlink" href="#location"><span data-i18n="nav.location">Location</span><span class="mnum">06</span></a>
+  <a class="mlink" href="#hours"><span data-i18n="nav.hours">Hours</span><span class="mnum">07</span></a>
+  <a class="mlink" href="#reserve"><span data-i18n="nav.reserve">Reserve</span><span class="mnum">08</span></a>
+  <a class="mlink" href="#payments"><span data-i18n="nav.payments">Payments</span><span class="mnum">09</span></a>
+
+  <div class="mobile__cta">
+    <a class="btn btn--red" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" data-i18n="nav.orderOnline">Order online</a>
+    <a class="btn btn--outline" href="tel:+81922352107" data-i18n="res.cta">Call to reserve</a>
+  </div>
+
+  <div class="mobile__foot">
+    <span class="badge" data-i18n="badge.halal">100% HALAL</span>
+    <a href="tel:+81922352107" dir="ltr">+81 92-235-2107</a>
+    <a href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer" data-i18n="nav.location">Location</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="home" aria-label="Tenjin Wagyu" data-i18n-aria="a11y.hero">
+  <div class="hero__media">
+    <img src="https://i.ibb.co/84Kf0PZS/cover-photo.jpg" alt="Wagyu burgers, fries and Japanese dishes served at Tenjin Wagyu in Fukuoka" fetchpriority="high" width="1999" height="1667" data-img="cover">
+    <div class="hero__scrim"></div>
+  </div>
+
+  <div class="hero__inner container">
+    <div class="hero__logo-wrap">
+      <img class="hero__logo" src="https://i.ibb.co/fVcD0vF9/logo.png" alt="Tenjin Wagyu Burger" width="196" height="196" data-img="logo">
+      <span class="badge hero__badge">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1.4 15.2-3.6-3.6 1.4-1.4 2.2 2.2 5-5 1.4 1.4-6.4 6.4z"/></svg>
+        <span data-i18n="badge.halal">100% HALAL</span>
+      </span>
+    </div>
+
+    <h1 class="hero__title">
+      <span data-i18n="hero.l1">A good burger.</span>
+      <span data-i18n="hero.l2">A better experience.</span>
+    </h1>
+
+    <p class="hero__sub" data-i18n="hero.sub">Discover the taste of Wagyu in the heart of Fukuoka.</p>
+    <p class="hero__support" data-i18n="hero.support">Quality, flavor and a burger worth coming back for.</p>
+
+    <div class="hero__cta">
+      <a class="btn btn--yellow" href="#menu" data-i18n="hero.viewMenu">View our menu</a>
+      <a class="btn btn--ghost" href="#location" data-i18n="hero.findUs">Find us</a>
+      <a class="btn btn--red" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" data-i18n="hero.order">Order online</a>
+    </div>
+
+    <p class="hero__meta">
+      <span data-i18n="hero.meta1">Premium Wagyu · Fukuoka</span>
+      <span data-i18n="hero.meta2">Dine in · Delivery · Uber Eats</span>
+      <span data-i18n="hero.meta3">Tenjin, Hakata</span>
+    </p>
+  </div>
+
+  <a class="hero__scroll" href="#menu" aria-label="Scroll to menu" data-i18n-aria="a11y.scroll">
+    <span data-i18n="hero.scroll">Scroll</span>
+    <i aria-hidden="true"></i>
+  </a>
+</section>
+
+<!-- ============================ MENU ============================ -->
+<section class="section" id="menu" aria-labelledby="menu-title">
+  <div class="container">
+    <div class="menu__head reveal">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="menu.kicker">The menu</span>
+        <h2 class="sec-title" id="menu-title" data-i18n="menu.title">Our menu</h2>
+        <p class="sec-sub" data-i18n="menu.sub">Find your favorite.</p>
+        <p class="sec-copy" data-i18n="menu.copy">Explore our menu and discover your next favorite burger.</p>
+      </div>
+      <a class="btn btn--red" href="https://drive.google.com/file/d/1-Ze8ctk0Kg0_cCmXcqZi_0jqLheW8E24/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="menu.cta">View full menu</span>
+        <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+      </a>
+    </div>
+
+    <div class="menu__frame reveal">
+      <div class="menu__bar">
+        <span class="menu__bar-l">
+          <span class="menu__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span data-i18n="menu.file">Tenjin Wagyu — full menu (PDF)</span>
+        </span>
+        <a class="btn btn--outline btn--sm" href="https://drive.google.com/file/d/1-Ze8ctk0Kg0_cCmXcqZi_0jqLheW8E24/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="menu.openTab">Open in new tab</a>
+      </div>
+      <iframe
+        src="https://drive.google.com/file/d/1-Ze8ctk0Kg0_cCmXcqZi_0jqLheW8E24/preview"
+        title="Tenjin Wagyu full menu"
+        data-i18n-title="menu.iframeTitle"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allow="autoplay"></iframe>
+      <div class="menu__fallback" id="menuFallback">
+        <p style="font-weight:700;margin-bottom:14px" data-i18n="menu.fallbackTitle">The menu could not be embedded in this browser.</p>
+        <a class="btn btn--red" href="https://drive.google.com/file/d/1-Ze8ctk0Kg0_cCmXcqZi_0jqLheW8E24/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span data-i18n="menu.cta">View full menu</span></a>
+      </div>
+    </div>
+
+    <div class="menu__foot reveal">
+      <p class="menu__note" data-i18n="menu.note">The menu is the official Tenjin Wagyu document, served straight from Google Drive — so it always stays up to date.</p>
+      <a class="btn btn--outline" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" data-i18n="menu.order">Order on Uber Eats</a>
+    </div>
+  </div>
+</section>
+<!-- ============================ ABOUT ============================ -->
+<section class="section section--cream" id="about" aria-labelledby="about-title">
+  <div class="container about">
+    <div class="about__media reveal">
+      <img class="about__img" src="https://i.ibb.co/84Kf0PZS/cover-photo.jpg" alt="A Tenjin Wagyu burger served with fries on a wooden board" loading="lazy" width="1999" height="1667" data-img="cover">
+      <div class="about__stamp">
+        <b data-i18n="about.stampNum">A5</b>
+        <small data-i18n="about.stampLabel">Kyushu wagyu · halal menu</small>
+      </div>
+    </div>
+
+    <div class="about__body reveal">
+      <span class="kicker" data-i18n="about.kicker">About us</span>
+      <h2 class="sec-title" id="about-title" data-i18n="about.title">More than just a burger.</h2>
+      <p data-i18n="about.p1">Discover Tenjin Wagyu, where the burger takes center stage.</p>
+      <p data-i18n="about.p2">We believe a great burger is all about the details — quality ingredients, great flavor and an experience worth coming back for.</p>
+      <p data-i18n="about.p3">Whether you're exploring the streets of Tenjin, visiting Fukuoka or simply craving a great burger, Tenjin Wagyu is here to make your stop worth it.</p>
+
+      <ul class="about__list">
+        <li data-i18n="about.li1">Premium Wagyu, grilled to order</li>
+        <li data-i18n="about.li2">100% halal — everyone is welcome</li>
+        <li data-i18n="about.li3">In Tenjin, Hakata — Fukuoka</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ HALAL ============================ -->
+<section class="section halal" id="halal" aria-labelledby="halal-title">
+  <div class="container halal__grid">
+    <div class="seal reveal" aria-hidden="true">
+      <b data-i18n="seal.num">100%</b>
+      <span data-i18n="seal.word">Halal</span>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1.4 15.2-3.6-3.6 1.4-1.4 2.2 2.2 5-5 1.4 1.4-6.4 6.4z"/></svg>
+    </div>
+
+    <div class="reveal">
+      <span class="kicker kicker--light" data-i18n="halal.kicker">For everyone</span>
+      <h2 class="halal__title" id="halal-title" data-i18n="halal.title">100% halal. Every bite.</h2>
+      <p class="halal__sub" data-i18n="halal.sub">Enjoy your burger with confidence.</p>
+      <p class="halal__copy" data-i18n="halal.copy">Tenjin Wagyu welcomes everyone to enjoy a delicious burger experience, including Muslim travelers exploring Fukuoka.</p>
+      <div class="halal__tags">
+        <span data-i18n="halal.t1">Halal ingredients</span>
+        <span data-i18n="halal.t2">Muslim friendly</span>
+        <span data-i18n="halal.t3">Tourist friendly</span>
+        <span data-i18n="halal.t4">English · 日本語 · العربية</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ REVIEWS ============================ -->
+<section class="section" id="reviews" aria-labelledby="rev-title">
+  <div class="container">
+    <div class="rev__top reveal">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="rev.kicker">Google reviews</span>
+        <h2 class="sec-title" id="rev-title" data-i18n="rev.title">What our guests say.</h2>
+        <p class="sec-sub" data-i18n="rev.sub">Real experiences from our visitors.</p>
+      </div>
+
+      <div class="gscore">
+        <span class="gscore__num">4.7</span>
+        <span class="gscore__meta">
+          <span class="stars" id="scoreStars" aria-hidden="true"></span>
+          <span class="gscore__label">
+            <svg width="15" height="15" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            <span data-i18n="rev.scoreLabel">Google rating</span>
+          </span>
+          <span style="font-size:13px;font-weight:700;color:var(--ink-2)" data-i18n="rev.count">163 reviews</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Review carousel: populated from the REVIEWS array in the script below -->
+    <div class="carousel reveal">
+      <div class="carousel__track" id="revTrack" tabindex="0" role="region" aria-label="Guest reviews" data-i18n-aria="a11y.revTrack"></div>
+      <div class="carousel__nav">
+        <button class="cbtn" type="button" id="revPrev" aria-label="Previous review" data-i18n-aria="a11y.prev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        </button>
+        <button class="cbtn" type="button" id="revNext" aria-label="Next review" data-i18n-aria="a11y.next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="rev__cta reveal">
+      <a class="btn btn--outline" href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="rev.cta">View all Google reviews</span>
+        <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ LOCATION ============================ -->
+<section class="section section--cream" id="location" aria-labelledby="loc-title">
+  <div class="container loc">
+    <div class="reveal">
+      <span class="kicker" data-i18n="loc.kicker">Find us</span>
+      <h2 class="sec-title" id="loc-title" data-i18n="loc.title">Find us in Tenjin.</h2>
+      <p class="sec-sub" data-i18n="loc.sub">Your next burger stop in Fukuoka.</p>
+      <p class="sec-copy" data-i18n="loc.copy">Whether you're exploring the city, shopping in Tenjin or visiting Fukuoka, stop by Tenjin Wagyu for your next burger.</p>
+
+      <div class="loc__addr">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <div>
+          <b data-i18n="loc.addressLabel">Address</b>
+          <p data-i18n="loc.address">〒812-0044 Fukuoka, Hakata Ward, Chiyo 4-Chome 30-8, EF Park Kencho-mae 101</p>
+        </div>
+      </div>
+
+      <div class="loc__cta">
+        <a class="btn btn--red" href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="loc.cta">Get directions</span>
+          <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+        </a>
+        <a class="btn btn--outline" href="tel:+81922352107" data-i18n="nav.reserve">Reserve</a>
+      </div>
+    </div>
+
+    <div class="loc__map reveal">
+      <iframe
+        id="mapFrame"
+        src="https://maps.google.com/maps?q=33.6073344%2C130.4175171&z=17&hl=en&output=embed"
+        title="Map showing Tenjin Wagyu in Fukuoka"
+        data-i18n-title="loc.iframeTitle"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ HOURS ============================ -->
+<section class="section" id="hours" aria-labelledby="hours-title">
+  <div class="container">
+    <div class="sec-head sec-head--center reveal">
+      <span class="kicker" data-i18n="hours.kicker">Opening hours</span>
+      <h2 class="sec-title" id="hours-title" data-i18n="hours.title">When to visit.</h2>
+      <p class="sec-sub" data-i18n="hours.sub">We look forward to welcoming you.</p>
+    </div>
+
+    <div class="hours reveal" id="hoursTable"></div>
+
+    <p class="hours__note reveal">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+      <span data-i18n="hours.note">Kitchen hours may change on public holidays — please call ahead if you are travelling a long way to visit.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============================ RESERVATIONS ============================ -->
+<section class="section res" id="reserve" aria-labelledby="res-title">
+  <div class="container res__inner reveal">
+    <span class="kicker kicker--light" data-i18n="res.kicker">Reservations</span>
+    <h2 class="sec-title" id="res-title" data-i18n="res.title">Reserve your visit.</h2>
+    <p class="sec-sub" style="color:rgba(255,255,255,.9)" data-i18n="res.sub">Planning to visit? Contact us directly.</p>
+
+    <a class="res__phone" href="tel:+81922352107" dir="ltr" aria-label="Call +81 92-235-2107" data-i18n-aria="a11y.phone">+81 92-235-2107</a>
+
+    <div class="res__cta">
+      <a class="btn btn--yellow" href="tel:+81922352107">
+        <svg class="btn__ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+        <span data-i18n="res.cta">Call to reserve</span>
+      </a>
+      <a class="btn btn--ghost" href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer" data-i18n="loc.cta">Get directions</a>
+    </div>
+
+    <p class="res__hint" data-i18n="res.hint">Tap the number to open your phone dialer. We are happy to help in English, 日本語 or العربية.</p>
+  </div>
+</section>
+
+<!-- ============================ PAYMENTS ============================ -->
+<section class="section section--cream" id="payments" aria-labelledby="pay-title">
+  <div class="container">
+    <div class="sec-head sec-head--center reveal">
+      <span class="kicker" data-i18n="pay.kicker">How to pay</span>
+      <h2 class="sec-title" id="pay-title" data-i18n="pay.title">Payment methods.</h2>
+      <p class="sec-sub" data-i18n="pay.sub">Pay the way that suits you.</p>
+    </div>
+
+    <div class="pay__grid">
+
+      <!-- Credit cards -->
+      <div class="pay__card reveal">
+        <div class="pay__head">
+          <span class="pay__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+          </span>
+          <span class="pay__status pay__status--yes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span data-i18n="pay.yes">Available</span>
+          </span>
+        </div>
+        <h3 class="pay__name" data-i18n="pay.cards">Credit cards</h3>
+        <div class="pay__logos">
+          <span class="plogo"><img class="lg-w" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMUExRjcxIiByb2xlPSJpbWciIHZpZXdCb3g9Ii0wLjQgNy42IDI0LjggOC44IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5WaXNhPC90aXRsZT48cGF0aCBkPSJNOS4xMTIgOC4yNjJMNS45NyAxNS43NThIMy45MkwyLjM3NCA5Ljc3NWMtLjA5NC0uMzY4LS4xNzUtLjUwMy0uNDYxLS42NThDMS40NDcgOC44NjQuNjc3IDguNjI3IDAgOC40NzlsLjA0Ni0uMjE3aDMuM2EuOTA0LjkwNCAwIDAxLjg5NC43NjRsLjgxNyA0LjMzOCAyLjAxOC01LjEwMnptOC4wMzMgNS4wNDljLjAwOC0xLjk3OS0yLjczNi0yLjA4OC0yLjcxNy0yLjk3Mi4wMDYtLjI2OS4yNjItLjU1NS44MjItLjYyOGEzLjY2IDMuNjYgMCAwMTEuOTEzLjMzNmwuMzQtMS41OWE1LjIwNyA1LjIwNyAwIDAwLTEuODE0LS4zMzNjLTEuOTE3IDAtMy4yNjYgMS4wMi0zLjI3OCAyLjQ3OS0uMDEyIDEuMDc5Ljk2MyAxLjY4IDEuNjk4IDIuMDQuNzU2LjM2NyAxLjAxLjYwMyAxLjAwNi45MzEtLjAwNS41MDQtLjYwMi43MjUtMS4xNi43MzQtLjk3NS4wMTUtMS41NC0uMjYzLTEuOTkyLS40NzNsLS4zNTEgMS42NDJjLjQ1My4yMDggMS4yODkuMzkgMi4xNTYuMzk4IDIuMDM3IDAgMy4zNy0xLjAwNiAzLjM3Ny0yLjU2NG01LjA2MSAyLjQ0N0gyNGwtMS41NjUtNy40OTZoLTEuNjU2YS44ODMuODgzIDAgMDAtLjgyNi41NWwtMi45MDkgNi45NDZoMi4wMzZsLjQwNS0xLjEyaDIuNDg4em0tMi4xNjMtMi42NTZsMS4wMi0yLjgxNS41ODggMi44MTV6bS04LjE2LTQuODRsLTEuNjAzIDcuNDk2SDguMzRsMS42MDUtNy40OTZ6Ii8+PC9zdmc+" alt="VISA"></span>
+          <span class="plogo"><img class="lg-tall" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA0Qzk3IiByb2xlPSJpbWciIHZpZXdCb3g9Ii0wLjQgMS4yIDI0LjggMjEuNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+RGluZXJzIENsdWI8L3RpdGxlPjxwYXRoIGQ9Ik0xNi41MDYgMTEuOTgyYTYuMDI2IDYuMDI2IDAgMCAwLTMuODY2LTUuNjE4VjE3LjZhNi4wMjUgNi4wMjUgMCAwIDAgMy44NjYtNS42MTh6TTguMzMgMTcuNTk4VjYuMzY1YTYuMDMgNi4wMyAwIDAgMC0zLjg2MyA1LjYxNyA2LjAyOCA2LjAyOCAwIDAgMCAzLjg2MyA1LjYxNnptMi4xNTYtMTUuMTEzQTkuNDk3IDkuNDk3IDAgMCAwIC45OSAxMS45ODJhOS40OTUgOS40OTUgMCAwIDAgOS40OTUgOS40OTRjNS4yNDUgMCA5LjQ5NS00LjI1IDkuNDk2LTkuNDk0YTkuNDk5IDkuNDk5IDAgMCAwLTkuNDk2LTkuNDk3Wm0tLjAyMyAxOS44ODhDNC43MjMgMjIuNCAwIDE3Ljc1IDAgMTIuMDkgMCA1LjkwNSA0LjcyMyAxLjYyNiAxMC40NjMgMS42MjdoMi42OUMxOC44MjIgMS42MjcgMjQgNS45MDMgMjQgMTIuMDljMCA1LjY1OC01LjE3NiAxMC4yODMtMTAuODQ4IDEwLjI4MyIvPjwvc3ZnPg==" alt="Diners Club"></span>
+          <span class="plogo"><img class="lg-w" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEI0RUEyIiByb2xlPSJpbWciIHZpZXdCb3g9Ii0wLjQgOC40IDI0LjggNy4yIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5KQ0I8L3RpdGxlPjxwYXRoIGQ9Ik0xMy4wNSA5Ljg2NDNjLjk3MjMuMDczNiAxLjcyNTcuMzY3MSAyLjM1NDUuNjg0M3YtMS4zMXMtMS4yNTc3LS4zMTYyLTIuNDQwOC0uMzY4Yy00LjEyNTYtLjE4NDktNS4yOTUgMS40MzQ0LTUuMjk1IDMuMTI5MiAwIDEuNjk0NyAxLjE2OTQgMy4zMTQ1IDUuMjk1IDMuMTI5NiAxLjE4MzEtLjA1MzYgMi40NDA4LS4zNjk0IDIuNDQwOC0uMzY5NHYtMS4zMDg2Yy0uNjE5My4zMDgxLTEuMzgyNi42MTA3LTIuMzU0NS42ODMtMS42NzkzLjEyNzItMi42ODk4LS42OTA3LTIuNjg5OC0yLjEzNDIgMC0xLjQ0NDggMS4wMTA1LTIuMjYxMyAyLjY4OTgtMi4xMzU0bTcuNjg1IDQuMTIyM2MtLjA1MTMuMDEwNS0uMTU4MS4wMi0uMjE1LjAyaC0xLjgwMDVWMTIuMzc2SDIwLjUyYy4wNTY4IDAgLjE2MzYuMDEuMjE0OS4wMmEuODA1Ni44MDU2IDAgMDEuNjMyNS43OTUxYzAgLjQxNjItLjI4NzIuNzIxLS42MzI1Ljc5NnptLTIuMDE1NS00LjAzNzRoMS42MzI1Yy4wNTkgMCAuMTQ1NC4wMDc3LjE3NzIuMDEzNy4zMzc2LjA1NzIuNjI1Ni4zMzA3LjYyNTYuNzM5MiAwIC40MDktLjI4OC42ODE1LS42MjYuNzM5MmExLjU3MSAxLjU3MSAwIDAxLS4xNzczLjAxMzdoLTEuNjMxMVY5Ljk1MDZ6bTMuNDk5NCAxLjk4NTZ2LS4wMzY0Yy45MTMzLS4xMzMxIDEuNDE0OS0uNzI2IDEuNDE0OS0xLjQxOTkgMC0uODgyOC0uNzM0My0xLjM5MTYtMS43MjkzLTEuNDQxNi0uMDc3Mi0uMDAzMi0uMjAzLS4wMTEtLjMwNDQtLjAxMWgtNS4zMzIzdjUuOTQ2N2g1Ljc1NDhjMS4xMyAwIDEuOTc3NC0uNjA0MyAxLjk3NzQtMS41NDY2IDAtLjg3MDEtLjc3MjQtMS40MjIyLTEuNzgxLTEuNDkxN3ptLTE3Ljg2NDQuNjc4OGMwIC44Nzg3LS41OTA2IDEuNTMxMS0xLjY2NTYgMS41MzExLS45MTcgMC0xLjgxNzQtLjI3MjYtMi42ODg5LS42OTM4VjE0Ljc2czEuNDAyMS4zODMgMy4xOTEuMzgzYzIuOTcxNCAwIDMuODM3NC0xLjEyNSAzLjgzNzQtMi41MjlWOS4wMjY2SDQuMzU0MXYzLjU4NzZaIi8+PC9zdmc+" alt="JCB"></span>
+          <span class="plogo"><img class="lg-w" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRkY2MDAwIiByb2xlPSJpbWciIHZpZXdCb3g9Ii0wLjQgOS41MiAyNC44IDQuOTYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkRpc2NvdmVyPC90aXRsZT48cGF0aCBkPSJNMTQuNTggMTJhMi4wMjMgMi4wMjMgMCAxIDEtMi4wMjUtMi4wMjNoLjAwMmMxLjExOCAwIDIuMDIzLjkwNiAyLjAyMyAyLjAyM3ptLTUuMi0yLjAwMWMtMS4xMjQgMC0yLjAyNS44ODQtMi4wMjUgMS45OSAwIDEuMTE4Ljg3OCAxLjk4NCAyLjAwNyAxLjk4NC4zMTkgMCAuNTkzLS4wNjMuOTMtLjIyMXYtLjg3M2MtLjI5Ni4yOTctLjU1OS40MTYtLjg5NS40MTYtLjc0NyAwLTEuMjc3LS41NDItMS4yNzctMS4zMTIgMC0uNzMuNTQ3LTEuMzA2IDEuMjQzLTEuMzA2LjM1NCAwIC42MjIuMTI2LjkzLjQyOHYtLjg3M2ExLjg5OCAxLjg5OCAwIDAgMC0uOTEzLS4yMzN6bS0zLjM1MiAxLjU0NWMtLjQ0NS0uMTY1LS41NzYtLjI3My0uNTc2LS40NzkgMC0uMjM5LjIzMy0uNDIyLjU1My0uNDIyLjIyMiAwIC40MDUuMDkxLjU5OC4zMDhsLjM4OC0uNTA4YTEuNjY1IDEuNjY1IDAgMCAwLTEuMTE3LS40MjJjLS42NzMgMC0xLjE4Ni40NjctMS4xODYgMS4wODkgMCAuNTI0LjIzOS43OTIuOTM2IDEuMDQzLjI5MS4xMDMuNDM4LjE3MS41MTMuMjE3YS40NTYuNDU2IDAgMCAxIC4yMjIuMzk0YzAgLjMwOC0uMjQ1LjUzNi0uNTc2LjUzNi0uMzU0IDAtLjYzOS0uMTc3LS44MDktLjUwN2wtLjQ3OS40NjFjLjM0Mi41MDIuNzUyLjcyNCAxLjMxNy43MjQuNzcxIDAgMS4zMTEtLjUxMyAxLjMxMS0xLjI0OS0uMDAyLS42MDMtLjI1Mi0uODc2LTEuMDk1LTEuMTg1ek0yNCAxMC4zYS4yOS4yOSAwIDAgMS0uMjg4LjI5MS4yOS4yOSAwIDAgMS0uMjkxLS4yOTF2LS4wMDNBLjI5LjI5IDAgMSAxIDI0IDEwLjN6bS0uMDU5LjAwMWEuMjM1LjIzNSAwIDAgMC0uMjMxLS4yMzkuMjM0LjIzNCAwIDAgMC0uMjMyLjIzOWMwIC4xMzIuMTA0LjIzOS4yMzIuMjM5YS4yMzUuMjM1IDAgMCAwIC4yMzEtLjIzOXpNMy40NzIgMTMuODg3aC43NDJ2LTMuODAzaC0uNzQydjMuODAzem0xMi43MDItMS4yNDhsLTEuMDE0LTIuNTU0aC0uODFsMS42MTQgMy45aC4zOTlsMS42NDMtMy45aC0uODA0bC0xLjAyOCAyLjU1NHptMi4xNjYgMS4yNDhoMi4xMDR2LS42NDRoLTEuMzYydi0xLjAyN2gxLjMxMnYtLjY0NGgtMS4zMTJ2LS44NDRoMS4zNjJ2LS42NDRIMTguMzR2My44MDN6bTUuNDA5LTMuNTU3bC4xMS4xMzhoLS4wOTdsLS4wOTQtLjEzdi4xM2gtLjA4di0uMzM0aC4xMDdjLjA4MSAwIC4xMjYuMDM2LjEyNi4xMDMuMDAxLjA0Ni0uMDI1LjA4LS4wNzIuMDkzem0tLjAwNi0uMDkyYzAtLjAyOS0uMDIxLS4wNDMtLjA2LS4wNDNoLS4wMTR2LjA4N2guMDE0Yy4wMzkgMCAuMDYtLjAxNC4wNi0uMDQ0em0tMS4yMjggMi4wNDdsMS4xOTcgMS42MDJIMjIuOGwtMS4wMjctMS41MjhoLS4wOTd2MS41MjhoLS43NDF2LTMuODAzaDEuMWMuODU1IDAgMS4zNDYuNDExIDEuMzQ2IDEuMTIzIDAgLjU4My0uMzA4Ljk2NS0uODY2IDEuMDc4em0uMTAzLTEuMDM4YzAtLjM3LS4yNTEtLjU2My0uNzEzLS41NjNoLS4yMjh2MS4xNTJoLjIxN2MuNDczLS4wMDEuNzI0LS4yMDcuNzI0LS41ODl6bS0xOS40ODcuNzQyYTEuOTEgMS45MSAwIDAgMS0uNjkgMS40NmMtLjM2NS4zMDMtLjc4MS40MzktMS4zNTcuNDM5SC4wMDF2LTMuODAzSDEuMDljMS4yMDIgMCAyLjA0MS43ODEgMi4wNDEgMS45MDR6bS0uNzY0LS4wMDZjMC0uMzY0LS4xNTQtLjcxOC0uNDExLS45NDctLjI0NS0uMjIyLS41MzYtLjMwOC0xLjAxNS0uMzA4SC43NDJ2Mi41MTVoLjE5OWMuNDc5IDAgLjc4Mi0uMDkyIDEuMDE1LS4zMDIuMjU2LS4yMjguNDExLS41OTMuNDExLS45NTh6Ii8+PC9zdmc+" alt="Discover"></span>
+          <span class="plogo"><img class="lg-tall" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iMjU2cHgiIGhlaWdodD0iMTYwcHgiIHZpZXdCb3g9IjAgMCAyNTYgMTYwIiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIj4KCTxnPgoJCTxwYXRoIGQ9Ik01MC4wNDE2MzEsMC4wMDA2Njc1NjMzMDUgTDExMy44MjAyMTEsMC4wMDA2Njc1NjMzMDUgQzEyMi43MjMxMjcsMC4wMDA2Njc1NjMzMDUgMTI4LjI2MDQzOCw3LjI1NzMxMzQ1IDEyNi4xODM1NTgsMTYuMTg5NzY1NyBMOTYuNDkwMDcxNSwxNDMuNjc1NDE2IEM5NC4zOTQ1MzY1LDE1Mi41NzY3NzcgODUuNDgwNzM5LDE1OS44Mzk2NDEgNzYuNTcxNjA1LDE1OS44Mzk2NDEgTDEyLjc5OTI0MzMsMTU5LjgzOTY0MSBDMy45MDg3NjQsMTU5LjgzOTY0MSAtMS42NDA5ODQ0NCwxNTIuNTc2Nzc3IDAuNDM1ODk2MjA4LDE0My42NzU0MTYgTDMwLjE0MTgxODYsMTYuMTg5NzY1NyBDMzIuMjE4Njk5Myw3LjI1NzMxMzQ1IDQxLjEyNzgzMzMsMC4wMDA2Njc1NjMzMDUgNTAuMDQxNjMxLDAuMDAwNjY3NTYzMzA1IiBmaWxsPSIjRTIxODM2Ij48L3BhdGg+CgkJPHBhdGggZD0iTTEwOC41MTMyODMsMC4wMDA2Njc1NjMzMDUgTDE4MS44NTcwMTgsMC4wMDA2Njc1NjMzMDUgQzE5MC43NTgzNzgsMC4wMDA2Njc1NjMzMDUgMTg2Ljc0NDUyNyw3LjI1NzMxMzQ1IDE4NC42NTA1NDYsMTYuMTg5NzY1NyBMMTU0Ljk2MTcyNCwxNDMuNjc1NDE2IEMxNTIuODc4NjI1LDE1Mi41NzY3NzcgMTUzLjUyODQyNywxNTkuODM5NjQxIDE0NC42MDg0MTEsMTU5LjgzOTY0MSBMNzEuMjY0Njc3NSwxNTkuODM5NjQxIEM2Mi4zNDQ2NjE1LDE1OS44Mzk2NDEgNTYuODI0NDQ5NSwxNTIuNTc2Nzc3IDU4LjkxOTk4NSwxNDMuNjc1NDE2IEw4OC42MDcyNTI1LDE2LjE4OTc2NTcgQzkwLjcxNTIyNCw3LjI1NzMxMzQ1IDk5LjYwNTcwMzUsMC4wMDA2Njc1NjMzMDUgMTA4LjUxMzI4MywwLjAwMDY2NzU2MzMwNSIgZmlsbD0iIzAwNDQ3QyI+PC9wYXRoPgoJCTxwYXRoIGQ9Ik0xNzguOTQ3ODMsMC4wMDA2Njc1NjMzMDUgTDI0Mi43MjY0MDksMC4wMDA2Njc1NjMzMDUgQzI1MS42NDE3NjIsMC4wMDA2Njc1NjMzMDUgMjU3LjE3OTA3NCw3LjI1NzMxMzQ1IDI1NS4wODUwOTMsMTYuMTg5NzY1NyBMMjI1LjM5NjI3MSwxNDMuNjc1NDE2IEMyMjMuMzAwNzM2LDE1Mi41NzY3NzcgMjE0LjM4MDcxOSwxNTkuODM5NjQxIDIwNS40NjY5MjIsMTU5LjgzOTY0MSBMMTQxLjcxNzg3OSwxNTkuODM5NjQxIEMxMzIuNzk3ODYzLDE1OS44Mzk2NDEgMTI3LjI2NTIxNSwxNTIuNTc2Nzc3IDEyOS4zNTQ1MzIsMTQzLjY3NTQxNiBMMTU5LjA0ODAxNywxNi4xODk3NjU3IEMxNjEuMTI0ODk5LDcuMjU3MzEzNDUgMTcwLjAyNzgxNCwwLjAwMDY2NzU2MzMwNSAxNzguOTQ3ODMsMC4wMDA2Njc1NjMzMDUiIGZpbGw9IiMwMDdCODQiPjwvcGF0aD4KCQk8cGF0aCBkPSJNNjYuNjk4MzM4LDQwLjg1NjE0MzQgQzYwLjEzOTY4Niw0MC45MjI5ODkxIDU4LjIwMjcxNSw0MC44NTYxNDM0IDU3LjU4NDAwMzUsNDAuNzEwMDE1NiBDNTcuMzQ2MTU3LDQxLjg0MDE3NDQgNTIuOTIwMzQ5LDYyLjI1NjA5OCA1Mi45MDc5MTI1LDYyLjI3MzE5OCBDNTEuOTU0OTcyNSw2Ni40MDM2NDEgNTEuMjYxNjQzLDY5LjM0Nzk2MSA0OC45MDY0OTc1LDcxLjI0OTE3NzUgQzQ3LjU2OTU4MzMsNzIuMzU0NDYzNSA0Ni4wMDg4MTM3LDcyLjg4NzY3NDUgNDQuMTk5MzE1OSw3Mi44ODc2NzQ1IEM0MS4yOTA3NTAzLDcyLjg4NzY3NDUgMzkuNTk2Mjg5Miw3MS40NDM0OTY1IDM5LjMxMTgwNjMsNjguNzA0Mzc3IEwzOS4yNTczOTcxLDY3Ljc2Mzg3MzUgQzM5LjI1NzM5NzEsNjcuNzYzODczNSA0MC4xNDM0OTEzLDYyLjIzMTIyNSA0MC4xNDM0OTEzLDYyLjIwMDEzNCBDNDAuMTQzNDkxMyw2Mi4yMDAxMzQgNDQuNzg4NDkwOSw0My41OTUyNjI5IDQ1LjYyMDE3NTksNDEuMTM1OTYyNyBDNDUuNjYzNzAzMyw0MC45OTYwNTMxIDQ1LjY3NjEzOTcsNDAuOTIyOTg5MSA0NS42ODcwMjE1LDQwLjg1NjE0MzQgQzM2LjY0NTc1MDcsNDAuOTM1NDI1NSAzNS4wNDMwMDgyLDQwLjg1NjE0MzQgMzQuOTMyNjM1MSw0MC43MTAwMTU2IEMzNC44NzIwMDc1LDQwLjkxMDU1MjcgMzQuNjQ4MTUyMiw0Mi4wNjQwMjk4IDM0LjY0ODE1MjIsNDIuMDY0MDI5OCBMMjkuOTA1MjE1OSw2My4wMzMzNzM1IEwyOS40OTc5MjM0LDY0LjgxMTc4MDUgTDI4LjcwOTc2NTksNzAuNjI4OTExNSBDMjguNzA5NzY1OSw3Mi4zNTQ0NjM1IDI5LjA0ODY1ODEsNzMuNzYyODg3IDI5LjcyMzMzMzQsNzQuOTUzNjczNSBDMzEuODg0MTU5OCw3OC43Mjk2NzkgMzguMDQ3OTU2MSw3OS4yOTU1MzU1IDQxLjUzNDgxNDgsNzkuMjk1NTM1NSBDNDYuMDI3NDY4Myw3OS4yOTU1MzU1IDUwLjI0MTg1Nyw3OC4zNDEwNDEgNTMuMDg5Nzk1LDc2LjU5ODM4OSBDNTguMDMzMjY4NSw3My42NzczODcgNTkuMzI2NjU1NSw2OS4xMTE2Njk1IDYwLjQ4MDEzMjUsNjUuMDU0MjkwNSBMNjEuMDE0ODk4LDYyLjk3Mjc0NiBDNjEuMDE0ODk4LDYyLjk3Mjc0NiA2NS43OTk4MDc1LDQzLjY0OTY3MjMgNjYuNjEyODM3NSw0MS4xMzU5NjI3IEM2Ni42NDM5MjksNDAuOTk2MDUzMSA2Ni42NTYzNjUsNDAuOTIyOTg5MSA2Ni42OTgzMzgsNDAuODU2MTQzNCBaIE04Mi45Nzg2ODg1LDU2LjQ0NDI1MiBDODEuODI1MjExLDU2LjQ0NDI1MiA3OS43MTcyMzk1LDU2LjcyNDA3MSA3Ny44MjM3OTYsNTcuNjUyMTM4NSBDNzcuMTM2Njg0NSw1OC4wMDUwMjE1IDc2LjQ4Njg4Miw1OC40MTIzMTQgNzUuODAxMzI0NSw1OC44MTgwNTIgTDc2LjQyMDAzNiw1Ni41ODQxNjE1IEw3Ni4wODExNDQsNTYuMjA3OTYgQzcyLjA2NTczNzUsNTcuMDIwOTkwNSA3MS4xNjcyMDcsNTcuMTI5ODA5IDY3LjQ1ODA0NzUsNTcuNjUyMTM4NSBMNjcuMTQ3MTM3LDU3Ljg1ODg5MzUgQzY2LjcxNjUyNjUsNjEuNDI5Njk4NSA2Ni4zMzQxMDY1LDY0LjExNDQwODUgNjQuNzM3NTgyNSw3MS4xMzMyMDggQzY0LjEyOTc1Myw3My43MTk5ODE1IDYzLjQ5ODYwNSw3Ni4zMzE2MjggNjIuODY1OTAyNSw3OC45MTIxODMgTDYzLjAzNjkwMyw3OS4yNDAxOTM1IEM2Ni44Mzc3ODE1LDc5LjAzOTY1NjUgNjcuOTkxMjU4NSw3OS4wMzk2NTY1IDcxLjI5NDY4LDc5LjA5NDA2NTUgTDcxLjU2MjA2Myw3OC44MDMzNjQ1IEM3MS45ODE3OTIsNzYuNjUzNDIgNzIuMDM2MjAxLDc2LjE0OTc0NTUgNzIuOTY1ODIzLDcxLjc5NTQ0NyBDNzMuNDAyNjUyLDY5LjczMTAwMjUgNzQuMzEzNjE5LDY1LjE5NDgyMTUgNzQuNzYyODg0NSw2My41Nzk2NDMgQzc1LjU4ODM1MSw2My4xOTcyMjMgNzYuNDAyOTM2LDYyLjgyMTAyMTUgNzcuMTgwMjExNSw2Mi44MjEwMjE1IEM3OS4wMzE2ODI1LDYyLjgyMTAyMTUgNzguODA2MjcyNSw2NC40MzYyMDA1IDc4LjczNDc2Myw2NS4wNzk3ODUgQzc4LjY1NTQ4MSw2Ni4xNjAxOTggNzcuOTgwODA1NSw2OS42ODkwMyA3Ny4yODkwMzA1LDcyLjcxODg1MDUgTDc2LjgyNzMyODUsNzQuNjc0NDc2IEM3Ni41MDU1MzY1LDc2LjExODY1NDUgNzYuMTUyNjUzLDc3LjUyMjQxNCA3NS44MzA4NjEsNzguOTU0MTU2IEw3NS45NzA3NzA1LDc5LjI0MDE5MzUgQzc5LjcxNzIzOTUsNzkuMDM5NjU2NSA4MC44NTk4MzUsNzkuMDM5NjU2NSA4NC4wNTkxMDE1LDc5LjA5NDA2NTUgTDg0LjQzNTMwMyw3OC44MDMzNjQ1IEM4NS4wMTM1OTYsNzUuNDQ1NTMzNSA4NS4xODMwNDIsNzQuNTQ3MDAzIDg2LjIwOTA0Niw2OS42NTc5Mzg1IEw4Ni43MjUxNTcsNjcuNDExNjEyIEM4Ny43Mjc4NDMsNjMuMDE1MzQwNSA4OC4yMzE1MTc1LDYwLjc4NjExNCA4Ny40NzI4OTY1LDU4Ljk3MDM5OCBDODYuNjcwNzQ4LDU2LjkzNTQ5IDg0Ljc0NjIxMzUsNTYuNDQ0MjUyIDgyLjk3ODY4ODUsNTYuNDQ0MjUyIFogTTEwMS4xNjU2OTYsNjEuMDQ3MTIzIEM5OS4xNzQzMTU1LDYxLjQyOTU0MyA5Ny45MDQyNDcsNjEuNjg0NDg5IDk2LjY0MTk1MTUsNjEuODQ5MjcxNSBDOTUuMzkwNTM3NSw2Mi4wNDk4MDkgOTQuMTcwMjE0NSw2Mi4yMzE2OTE1IDkyLjI0NTY4LDYyLjQ5OTA3NCBMOTIuMDkzMzM0LDYyLjYzNzQyOSBMOTEuOTUzNDI0NSw2Mi43NDc4MDI1IEM5MS43NTI4ODc1LDY0LjE4MTA5OSA5MS42MTI5Nzc1LDY1LjQyMDA3NiA5MS4zNDcxNDk1LDY2Ljg3NjY5MSBDOTEuMTIxNzM5NSw2OC4zODMwNTEgOTAuNzc1MDc0NSw3MC4wOTQ2MTIgOTAuMjEwNzcyNSw3Mi41NTM5MTI1IEM4OS43NzM5NDM1LDc0LjQzNjQ3NCA4OS41NDg1MzM1LDc1LjA5MjQ5NSA4OS4yOTk4MDUsNzUuNzU0NzM0IEM4OS4wNTcyOTUsNzYuNDE2OTcyNSA4OC43ODk5MTI1LDc3LjA2MDU1NyA4OC4yOTg2NzQsNzguOTEyMDI3NSBMODguNDEzNzExLDc5LjA4MzAyODUgTDg4LjUxMDA5Myw3OS4yNDAwMzggQzkwLjMwODcwOSw3OS4xNTQ1Mzc1IDkxLjQ4NTUwNDUsNzkuMDkzOTEgOTIuNjk0OTQ1NSw3OS4wODMwMjg1IEM5My45MDI4MzIsNzkuMDM5NTAxIDk1LjE1NDI0NTUsNzkuMDgzMDI4NSA5Ny4wOTEyMTY1LDc5LjA5MzkxIEw5Ny4yNjA2NjMsNzguOTU1NTU1IEw5Ny40NDI1NDU1LDc4LjgwMzIwOSBDOTcuNzIyMzY0NSw3Ny4xMzM2MjEgOTcuNzY0MzM3NSw3Ni42ODQzNTU1IDk3LjkzNTMzOCw3NS44Njk3NzA1IEM5OC4xMDQ3ODQsNzQuOTk2MTEyNSA5OC4zOTcwNCw3My43ODY2NzIgOTkuMTEzNjg4LDcwLjU1NjMxNCBDOTkuNDUyNTgwNSw2OS4wMzkwNzIgOTkuODMwMzM2NSw2Ny41MjY0OTM1IDEwMC4xODE2NjUsNjUuOTc4MTYgQzEwMC41NDY5ODUsNjQuNDM2MDQ1IDEwMC45Mjk0MDQsNjIuOTE3MjQ4NSAxMDEuMjkzMTY5LDYxLjQwMDAwNjUgTDEwMS4yMzg3Niw2MS4yMTY1Njk1IEwxMDEuMTY1Njk2LDYxLjA0NzEyMyBaIE0xMDEuMjA4MTM1LDU0Ljg0MTA0MyBDOTkuMzk4NjM3NSw1My43NzMwNjY1IDk2LjIyMjY4OSw1NC4xMTE5NTg1IDk0LjA4NTE4MDUsNTUuNTg3MjI4IEM5MS45NTM4OTEsNTcuMDMyOTYwNSA5MS43MTEzODEsNTkuMDg0OTY4NSA5My41MTQ2NjA1LDYwLjE2NjkzNiBDOTUuMjkzMDY3LDYxLjIwNTM3NjUgOTguNDgxNDUyLDYwLjg5NjAyMSAxMDAuNjAwMzA1LDU5LjQwODMxNSBDMTAyLjcyNjkzMiw1Ny45MzE0OTE1IDEwMi45OTI3Niw1NS44OTgxMzggMTAxLjIwODEzNSw1NC44NDEwNDMgWiBNMTEyLjE1MTM5OSw3OS41NzQ3MzMgQzExNS44MTIzNjgsNzkuNTc0NzMzIDExOS41NjUwNTUsNzguNTY1ODI5IDEyMi4zODk2NzUsNzUuNTcxNzYzIEMxMjQuNTYyOTM4LDczLjE0MzU1NCAxMjUuNTU5NDA1LDY5LjUzMDc3NjUgMTI1LjkwNDUxNiw2OC4wNDMwNzEgQzEyNy4wMjg0NTcsNjMuMTEyMDM0IDEyNi4xNTMyNDQsNjAuODA5NzQzIDEyNS4wNTQxNzYsNTkuNDA3NTM4IEMxMjMuMzg0NTg4LDU3LjI3MDAyOTUgMTIwLjQzNDA1LDU2LjU4NDQ3MjUgMTE3LjM3MzEzOCw1Ni41ODQ0NzI1IEMxMTUuNTMyNTQ5LDU2LjU4NDQ3MjUgMTExLjE0ODcxNCw1Ni43NjYzNTUgMTA3LjcyNDAzOCw1OS45MjM2NDkgQzEwNS4yNjQ3MzcsNjIuMjAxMDY2NSAxMDQuMTI4MzYsNjUuMjkxNTE1IDEwMy40NDI4MDMsNjguMjU0NDg5NSBDMTAyLjc1MTAyOCw3MS4yNzM0Mjg1IDEwMS45NTUwOTcsNzYuNzA4MTQgMTA2Ljk1Mjk4LDc4LjczMDYxMTUgQzEwOC40OTUwOTUsNzkuMzkyODUwNSAxMTAuNzE4MTA0LDc5LjU3NDczMyAxMTIuMTUxMzk5LDc5LjU3NDczMyBaIE0xMTEuODY1MzYyLDY4LjQ3OTg5OTUgQzExMi43MDk0ODQsNjQuNzQ1ODY3NSAxMTMuNzA1OTUxLDYxLjYxMTg5MTUgMTE2LjI0OTE5Nyw2MS42MTE4OTE1IEMxMTguMjQyMTMyLDYxLjYxMTg5MTUgMTE4LjM4NjcwNSw2My45NDM3MTkgMTE3LjUwMDYxMSw2Ny42OTAxODc1IEMxMTcuMzQyMDQ3LDY4LjUyMTg3MjUgMTE2LjYxNDUxNyw3MS42MTM4NzU1IDExNS42MzA0ODYsNzIuOTMwNTgwNSBDMTE0Ljk0MzM3NCw3My45MDIxNzUgMTE0LjEzMDM0NCw3NC40OTEzNSAxMTMuMjMxODEzLDc0LjQ5MTM1IEMxMTIuOTY0NDMsNzQuNDkxMzUgMTExLjM3NDEyNCw3NC40OTEzNSAxMTEuMzQ5MjUxLDcyLjEyOTk4NjUgQzExMS4zMzY4MTUsNzAuOTY0MDczIDExMS41NzQ2NjEsNjkuNzczMjg2NSAxMTEuODY1MzYyLDY4LjQ3OTg5OTUgWiBNMTM1LjA1NjE2LDc5LjA5NDUzMiBMMTM1LjM0MjE5Nyw3OC44MDM4MzEgQzEzNS43NDc5MzUsNzYuNjUzODg2NSAxMzUuODE0NzgxLDc2LjE0ODY1NyAxMzYuNzEzMzEyLDcxLjc5NTkxMzUgQzEzNy4xNjI1NzcsNjkuNzMxNDY5IDEzOC4wOTIxOTgsNjUuMTk1Mjg4IDEzOC41MjkwMjgsNjMuNTgwMTA5IEMxMzkuMzU2MDQ5LDYzLjE5NjEzNSAxNDAuMTU2NjQzLDYyLjgxOTkzMzUgMTQwLjk1ODc5MSw2Mi44MTk5MzM1IEMxNDIuNzk3ODI1LDYyLjgxOTkzMzUgMTQyLjU3Mzk3LDY0LjQzNTExMjUgMTQyLjUwMDkwNyw2NS4wNzg2OTY1IEMxNDIuNDM0MDYsNjYuMTYwNjY0NSAxNDEuNzU5Mzg2LDY5LjY4Nzk0MTUgMTQxLjA1NTE3Myw3Mi43MTc3NjIgTDE0MC42MTgzNDUsNzQuNjczMzg4IEMxNDAuMjg0MTE2LDc2LjExOTEyMDUgMTM5LjkyMDM1MSw3Ny41MjEzMjYgMTM5LjU5ODU1OSw3OC45NTQ2MjI1IEwxMzkuNzM4NDY5LDc5LjI0MDY2IEMxNDMuNDk3Mzc0LDc5LjA0MDEyMjUgMTQ0LjU5NjQ0MSw3OS4wNDAxMjI1IDE0Ny44MTQzNjMsNzkuMDk0NTMyIEwxNDguMjAzMDAxLDc4LjgwMzgzMSBDMTQ4Ljc2NzMwMyw3NS40NDQ0NDU1IDE0OC45MTk2NDksNzQuNTQ1OTE0NSAxNDkuOTc2NzQ0LDY5LjY1ODQwNSBMMTUwLjQ4MDQxOSw2Ny40MTA1MjQgQzE1MS40ODc3NjgsNjMuMDE0MjUyNSAxNTEuOTk3NjYsNjAuNzg2NTgwNSAxNTEuMjUxNDc2LDU4Ljk3MDg2NDUgQzE1MC40MjYwMDksNTYuOTM1OTU2NSAxNDguNDg5MDM4LDU2LjQ0NDcxODUgMTQ2Ljc0NjM4Niw1Ni40NDQ3MTg1IEMxNDUuNTkxMzU0LDU2LjQ0NDcxODUgMTQzLjQ3MjUwMSw1Ni43MjI5ODMgMTQxLjU4OTkzOSw1Ny42NTI2MDUgQzE0MC45MTY4MTksNTguMDA1NDg4IDE0MC4yNDIxNDMsNTguNDExMjI2IDEzOS41Nzk5MDQsNTguODE4NTE4NSBMMTQwLjE1NjY0Myw1Ni41ODQ2MjggTDEzOS44NDcyODcsNTYuMjA2ODcyIEMxMzUuODMzNDM2LDU3LjAyMTQ1NyAxMzQuOTE2MjUsNTcuMTMwMjc1NSAxMzEuMjExNzU0LDU3LjY1MjYwNSBMMTMwLjkyNzI3MSw1Ny44NTkzNiBDMTMwLjQ3ODAwNiw2MS40MzAxNjQ1IDEzMC4xMTI2ODYsNjQuMTEzMzIwNSAxMjguNTE2MTYyLDcxLjEzMzY3NDUgQzEyNy45MDgzMzMsNzMuNzIwNDQ4IDEyNy4yNzcxODUsNzYuMzMyMDk0IDEyNi42NDYwMzcsNzguOTEyNjQ5NSBMMTI2LjgxNTQ4Myw3OS4yNDA2NiBDMTMwLjYyMjU3OSw3OS4wNDAxMjI1IDEzMS43NTg5NTcsNzkuMDQwMTIyNSAxMzUuMDU2MTYsNzkuMDk0NTMyIFogTTE2Mi42NzM1NDIsNzkuMjM5ODgyNSBDMTYyLjkwOTgzNCw3OC4wODY0MDU1IDE2NC4zMTM1OTQsNzEuMjQ5NDg4NSAxNjQuMzI2MDMsNzEuMjQ5NDg4NSBDMTY0LjMyNjAzLDcxLjI0OTQ4ODUgMTY1LjUyMTQ4LDY2LjIzMjk1MSAxNjUuNTk0NTQ1LDY2LjA1MTA2ODUgQzE2NS41OTQ1NDUsNjYuMDUxMDY4NSAxNjUuOTcwNzQ2LDY1LjUyODczOTUgMTY2LjM0Njk0Nyw2NS4zMjE5ODQgTDE2Ni45MDAzNjcsNjUuMzIxOTg0IEMxNzIuMTIyMTA2LDY1LjMyMTk4NCAxNzguMDE4NTE5LDY1LjMyMTk4NCAxODIuNjQwMiw2MS45MjIxOCBDMTg1Ljc4NTA1OCw1OS41OTAzNTMgMTg3LjkzNTAwMiw1Ni4xNDcwMjE1IDE4OC44OTQxNiw1MS45NjIxNjk1IEMxODkuMTQyODg5LDUwLjkzNjE2NTUgMTg5LjMyNjMyNiw0OS43MTU4NDI2IDE4OS4zMjYzMjYsNDguNDk1NTE5OSBDMTg5LjMyNjMyNiw0Ni44OTI3Nzc0IDE4OS4wMDQ1MzQsNDUuMzA3MTM0OSAxODguMDc0OTEyLDQ0LjA2ODE1NzUgQzE4NS43MTgyMTIsNDAuNzcwOTU0IDE4MS4wMjUwMjIsNDAuNzEwMzI2NSAxNzUuNjA3NDEsNDAuNjg1NDUzNiBDMTc1LjU5MDMxLDQwLjY4NTQ1MzYgMTcyLjkzNjY5LDQwLjcxMDMyNjUgMTcyLjkzNjY5LDQwLjcxMDMyNjUgQzE2Ni4wMDE4MzcsNDAuNzk1ODI2OCAxNjMuMjIwNzQ0LDQwLjc3MDk1NCAxNjIuMDc4MTQ5LDQwLjYzMTA0NDQgQzE2MS45ODE3NjcsNDEuMTM2MjczNSAxNjEuNzk5ODg0LDQyLjAzNDgwNDMgMTYxLjc5OTg4NCw0Mi4wMzQ4MDQzIEMxNjEuNzk5ODg0LDQyLjAzNDgwNDMgMTU5LjMxNTcxMSw1My41NDc4MTIgMTU5LjMxNTcxMSw1My41NjY0NjY1IEMxNTkuMzE1NzExLDUzLjU2NjQ2NjUgMTUzLjM3MTEwNyw3OC4wNDQ0MzI1IDE1My4wOTEyODcsNzkuMTk3OTA5NSBDMTU5LjE0NjI2NSw3OS4xMjQ4NDYgMTYxLjYyODg4NCw3OS4xMjQ4NDYgMTYyLjY3MzU0Miw3OS4yMzk4ODI1IFogTTE2Ny4yNzY1NjksNTguNzg4MjA0NSBDMTY3LjI3NjU2OSw1OC43ODgyMDQ1IDE2OS45MTc3NTIsNDcuMjk4NTE1MyAxNjkuOTA1MzE2LDQ3LjM0MjA0MjcgTDE2OS45OTA4MTUsNDYuNzUyODY3OCBMMTcwLjAyODEyNSw0Ni4zMDM2MDI0IEwxNzEuMDgzNjY1LDQ2LjQxMjQyMDkgQzE3MS4wODM2NjUsNDYuNDEyNDIwOSAxNzYuNTMwODEzLDQ2Ljg4MDM0MDkgMTc2LjY1ODI4Nyw0Ni44OTI3Nzc0IEMxNzguODA4MjMxLDQ3LjcyNDQ2MjQgMTc5LjY5NDMyNSw0OS44NjgxODg3IDE3OS4wNzU2MTQsNTIuNjY2MzgxIEMxNzguNTExMzEyLDU1LjIyMzYxOCAxNzYuODUyNjA2LDU3LjM3MzU2MyAxNzQuNzIxMzE2LDU4LjQxMjAwMyBDMTcyLjk2NjIyNyw1OS4yOTE4NzkgMTcwLjgxNjI4Miw1OS4zNjQ5NDMgMTY4LjYwMTA0Nyw1OS4zNjQ5NDMgTDE2Ny4xNjc3NTEsNTkuMzY0OTQzIEwxNjcuMjc2NTY5LDU4Ljc4ODIwNDUgWiBNMTgzLjcyMTIzNiw2OC42OTI3MTggQzE4My4wMjMyNDIsNzEuNjY4MTI5IDE4Mi4yMjEwOTMsNzcuMTAyODQxIDE4Ny4xOTQxMDMsNzkuMDM5ODEyIEMxODguNzc5NzQ1LDc5LjcxNDQ4NyAxOTAuMjAwNjA1LDc5LjkxNTAyNCAxOTEuNjQ0Nzg0LDc5Ljg0MTk2MDUgQzE5My4xNjk3OTksNzkuNzU5NTY5IDE5NC41ODI4ODYsNzguOTk0NzMgMTk1Ljg5MTgxOCw3Ny44OTQxMDc1IEMxOTUuNzczNjczLDc4LjM0NjQ4MiAxOTUuNjU1NTI3LDc4Ljc5ODg1NjUgMTk1LjUzNzM4MSw3OS4yNTI3ODU1IEwxOTUuNzYyNzksNzkuNTQzNDg2NSBDMTk5LjMzOTgxMyw3OS4zOTI2OTUgMjAwLjQ0OTc2Myw3OS4zOTI2OTUgMjA0LjMyNTI1OSw3OS40MjIyMzE1IEwyMDQuNjc2NTg4LDc5LjE1NDg0ODUgQzIwNS4yNDI0NDUsNzUuODI4MTA4NSAyMDUuNzc1NjU2LDcyLjU5Nzc1MSAyMDcuMjQ2MjYyLDY2LjIzMzQxNzUgQzIwNy45NjI5MDksNjMuMTg0OTQyIDIwOC42NzgwMDMsNjAuMTY2MDAzNSAyMDkuNDEzMzA2LDU3LjEyOTk2NDUgTDIwOS4yOTgyNyw1Ni43OTU3MzYgQzIwNS4yOTY4NTQsNTcuNTM3MjU3IDIwNC4yMjczMjMsNTcuNjk1ODIxNSAyMDAuMzc4MjUzLDU4LjI0MTQ2OSBMMjAwLjA4NTk5OCw1OC40NzkzMTUgQzIwMC4wNDcxMzQsNTguNzg4NjcxIDIwMC4wMDY3MTYsNTkuMDg1NTkgMTk5Ljk2OTQwNiw1OS4zODI1MDk1IEMxOTkuMzcwOTA0LDU4LjQxNTU3ODUgMTk4LjUwMzQ2NSw1Ny41OTAxMTIgMTk3LjE2NDk5Niw1Ny4wNzU1NTU1IEMxOTUuNDUzNDM0LDU2LjQwMjQzNDUgMTkxLjQzMzM2NSw1Ny4yNjk4NzQgMTg3Ljk3NzU5Nyw2MC40MTYyODYgQzE4NS41NDkzODgsNjIuNjYyNjEzIDE4NC4zODM0NzUsNjUuNzQwNjI0NSAxODMuNzIxMjM2LDY4LjY5MjcxOCBaIE0xOTIuMTI1MTQsNjguODc0NjAwNSBDMTkyLjk4MTY5OCw2NS4yMDc0MTM1IDE5My45NjU3MjksNjIuMTA0NTI5IDE5Ni41MTUxOTQsNjIuMTA0NTI5IEMxOTguMTI3MjYzLDYyLjEwNDUyOSAxOTguOTc2MDQ4LDYzLjU5MjIzNDUgMTk4LjgwMzQ5Myw2Ni4xMjkyNjI1IEMxOTguNjY2NjkzLDY2Ljc2MTk2NSAxOTguNTE5MDEsNjcuNDI4ODY3NSAxOTguMzQzMzQ1LDY4LjE4MjgyNSBDMTk4LjA4ODQsNjkuMjcyNTY1NSAxOTcuODExNjg5LDcwLjM1Mjk3ODUgMTk3LjU0Mjc1Miw3MS40MzQ5NDY1IEMxOTcuMjY5MTUsNzIuMTc0OTEzIDE5Ni45NTA0NjgsNzIuODcyOTA2NSAxOTYuNjAwNjk0LDczLjMzNzcxNzUgQzE5NS45NDQ2NzMsNzQuMjY3MzM5IDE5NC4zODM5MDQsNzQuODQ0MDc3NSAxOTMuNDg1MzczLDc0Ljg0NDA3NzUgQzE5My4yMzA0MjYsNzQuODQ0MDc3NSAxOTEuNjU3MjIsNzQuODQ0MDc3NSAxOTEuNjAyODExLDcyLjUyNDY4NyBDMTkxLjU5MDM3NCw3MS4zNjk2NTU1IDE5MS44MjgyMjEsNzAuMTgwNDIzNSAxOTIuMTI1MTQsNjguODc0NjAwNSBaIE0yMzYuMDEwOTAzLDU2Ljc2NjA0NCBMMjM1LjcwMTU0OCw1Ni40MTMxNjEgQzIzMS43NDIxMDUsNTcuMjE1MzA5NSAyMzEuMDI1NDU2LDU3LjM0Mjc4MjUgMjI3LjM4NzgwNyw1Ny44MzQwMjEgTDIyNy4xMjA0MjMsNTguMTAxNDAzNSBDMjI3LjEwNzk4OCw1OC4xNDQ5MzEgMjI3LjA5NzEwNSw1OC4yMTE3NzcgMjI3LjA3ODQ1MSw1OC4yNzI0MDQ1IEwyMjcuMDY2MDE0LDU4LjIxMTc3NyBDMjI0LjM1Nzk4Niw2NC40NTk1MTkgMjI0LjQzNzI2OCw2My4xMTE3MjMgMjIyLjIzMjkxNCw2OC4wMzAzMjM1IEMyMjIuMjIwNDc3LDY3LjgwNjQ2OCAyMjIuMjIwNDc3LDY3LjY2NjU1ODUgMjIyLjIwODA0Miw2Ny40Mjg3MTIgTDIyMS42NTYxNzUsNTYuNzY2MDQ0IEwyMjEuMzA5NTEsNTYuNDEzMTYxIEMyMTcuMTYxOTY4LDU3LjIxNTMwOTUgMjE3LjA2NDAzMSw1Ny4zNDI3ODI1IDIxMy4yMzM2MTYsNTcuODM0MDIxIEwyMTIuOTM1MTQzLDU4LjEwMTQwMzUgQzIxMi44OTMxNjksNTguMjI4ODc3IDIxMi44OTMxNjksNTguMzY4Nzg2NSAyMTIuODY4Mjk3LDU4LjUyMTEzMjUgTDIxMi44OTMxNjksNTguNTc1NTQyIEMyMTMuMzcxOTcxLDYxLjAyMjQwNiAyMTMuMjU2OTM0LDYwLjQ3Njc1ODUgMjEzLjczNzI5MSw2NC4zMzgyNjQgQzIxMy45NjExNDYsNjYuMjMzMjYyIDIxNC4yNTk2Miw2OC4xMzkxNDIgMjE0LjQ4MzQ3NSw3MC4wMTA4MjIgQzIxNC44NjEyMzIsNzMuMTQzMjQzIDIxNS4wNzI2NTEsNzQuNjg1MzU4IDIxNS41MzQzNTIsNzkuNDY1NjAzNSBDMjEyLjk0NzU3OCw4My43MzQ0MDE1IDIxMi4zMzUwODUsODUuMzQ5NTgwNSAyMDkuODQ0Njk0LDg5LjA5NjA0OTUgTDIwOS44NjE3OTQsODkuMTMzMzU4NSBMMjA4LjEwODI2LDkxLjkwNjY3OCBDMjA3LjkwNzcyMyw5Mi4xOTg5MzQgMjA3LjcyNTg0MSw5Mi4zOTk0NzEgMjA3LjQ3MDg5NCw5Mi40ODQ5NzE1IEMyMDcuMTkxMDc1LDkyLjYyMzMyNjUgMjA2LjgyNzMxLDkyLjY0ODE5OSAyMDYuMzIyMDgsOTIuNjQ4MTk5IEwyMDUuMzUwNDg2LDkyLjY0ODE5OSBMMjAzLjkwNjMwOCw5Ny40NTE3NjMgTDIwOC44NjA2NjMsOTcuNTM3MjYzNSBDMjExLjc2OTIyOCw5Ny41MjQ4MjcgMjEzLjU5NzM4MSw5Ni4xNjQ1OTQ1IDIxNC41ODE0MTIsOTQuMzM2NDQyIEwyMTcuNjk2NzMzLDg4Ljk5ODExMjUgTDIxNy42NDY5ODcsODguOTk4MTEyNSBMMjE3Ljk3NDk5OCw4OC42MjE5MTEgQzIyMC4wNzA1MzMsODQuMTEwNjAzIDIzNi4wMTA5MDMsNTYuNzY2MDQ0IDIzNi4wMTA5MDMsNTYuNzY2MDQ0IFogTTE4My43MjEwOCwxMTkuODUzNjI1IEwxODEuNjE5MzI2LDExOS44NTM2MjUgTDE4OS4zOTgzMDIsOTQuMTI0MjQ1NSBMMTkxLjk3ODg1Nyw5NC4xMjQyNDU1IEwxOTIuNzk4MTA1LDkxLjQ3MzczNTUgTDE5Mi44NzczODcsOTQuNDIxMTY1IEMxOTIuNzgxMDA1LDk2LjI0MzA5OSAxOTQuMjE0MzAyLDk3Ljg1ODI3OCAxOTcuOTc5NDI1LDk3LjU5MDg5NTUgTDIwMi4zMzM3MjMsOTcuNTkwODk1NSBMMjAzLjgzMjMxMSw5Mi42MzY1NCBMMjAyLjE5MzgxNCw5Mi42MzY1NCBDMjAxLjI1MTc1Niw5Mi42MzY1NCAyMDAuODE0OTI3LDkyLjM5ODY5MzUgMjAwLjg2OTMzNyw5MS44ODg4MDEgTDIwMC43OTAwNTQsODguODkwMDcxIEwxOTIuNzI2NTk2LDg4Ljg5MDA3MSBMMTkyLjcyNjU5Niw4OC45MDU2MTY1IEMxOTAuMTE5NjE0LDg4Ljk2MDAyNiAxODIuMzM0NDIsODkuMTU1ODk5NSAxODAuNzU4MTA1LDg5LjU3NTYyODUgQzE3OC44NTA2NzEsOTAuMDY2ODY2NSAxNzYuODQwNjM1LDkxLjUxMjU5OTUgMTc2Ljg0MDYzNSw5MS41MTI1OTk1IEwxNzcuNjMwMzQ3LDg4Ljg1ODk4IEwxNzAuMDg3NjY0LDg4Ljg1ODk4IEwxNjguNTE2MDEzLDk0LjEyNDI0NTUgTDE2MC42MzI4ODMsMTIwLjI0NjkyNyBMMTU5LjEwMzIwNCwxMjAuMjQ2OTI3IEwxNTcuNjAzMDYyLDEyNS4xNjU1MjggTDE3Mi42MjYyNDcsMTI1LjE2NTUyOCBMMTcyLjEyMjU3MiwxMjYuODA1NTc5IEwxNzkuNTI1MzQ1LDEyNi44MDU1NzkgTDE4MC4wMTY1ODQsMTI1LjE2NTUyOCBMMTgyLjA5MzQ2NSwxMjUuMTY1NTI4IEwxODMuNzIxMDgsMTE5Ljg1MzYyNSBaIE0xNzcuNTU3Mjg0LDk5LjM1MjIwMiBDMTc2LjM0OTM5OCw5OS42ODY0MzA1IDE3NC4xMDE1MTYsMTAwLjY5OTk5OCAxNzQuMTAxNTE2LDEwMC42OTk5OTggTDE3Ni4xMDA2NjksOTQuMTI0MjQ1NSBMMTgyLjA5MzQ2NSw5NC4xMjQyNDU1IEwxODAuNjQ3NzMyLDk4LjkxNTM3MyBDMTgwLjY0NzczMiw5OC45MTUzNzMgMTc4Ljc5NjI2MSw5OS4wMjQxOTE1IDE3Ny41NTcyODQsOTkuMzUyMjAyIFogTTE3Ny42NzIzMjEsMTA4Ljc0NjM1NiBDMTc3LjY3MjMyMSwxMDguNzQ2MzU2IDE3NS43ODk3NTksMTA4Ljk4MjY0OCAxNzQuNTUwNzgxLDEwOS4yNjI0NjcgQzE3My4zMzA0NTgsMTA5LjYzMjQ1MSAxNzEuMDQyMTU5LDExMC43OTgzNjQgMTcxLjA0MjE1OSwxMTAuNzk4MzY0IEwxNzMuMTA2NjAzLDEwMy45NTUyMjkgTDE3OS4xMzA0OSwxMDMuOTU1MjI5IEwxNzcuNjcyMzIxLDEwOC43NDYzNTYgWiBNMTc0LjMxNDQ5LDExOS45MTQyNTMgTDE2OC4zMDMwNCwxMTkuOTE0MjUzIEwxNzAuMDQ1NjkyLDExNC4xMzkwOTUgTDE3Ni4wMzg0ODcsMTE0LjEzOTA5NSBMMTc0LjMxNDQ5LDExOS45MTQyNTMgWiBNMTg4Ljc5MTQwNCwxMDMuOTU1MjI5IEwxOTcuNDU2NDc0LDEwMy45NTUyMjkgTDE5Ni4yMTEyNzgsMTA3Ljk4NzczNSBMMTg3LjQzMTE3MywxMDcuOTg3NzM1IEwxODYuMTEyOTEyLDExMi4zOTY0NDMgTDE5My43OTU1MDUsMTEyLjM5NjQ0MyBMMTg3Ljk3ODM3NSwxMjAuNTg3Mzc0IEMxODcuNTcxMDgyLDEyMS4xODg5ODYgMTg3LjIwNTc2MiwxMjEuNDAxOTU5IDE4Ni44MDAwMjUsMTIxLjU3MTQwNSBDMTg2LjM5MjczMiwxMjEuNzc4MTYgMTg1Ljg1Nzk2NywxMjIuMDIwNjcgMTg1LjIzOTI1NSwxMjIuMDIwNjcgTDE4My4xMDc5NjUsMTIyLjAyMDY3IEwxODEuNjQzNTc3LDEyNi44NDkxMDcgTDE4Ny4yMTgxOTgsMTI2Ljg0OTEwNyBDMTkwLjExNTg4MiwxMjYuODQ5MTA3IDE5MS44Mjc0NDMsMTI1LjUzMDg0NyAxOTMuMDkxMjk0LDEyMy44MDA2MzEgTDE5Ny4wODAyNzMsMTE4LjM0MTA0NyBMMTk3LjkzNjgzMSwxMjMuODg0NTc4IEMxOTguMTE4NzEzLDEyNC45MjMwMTcgMTk4Ljg2NDg5OCwxMjUuNTMwODQ3IDE5OS4zNzAxMjcsMTI1Ljc2NzEzOSBDMTk5LjkyODIxMSwxMjYuMDQ2OTU4IDIwMC41MDQ5NSwxMjYuNTI3MzE1IDIwMS4zMTk1MzUsMTI2LjU5ODgyNCBDMjAyLjE5MzE5MiwxMjYuNjM2MTMzIDIwMi44MjQzNCwxMjYuNjY1NjcgMjAzLjI0NDA2OSwxMjYuNjY1NjcgTDIwNS45ODMxODksMTI2LjY2NTY3IEwyMDcuNjI3OTA0LDEyMS4yNjIwNDkgTDIwNi41NDc0OTEsMTIxLjI2MjA0OSBDMjA1LjkyNzIyNCwxMjEuMjYyMDQ5IDIwNC44NTkyNDgsMTIxLjE1Nzg5NCAyMDQuNjc3MzY2LDEyMC45NjM1NzUgQzIwNC40OTU0ODMsMTIwLjcyNzI4MyAyMDQuNDk1NDgzLDEyMC4zNjM1MTggMjA0LjM5NzU0NiwxMTkuODEwMDk4IEwyMDMuNTI4NTUyLDExNC4yNTQxMzEgTDE5OS45NzAxODMsMTE0LjI1NDEzMSBMMjAxLjUzMDk1NCwxMTIuMzk2NDQzIEwyMTAuMjkzOTU5LDExMi4zOTY0NDMgTDIxMS42NDE3NTUsMTA3Ljk4NzczNSBMMjAzLjUyODU1MiwxMDcuOTg3NzM1IEwyMDQuNzkyNDAyLDEwMy45NTUyMjkgTDIxMi44ODA3MzMsMTAzLjk1NTIyOSBMMjE0LjM4MDg3NSw5OC45ODIyMTkgTDE5MC4yNjY2NzQsOTguOTgyMjE5IEwxODguNzkxNDA0LDEwMy45NTUyMjkgWiBNMTE1LjYwNTkyNCwxMjEuMDM3MTA2IEwxMTcuNjI4Mzk1LDExNC4zMDkwMDggTDEyNS45NDA1ODIsMTE0LjMwOTAwOCBMMTI3LjQ1OTM3OCwxMDkuMzA0OTA3IEwxMTkuMTM5NDE5LDEwOS4zMDQ5MDcgTDEyMC40MDk0ODgsMTA1LjE2MzU4MiBMMTI4LjUzOTc5MSwxMDUuMTYzNTgyIEwxMzAuMDQ2MTUyLDEwMC4zMTgwNDUgTDEwOS43MDMyOTIsMTAwLjMxODA0NSBMMTA4LjIyODAyMywxMDUuMTYzNTgyIEwxMTIuODQ5NzA0LDEwNS4xNjM1ODIgTDExMS42MTY5NDUsMTA5LjMwNDkwNyBMMTA2Ljk4MjgyNywxMDkuMzA0OTA3IEwxMDUuNDQ2OTMxLDExNC4zOTQ1MDggTDExMC4wNjcwNTcsMTE0LjM5NDUwOCBMMTA3LjM3MTQ2NSwxMjMuMjk1ODY5IEMxMDcuMDA3NywxMjQuNDc0MjE5IDEwNy41NDI0NjYsMTI0LjkyMzQ4NCAxMDcuODgxMzU4LDEyNS40NzA2ODYgQzEwOC4yMjgwMjMsMTI2LjAwMzg5NyAxMDguNTc5MzUyLDEyNi4zNTY3OCAxMDkuMzY5MDY0LDEyNi41NTczMTcgQzExMC4xODM2NDksMTI2LjczOTIgMTEwLjc0MTczMywxMjYuODQ4MDE4IDExMS41MDAzNTQsMTI2Ljg0ODAxOCBMMTIwLjg3MTE5LDEyNi44NDgwMTggTDEyMi41NDA3NzgsMTIxLjMwNDQ4OCBMMTE4LjM4NzAxNiwxMjEuODc1MDA5IEMxMTcuNTg0ODY4LDEyMS44NzUwMDkgMTE1LjM2MzQxNCwxMjEuNzc4NjI3IDExNS42MDU5MjQsMTIxLjAzNzEwNiBaIE0xMTYuNTU5MzMsODguODI4NjY2NSBMMTE0LjQ1MjkxMyw5Mi42MzU3NjMgQzExNC4wMDIwOTMsOTMuNDY3NDQ3NSAxMTMuNTk2MzU1LDkzLjk4MzU1OSAxMTMuMjMxMDM2LDk0LjIyMTQwNSBDMTEyLjkwOTI0NCw5NC40MjE5NDI1IDExMi4yNzE4NzgsOTQuNTA1ODg4IDExMS4zNDg0NzQsOTQuNTA1ODg4IEwxMTAuMjQ5NDA2LDk0LjUwNTg4OCBMMTA4Ljc4MDM1NSw5OS4zNzYyOTc1IEwxMTIuNDMwNDQyLDk5LjM3NjI5NzUgQzExNC4xODU1Myw5OS4zNzYyOTc1IDExNS41MzMzMjYsOTguNzMyNzEzNSAxMTYuMTc2OTExLDk4LjQxMDkyMSBDMTE2Ljg2ODY4Niw5OC4wNDA5MzggMTE3LjA1MDU2OCw5OC4yNTIzNTcgMTE3LjU4NTMzNCw5Ny43MzYyNDYgTDExOC44MTgwOTQsOTYuNjY4MjY5IEwxMzAuMjE2MDY0LDk2LjY2ODI2OSBMMTMxLjcyODY0Myw5MS41OTczMjI1IEwxMjMuMzg1MzY1LDkxLjU5NzMyMjUgTDEyNC44NDE5OCw4OC44Mjg2NjY1IEwxMTYuNTU5MzMsODguODI4NjY2NSBaIE0xMzMuMzg2NDE2LDEyMS4xMzQ4ODcgQzEzMy4xOTIwOTcsMTIwLjg1NTA2NyAxMzMuMzMyMDA3LDEyMC4zNjIyNzUgMTMzLjYyODkyNiwxMTkuMzM2MjcxIEwxMzYuNzQ0MjQ3LDEwOS4wMjQ5MzIgTDE0Ny44MjY2NDQsMTA5LjAyNDkzMiBDMTQ5LjQ0MTgyMywxMDkuMDAxNjE0IDE1MC42MDc3MzYsMTA4Ljk4Mjk1OSAxNTEuMzY2MzU3LDEwOC45Mjg1NSBDMTUyLjE4MDk0MiwxMDguODQzMDQ5IDE1My4wNjcwMzcsMTA4LjU1MjM0OCAxNTQuMDMyNDEzLDEwOC4wMzAwMTkgQzE1NS4wMjg4ODEsMTA3LjQ4MjgxNyAxNTUuNTM4NzczLDEwNi45MDYwNzggMTU1Ljk2OTM4NCwxMDYuMjQzODM5IEMxNTYuNDQ5NzQsMTA1LjU4MzE1NSAxNTcuMjIwNzk4LDEwNC4xMzc0MjIgMTU3Ljg4MzAzNywxMDEuOTA4MTk2IEwxNjEuNzk4OTUyLDg4Ljg1OTI5MSBMMTUwLjI5ODM4MSw4OC45MjYxMzcgQzE1MC4yOTgzODEsODguOTI2MTM3IDE0Ni43NTcxMTMsODkuNDQ4NDY2IDE0NS4xOTc4OTgsOTAuMDI1MjA0NSBDMTQzLjYyNDY5Miw5MC42Njg3ODkgMTQxLjM3NjgxLDkyLjQ2NTg1MDUgMTQxLjM3NjgxLDkyLjQ2NTg1MDUgTDE0Mi40MTUyNTEsODguODg4ODI3NSBMMTM1LjMxMDk1LDg4Ljg4ODgyNzUgTDEyNS4zNjQ5MzEsMTIxLjg3NDg1NCBDMTI1LjAxMjA0OCwxMjMuMTU1ODAzIDEyNC43NzU3NTYsMTI0LjA4NTQyNSAxMjQuNzIxMzQ3LDEyNC42NDM1MDkgQzEyNC43MDI2OTIsMTI1LjI0NTEyMSAxMjUuNDc5OTY4LDEyNS44NDA1MTQgMTI1Ljk4MzY0MywxMjYuMjg5Nzc5IEMxMjYuNTc5MDM2LDEyNi43MzkwNDUgMTI3LjQ1ODkxMSwxMjYuNjY1OTgxIDEyOC4zMDMwMzMsMTI2LjczOTA0NSBDMTI5LjE5MDY4MiwxMjYuODA1ODkxIDEzMC40NTI5NzgsMTI2Ljg0Nzg2MyAxMzIuMTk1NjI5LDEyNi44NDc4NjMgTDEzNy42NTUyMTQsMTI2Ljg0Nzg2MyBMMTM5LjMzMTAyLDEyMS4xODkyOTYgTDEzNC40NDM1MTEsMTIxLjY1MDk5OCBDMTMzLjkyMTE4MiwxMjEuNjUwOTk4IDEzMy41NDM0MjYsMTIxLjM3MTE3OCAxMzMuMzg2NDE2LDEyMS4xMzQ4ODcgWiBNMTM4Ljc1NDI4MiwxMDIuMDYwNTQxIEwxNTAuMzk0NzYzLDEwMi4wNjA1NDEgTDE0OS42NTQ3OTcsMTA0LjM3OTkzMiBDMTQ5LjU1MDY0MiwxMDQuNDM0MzQxIDE0OS4zMDE5MTMsMTA0LjI2NDg5NSAxNDguMTE3MzQ1LDEwNC40MDQ4MDUgTDEzOC4wMzc2MzQsMTA0LjQwNDgwNSBMMTM4Ljc1NDI4MiwxMDIuMDYwNTQxIFogTTE0MS4wODYxMDksOTQuMjgxNTY2NSBMMTUyLjgyNDUyNiw5NC4yODE1NjY1IEwxNTEuOTgwNDA1LDk3LjA3NTA5NSBDMTUxLjk4MDQwNSw5Ny4wNzUwOTUgMTQ2LjQ0Nzc1Nyw5Ny4wMjA2ODYgMTQ1LjU2MTY2Myw5Ny4xODM5MTM1IEMxNDEuNjYyODQ3LDk3Ljg1ODU4OSAxMzkuMzg1NDMsOTkuOTQxNjg4IDEzOS4zODU0Myw5OS45NDE2ODggTDE0MS4wODYxMDksOTQuMjgxNTY2NSBaIE0xNDkuOTE1MzM5LDExMi4xNDY5MzcgQzE0OS44MTg5NTcsMTEyLjQ5MzYwMiAxNDkuNjY2NjExLDExMi43MDUwMjEgMTQ5LjQ1MzYzOCwxMTIuODYzNTg1IEMxNDkuMjE3MzQ1LDExMy4wMTU5MzEgMTQ4LjgzNDkyNiwxMTMuMDcwMzQgMTQ4LjI2NDQwNiwxMTMuMDcwMzQgTDE0Ni42MDU2OTksMTEzLjA3MDM0IEwxNDYuNzAzNjM2LDExMC4yNDU3MjEgTDEzOS44MDQ1MzcsMTEwLjI0NTcyMSBMMTM5LjUyNDcxOCwxMjQuMDU0ODAxIEMxMzkuNTEzODM2LDEyNS4wNTEyNjggMTM5LjYxMDIxOCwxMjUuNjI4MDA3IDE0MC4zMzkzMDMsMTI2LjA4OTcwOSBDMTQxLjA2ODM4NywxMjYuNjY2NDQ3IDE0My4zMTQ3MTQsMTI2LjczOTUxMSAxNDYuMzM4MzE2LDEyNi43Mzk1MTEgTDE1MC42NjE1MjQsMTI2LjczOTUxMSBMMTUyLjIyMjI5NCwxMjEuNTcwNjI4IEwxNDguNDU4NzI0LDEyMS43NzczODMgTDE0Ny4yMDczMTEsMTIxLjg1MDQ0NyBDMTQ3LjAzNjMxLDEyMS43NzczODMgMTQ2Ljg3MzA4MiwxMjEuNzEwNTM3IDE0Ni42OTEyLDEyMS41Mjg2NTUgQzE0Ni41MzI2MzUsMTIxLjM3MTY0NSAxNDYuMjY1MjUzLDEyMS40NjgwMjggMTQ2LjMwODc4LDEyMC40NzE1NiBMMTQ2LjMzODMxNiwxMTYuOTMxODQ3IEwxNTAuMjg1MzIzLDExNi43Njg2MTkgQzE1Mi40MTY2MTMsMTE2Ljc2ODYxOSAxNTMuMzI3NTgsMTE2LjA3NTI4OCAxNTQuMTA0ODU1LDExNS40MTQ2MDQgQzE1NC44NDYzNzYsMTE0Ljc4MTkwMiAxNTUuMDg4ODg2LDExNC4wNTQzNzIgMTU1LjM2ODcwNiwxMTMuMDcwMzQgTDE1Ni4wMzA5NDUsMTA5LjkzNjM2NSBMMTUwLjYwNzExNCwxMDkuOTM2MzY1IEwxNDkuOTE1MzM5LDExMi4xNDY5MzcgWiIgZmlsbD0iI0ZFRkVGRSI+PC9wYXRoPgoJPC9nPgo8L3N2Zz4K" alt="UnionPay"></span>
+        </div>
+      </div>
+
+      <!-- Electronic money -->
+      <div class="pay__card pay__card--off reveal">
+        <div class="pay__head">
+          <span class="pay__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 12h3"/><path d="M14.5 9.6a3.4 3.4 0 0 1 0 4.8"/><path d="M17.2 7.4a6.6 6.6 0 0 1 0 9.2"/></svg>
+          </span>
+          <span class="pay__status pay__status--no">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            <span data-i18n="pay.no">Not available</span>
+          </span>
+        </div>
+        <h3 class="pay__name" data-i18n="pay.emoney">Electronic money</h3>
+        <div class="pay__logos">
+          <span class="plogo plogo--na" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/></svg>
+          </span>
+          <span class="plogo plogo--na" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M14.5 9.6a3.4 3.4 0 0 1 0 4.8"/><path d="M17.2 7.4a6.6 6.6 0 0 1 0 9.2"/></svg>
+          </span>
+          <span class="plogo plogo--na" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H18a2 2 0 0 1 2 2v1"/><rect x="3" y="7.5" width="18" height="12" rx="2.5"/><path d="M16.5 13.5h2"/></svg>
+          </span>
+        </div>
+        <p class="pay__meta" data-i18n="pay.emoney.meta">IC cards and other electronic money are not accepted.</p>
+      </div>
+
+      <!-- QR code payment -->
+      <div class="pay__card reveal">
+        <div class="pay__head">
+          <span class="pay__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h7.2v7.2H3V3zm2.1 2.1v3h3v-3h-3zM13.8 3H21v7.2h-7.2V3zm2.1 2.1v3h3v-3h-3zM3 13.8h7.2V21H3v-7.2zm2.1 2.1v3h3v-3h-3zM13.8 13.8H17V17h-3.2v-3.2zm4.2 0H21V17h-3v-3.2zM13.8 17.9H17V21h-3.2v-3.1zm4.1 0h3.1V21H18v-3.1z"/></svg>
+          </span>
+          <span class="pay__status pay__status--yes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span data-i18n="pay.yes">Available</span>
+          </span>
+        </div>
+        <h3 class="pay__name" data-i18n="pay.qr">QR code payment</h3>
+        <div class="pay__logos">
+          <span class="plogo"><img class="lg-w" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjMwIiB2aWV3Qm94PSIwIDAgMTIwIDMwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8bWFzayBpZD0ibWFzazBfMjhfODY5OSIgc3R5bGU9Im1hc2stdHlwZTpsdW1pbmFuY2UiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjAiIHk9IjAiIHdpZHRoPSIzMSIgaGVpZ2h0PSIzMSI+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDMwLjAzMDlWMzAuMDA3NUgwVjBaIiBmaWxsPSJ3aGl0ZSIvPgo8L21hc2s+CjxnIG1hc2s9InVybCgjbWFzazBfMjhfODY5OSkiPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTI1LjU5MSAtMC4wMDAzMDUxNzZDMjguMDMyOSAtMC4wMDAzMDUxNzYgMzAuMDMxIDEuOTk2NTggMzAuMDMxIDQuNDM2NjVWMjUuNTcwNkMzMC4wMzEgMjguMDEwNyAyOC4wMzI5IDMwLjAwNzIgMjUuNTkxIDMwLjAwNzJMNC40NDA0MiAzMC4wMDc2QzEuOTk4NDUgMzAuMDA3NiAwIDI4LjAxMDcgMCAyNS41NzA2VjkuMzkwNTFMMC4wMTE4NzI4IDQuMTk4OTVDMC4xMzc4MDkgMS44Njg2MiAyLjA3ODU5IC0wLjAwMDMwNTE3NiA0LjQ0MDg1IC0wLjAwMDMwNTE3NkgyNS41OTFaIiBmaWxsPSJ3aGl0ZSIvPgo8L2c+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNNzAuMjU4IDI0LjgzNkM2OS4xMjAzIDI3LjM0OSA2Ny4yNDU3IDI3LjY3NjkgNjYuNDA5NSAyNy43NzMxQzY1LjUzMDUgMjcuODc0OCA2NC41ODc1IDI3LjgzMzcgNjQuNTg3NSAyNy44MzM3VjI1Ljc3OTJDNjYuMjU2NSAyNS43NzkyIDY3LjE2NiAyNS45MDk3IDY4LjE0OTMgMjMuOTU5TDY4LjgxOCAyMi4yNjYzTDYyLjY2NjYgMTAuMDM1MUg2Ni41OTU3TDcwLjYyOSAxOC4xNjU4TDc0LjE5NTEgMTAuMDM2OEg3Ni43NDlDNzYuNzQ5IDEwLjAzNjggNzEuMzk2MSAyMi4zMjMxIDcwLjI1OCAyNC44MzZaTTU1LjkwNjggMjEuODEwOUM1NC4yNzk0IDIxLjgxMDkgNTMuMTExMiAyMC42MTE4IDUzLjExMTIgMTguODQwN0M1My4xMTEyIDE3LjA2OTMgNTQuNjcyOCAxNi4wMjYxIDU2LjA5NzIgMTYuMDI2MUM1Ni44MTM4IDE2LjAyNjEgNTcuNDk3NyAxNi4yMjM2IDU3Ljc2MTkgMTYuNDUwMlYyMC45OTFDNTcuMzAzMSAyMS4zODkzIDU2Ljc2ODggMjEuODEwOSA1NS45MDY4IDIxLjgxMDlaTTU1Ljc0ODIgMTAuMDM2OEM1Mi45MTE5IDEwLjAzNjggNTEuNDU2MiAxMC43MzI1IDUxLjQ1NjIgMTAuNzMyNUw1MS44MDMgMTEuNzg0MUM1MS44MDMgMTEuNzg0MSA1Mi44NzA3IDExLjI4OTIgNTQuOTYzNyAxMS4yODkyQzU3LjI4ODcgMTEuMjg5MiA1Ny43NjE5IDEyLjQxNzkgNTcuNzYxOSAxMy45NTY4TDU3LjczMTQgMTQuNjQ0OUM1Ny4yMzQ0IDE0LjQ5ODMgNTYuMDY5NiAxNC4zMDU1IDU0Ljg3NjQgMTQuMzA1NUM1My4xMDM5IDE0LjMwNTUgNTAuMTc1NiAxNS4zOTg2IDUwLjE3NTYgMTguOTYzMkM1MC4xNzU2IDIyLjM1OTUgNTIuNzU0NSAyMy40NjY3IDU0LjU4NTkgMjMuNDY2N0M1Ni4wOTY3IDIzLjQ2NjcgNTcuMDE2IDIzLjAwMDIgNTcuNzYxOSAyMi41MzgzVjIzLjIzNDlINjEuNTA1NlYxMy45NTY4QzYxLjUwNTYgMTEuMDIyNyA1OC41ODQ5IDEwLjAzNjggNTUuNzQ4MiAxMC4wMzY4Wk00MC4wMDAyIDE1LjQ0MVY3LjQwODE0QzQwLjAwMDIgNy40MDgxNCA0MS4xNTUzIDcuNDEyOCA0Mi40NTE5IDcuNDEyOEM0NC4yOTA1IDcuNDEyOCA0Ni4zMTg2IDguODA3MTggNDYuMzE4NiAxMS4xOTY0QzQ2LjMxODYgMTMuNTg1NiA0NC4yOTA1IDE1LjQ0MzUgNDIuNDUyNCAxNS40NDM1QzQwLjY2OTMgMTUuNDQzNSA0MC4wMDAyIDE1LjQ0MSA0MC4wMDAyIDE1LjQ0MVpNNDIuNDUxOSA1LjYwNzg1SDQwLjAwMDJIMzcuMTMxMkMzNi42NDU3IDUuNjA3ODUgMzYuMjUyMiA2LjAwMDYyIDM2LjI1MjIgNi40ODU3NVYyMy4yMzQ5SDQwLjAwMDJWMTcuMjQxN0M0MC4wMDAyIDE3LjI0MTcgNDEuMDkyNSAxNy4yNDM4IDQyLjQ1MjMgMTcuMjQzOEM0Ni4wNzk1IDE3LjI0MzggNDkuMzY2MSAxNC45ODM0IDQ5LjM2NjEgMTEuMTUyM0M0OS4zNjYxIDcuMzIyNTUgNDYuMDc5NSA1LjYwNzg1IDQyLjQ1MTkgNS42MDc4NVpNMTEzLjExIDI0LjgzNkMxMTEuOTcxIDI3LjM0OSAxMTAuMDk4IDI3LjY3NjkgMTA5LjI2MSAyNy43NzMxQzEwOC4zODEgMjcuODc0OCAxMDcuNDM5IDI3LjgzMzcgMTA3LjQzOSAyNy44MzM3VjI1Ljc3OTJDMTA5LjEwOCAyNS43NzkyIDExMC4wMTcgMjUuOTA5NyAxMTEuMDAyIDIzLjk1OUwxMTEuNjY5IDIyLjI2NjNMMTA1LjUxOCAxMC4wMzUxSDEwOS40NDhMMTEzLjQ4MSAxOC4xNjU4TDExNy4wNDcgMTAuMDM2OEgxMTkuNkMxMTkuNiAxMC4wMzY4IDExNC4yNDggMjIuMzIzMSAxMTMuMTEgMjQuODM2Wk05OC43NTg3IDIxLjgxMDlDOTcuMTMwOCAyMS44MTA5IDk1Ljk2MzUgMjAuNjExOCA5NS45NjM1IDE4Ljg0MDdDOTUuOTYzNSAxNy4wNjkzIDk3LjUyNDcgMTYuMDI2MSA5OC45NDg2IDE2LjAyNjFDOTkuNjY2MSAxNi4wMjYxIDEwMC4zNDkgMTYuMjIzNiAxMDAuNjEzIDE2LjQ1MDJWMjAuOTkxQzEwMC4xNTUgMjEuMzg5MyA5OS42MTk5IDIxLjgxMDkgOTguNzU4NyAyMS44MTA5Wk05OC41OTk2IDEwLjAzNjhDOTUuNzYyOSAxMC4wMzY4IDk0LjMwNzYgMTAuNzMyNSA5NC4zMDc2IDEwLjczMjVMOTQuNjU0NSAxMS43ODQxQzk0LjY1NDUgMTEuNzg0MSA5NS43MjMgMTEuMjg5MiA5Ny44MTQ4IDExLjI4OTJDMTAwLjE0IDExLjI4OTIgMTAwLjYxMyAxMi40MTc5IDEwMC42MTMgMTMuOTU2OEwxMDAuNTg0IDE0LjY0NDlDMTAwLjA4NSAxNC40OTgzIDk4LjkyMDYgMTQuMzA1NSA5Ny43Mjc4IDE0LjMwNTVDOTUuOTU1IDE0LjMwNTUgOTMuMDI2NiAxNS4zOTg2IDkzLjAyNjYgMTguOTYzMkM5My4wMjY2IDIyLjM1OTUgOTUuNjA2IDIzLjQ2NjcgOTcuNDM3IDIzLjQ2NjdDOTguOTQ4MiAyMy40NjY3IDk5Ljg2NzkgMjMuMDAwMiAxMDAuNjEzIDIyLjUzODNWMjMuMjM0OUgxMDQuMzU4VjEzLjk1NjhDMTA0LjM1OCAxMS4wMjI3IDEwMS40MzYgMTAuMDM2OCA5OC41OTk2IDEwLjAzNjhaTTgyLjg1MTIgMTUuNDQxVjcuNDA4MTRDODIuODUxMiA3LjQwODE0IDg0LjAwNzEgNy40MTI4IDg1LjMwMzQgNy40MTI4Qzg3LjE0MiA3LjQxMjggODkuMTcwNSA4LjgwNzE4IDg5LjE3MDUgMTEuMTk2NEM4OS4xNzA1IDEzLjU4NTYgODcuMTQyIDE1LjQ0MzUgODUuMzAzNCAxNS40NDM1QzgzLjUyMTIgMTUuNDQzNSA4Mi44NTEyIDE1LjQ0MSA4Mi44NTEyIDE1LjQ0MVpNODUuMzAzNCA1LjYwNzg1SDgyLjg1MTJINzkuOTgyN0M3OS40OTcyIDUuNjA3ODUgNzkuMTAzNyA2LjAwMDYyIDc5LjEwMzcgNi40ODU3NVYyMy4yMzQ5SDgyLjg1MTJWMTcuMjQxN0M4Mi44NTEyIDE3LjI0MTcgODMuOTQzNSAxNy4yNDM4IDg1LjMwMzQgMTcuMjQzOEM4OC45MzA5IDE3LjI0MzggOTIuMjE3NiAxNC45ODM0IDkyLjIxNzYgMTEuMTUyM0M5Mi4yMTc2IDcuMzIyNTUgODguOTMwOSA1LjYwNzg1IDg1LjMwMzQgNS42MDc4NVoiIGZpbGw9IiMzRjNBMzkiLz4KPG1hc2sgaWQ9Im1hc2sxXzI4Xzg2OTkiIHN0eWxlPSJtYXNrLXR5cGU6bHVtaW5hbmNlIiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSIwIiB5PSIwIiB3aWR0aD0iMzEiIGhlaWdodD0iMzEiPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMC4wMzA5VjMwLjAwNzVIMFYwWiIgZmlsbD0id2hpdGUiLz4KPC9tYXNrPgo8ZyBtYXNrPSJ1cmwoI21hc2sxXzI4Xzg2OTkpIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yNS41OTEgLTAuMDAwMzA1MTc2SDQuNDQwODVDMi4wNzg1OCAtMC4wMDAzMDUxNzYgMC4xMzc4MDcgMS44Njg2MiAwLjAxMTg3MDYgNC4xOTg5NUMxNy43MTkzIDMuNjk4OTkgMjYuMzMyNiA5Ljg1NTMgMjQuOTgwNCAxNS45OTIxQzIzLjc2MjUgMjEuNTE4IDE4LjE0NDYgMjMuNjM2NSA5LjAxNTI2IDI0LjMzMjJMNy42NDk4OSAzMC4wMDcySDI1LjU5MUMyOC4wMzI5IDMwLjAwNzIgMzAuMDMxIDI4LjAxMDcgMzAuMDMxIDI1LjU3MDZWNC40MzY2NUMzMC4wMzEgMS45OTY1OCAyOC4wMzI5IC0wLjAwMDMwNTE3NiAyNS41OTEgLTAuMDAwMzA1MTc2Wk0yMy45MTA1IDE2LjAxOTJDMjQuNjE0NCAxMy4xNTI5IDE5Ljk5IDEwLjUwMTQgMTIuNTgzNSA5LjUwMDI1TDkuODk0NzEgMjAuNjc2OUMxNi4xMDIxIDIwLjk3MDYgMjMuMTUzMiAxOS4xMDMzIDIzLjkxMDUgMTYuMDE5MlpNNS44NDg2MiAzMC4wMDc2SDQuNDQwNDJDMS45OTg0NSAzMC4wMDc2IDAgMjguMDEwNyAwIDI1LjU3MDZWOS4zOTA1MUMzLjk4NTAyIDguOTg4IDcuNzAxNjMgOC45OTYwNSAxMC45NjExIDkuMzEyOTdMNS44NDg2MiAzMC4wMDc2WiIgZmlsbD0iI0ZGMDAzMyIvPgo8L2c+Cjwvc3ZnPgo=" alt="PayPay"></span>
+          <span class="plogo"><img class="lg-w" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI3LjguMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IuODrOOCpOODpOODvF8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiCgkgeT0iMHB4IiB2aWV3Qm94PSIwIDAgNzQgMjQuOCIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNzQgMjQuODsiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLnN0MHtkaXNwbGF5Om5vbmU7fQoJLnN0MXtkaXNwbGF5OmlubGluZTtmaWxsOm5vbmU7fQoJLnN0MntmaWxsOiNCRjAwMDA7fQo8L3N0eWxlPgo8Zz4KCTxnIGNsYXNzPSJzdDAiPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik03NC4zLTMuOUgtMC4zYy0yLDAtMy42LDEuNi0zLjYsMy42djIzLjZjMCwyLDEuNiwzLjYsMy42LDMuNmg3NC42YzIsMCwzLjYtMS42LDMuNi0zLjZWLTAuMwoJCQlDNzcuOS0yLjMsNzYuMy0zLjksNzQuMy0zLjl6Ii8+Cgk8L2c+Cgk8Zz4KCQk8Zz4KCQkJPHBvbHlnb24gY2xhc3M9InN0MiIgcG9pbnRzPSIzLjQsMjQuOCAwLDIyIDIzLjMsMjIgCQkJIi8+CgkJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik03LjEsMTkuOXYtNi4yaDIuN2w0LjYsNi4yaDQuN2wtNS41LTcuNGMxLjctMS4yLDIuOS0zLjMsMi45LTUuNmMwLTMuOC0zLjEtNi45LTYuOS02LjlIMy40djE5LjlINy4xegoJCQkJIE03LjEsMy44aDIuNWMxLjcsMCwzLjEsMS40LDMuMSwzLjFTMTEuMywxMCw5LjYsMTBINy4xVjMuOHoiLz4KCQk8L2c+CgkJPGc+CgkJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik0zNy4yLDIuN0MzNS44LDEuNiwzNCwxLDMxLjgsMWgtNi4zdjE4LjloMy44di02LjJoMi41YzIuMywwLDQuMS0wLjYsNS40LTEuN2MxLjQtMS4xLDItMi43LDItNC43CgkJCQlDMzkuMyw1LjQsMzguNiwzLjgsMzcuMiwyLjd6IE0zNC4zLDkuN2MtMC43LDAuNS0xLjYsMC43LTIuOCwwLjdoLTIuMnYtNmgyLjJjMS4xLDAsMiwwLjIsMi44LDAuN2MwLjcsMC41LDEuMSwxLjIsMS4xLDIuMwoJCQkJQzM1LjQsOC40LDM1LDkuMiwzNC4zLDkuN3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MiIgZD0iTTUyLjMsNy4yYy0wLjQtMC45LTEtMS42LTEuOS0yLjFjLTAuOC0wLjUtMS44LTAuOC0yLjktMC44Yy0xLjMsMC0yLjQsMC4zLTMuNCwxcy0xLjgsMS42LTIuNCwyLjgKCQkJCWMtMC42LDEuMi0wLjksMi42LTAuOSw0LjJzMC4zLDIuOSwwLjksNC4xYzAuNiwxLjIsMS40LDIuMSwyLjQsMi44YzEsMC43LDIuMiwxLDMuNCwxYzEuMSwwLDItMC4zLDIuOS0wLjgKCQkJCWMwLjgtMC41LDEuNS0xLjIsMS45LTIuMWwwLjMsMi41aDMuMlY0LjdoLTMuMkw1Mi4zLDcuMnogTTUxLDE1LjZjLTAuNywwLjgtMS42LDEuMy0yLjcsMS4zYy0xLjEsMC0yLTAuNC0yLjctMS4zCgkJCQljLTAuNy0wLjgtMS4xLTEuOS0xLjEtMy4zczAuNC0yLjQsMS4xLTMuM2MwLjctMC44LDEuNi0xLjMsMi43LTEuM2MxLjEsMCwyLDAuNCwyLjcsMS4zYzAuNywwLjgsMS4xLDEuOSwxLjEsMy4zCgkJCQlTNTEuNywxNC43LDUxLDE1LjZ6Ii8+CgkJCTxwb2x5Z29uIGNsYXNzPSJzdDIiIHBvaW50cz0iNzQsNC43IDcwLDQuNyA2Ni4xLDEzLjggNjIuMiw0LjcgNTcuOSw0LjcgNjQsMTcuNSA2MC42LDI0LjIgNjQuNSwyNC4yIAkJCSIvPgoJCTwvZz4KCTwvZz4KPC9nPgo8L3N2Zz4K" alt="Rakuten Pay"></span>
+          <span class="plogo"><img class="lg-w" src="data:image/png;base64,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" alt="d Pay"></span>
+          <span class="plogo"><img class="lg-w" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbGxlZGJ5PSJwaS1hdXBheSIgdmlld0JveD0iMi41OSA4LjYzIDMyLjYzIDYuNzAiPjx0aXRsZSBpZD0icGktYXVwYXkiPmF1IFBBWTwvdGl0bGU+PHBhdGggZmlsbD0iI2ViNTUwNSIgZD0iTTE5LjU5MiAxMS4wMDJoLS44NTVjLS4wMDYgMC0uMDEyLjAwNC0uMDE2LjAwOC0uNjg1IDEuMDQ4LTEuNDc1IDIuMTAzLTIuMTE3IDIuNzA4LS4yMjEuMjExLS41NzQuNDY2LS44MDYuNDY2LS4xOTggMC0uMzA4LS4xODktLjE0OC0uNzlsMS4xNjgtNC4zNjJjLjAwMy0uMDEyLS4wMDMtLjAyLS4wMTUtLjAyLS4zMjctLjAwMy0xLjcwNy0uMDM5LTIuMTc2IDEuNzA2bC0uNDMzIDEuNjA5YTIuOTg4IDIuOTg4IDAgMCAxLS4zNjEuNzkxYy0uNTE0Ljc4NC0xLjIzOSAxLjExNS0xLjY2NiAxLjExNS0uMjYzIDAtLjQxMi0uMTEzLS40NjEtLjMxMy0uMDQ2LS4xOTUuMDQ4LS41OTMuMDk5LS43ODcuMDI5LS4xMDMuNDY2LTEuNzM5Ljc4MS0yLjkxOGwuMzE3LTEuMTgzdi0uMDA0YzAtLjAwOS0uMDA1LS4wMTUtLjAxNS0uMDE2LS4zMjctLjAwMy0xLjcwNS0uMDM5LTIuMTc0IDEuNzAxbC0uNTI0IDEuOTQ3YTIuMTUyIDIuMTUyIDAgMCAxLS4yNzMuNTc1Yy0uMzM2LjQ4Mi0uOTMuOTQ5LTEuMjQ3Ljk0OS0uMjI0IDAtLjMxMy0uMjEtLjE1OC0uNzlsMS4xNjctNC4zNjJjLjAwMy0uMDEyLS4wMDQtLjAxOS0uMDE0LS4wMTloLS41Yy0xLjgzOSAwLTMuMTQ5LjI5Ni00LjEyMy45MzEtMS42MzIgMS4wNjctMi4wNDQgMy4xNzktMi4wNDQgMy42MSAwIC40NjQuMTQzIDEuNDMyIDEuNzQ5IDEuNDMyaC4wNTdjLjk3My0uMDIgMS42NjItLjUzNCAyLjA3OC0xLjAxbC4wMzctLjA0M2MuMDA3LS4wMDcuMDE0LS4wMDUuMDE2LjAwNS4xNjcuOTI3IDEuMDE0IDEuMDAyIDEuMjc5IDEuMDAyIDEuMDAyIDAgMS43MzgtLjczMyAxLjk0Mi0xLjAwNS4wMDgtLjAwNy4wMTUtLjAwNi4wMTYuMDA0LjEwNS40NzYuNDc2IDEuMDQ5IDEuNzExIDEuMDQ5IDEuMDA0IDAgMS43MTItLjUyNyAyLjEzNy0xLjAxMWwuMDM1LS4wNDNjLjAwNy0uMDA4LjAxNS0uMDA2LjAxNS4wMDUuMTUzLjg1Ni44OTUgMS4wMDEgMS4yNjQgMS4wMDEuODE2IDAgMS40MDItLjM3MiAyLjA0OC0xLjA1Mi43NzUtLjgyIDEuNzkzLTIuMjQzIDIuMjE1LTIuODcuMDA2LS4wMS4wMDMtLjAxNy0uMDA5LS4wMTdNNy43NTUgOS43MmwtLjY3MSAyLjUwNmEzLjAzIDMuMDMgMCAwIDEtLjM5Ljg5MWMtLjUxNC43ODQtMS4xOTcgMS4xMTUtMS42NjYgMS4xMTUtLjUyMyAwLS41MzgtLjQzNy0uMzU5LTEuMTAyLjcwOC0yLjY0NiAyLjI5NC0zLjI2MSAzLjA3Mi0zLjQyNi4wMS0uMDAzLjAxNy4wMDQuMDE0LjAxNU0zMC4zMTcgMTQuOTg5SDI5LjE5bC0uMzk5LTEuMTY1aC0yLjE2M2wtLjQgMS4xNjVoLTEuMTI2bDIuMTkxLTUuOTc3aC44MzFsMi4xOTIgNS45NzdtLTMuMzY3LTIuMDkxaDEuNTM2bC0uNzU3LTIuMjE1LS43OCAyLjIxNVpNMzUgOS4wMTJoLTEuMjNsLTEuNDY4IDMuMDA3LTEuNDY5LTMuMDA3aC0xLjIyOWwyLjE2OSA0LjIwM3YxLjc3NGgxLjA1OHYtMS43NzRMMzUgOS4wMTJ6TTIzLjEwMiAxMy4xNjVjMS4xNDUgMCAyLjA3Ny0uOTMyIDIuMDc3LTIuMDc3cy0uOTMyLTIuMDc3LTIuMDc3LTIuMDc3aC0yLjMwNnY1Ljk3N2gxLjA1N3YtMS44MjRoMS4yNDltLTEuMjUtLjk1OVY5Ljk3N2gxLjE1NmMuNjE0IDAgMS4xMTQuNSAxLjExNCAxLjExNHMtLjUgMS4xMTQtMS4xMTQgMS4xMTRoLTEuMTU2WiIvPjwvc3ZnPg==" alt="au PAY"></span>
+          <span class="plogo"><img class="lg-m" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMTY3N0ZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+QWxpcGF5PC90aXRsZT48cGF0aCBkPSJNMTkuNjk1IDE1LjA3YzMuNDI2IDEuMTU4IDQuMjAzIDEuMjIgNC4yMDMgMS4yMlYzLjg0NmMwLTIuMTI0LTEuNzA1LTMuODQ1LTMuODEtMy44NDVIMy45MTRDMS44MDguMDAxLjEwMiAxLjcyMi4xMDIgMy44NDZ2MTYuMzFjMCAyLjEyMyAxLjcwNiAzLjg0NSAzLjgxMyAzLjg0NWgxNi4xNzNjMi4xMDUgMCAzLjgxLTEuNzIyIDMuODEtMy44NDV2LS4xNTdzLTYuMTktMi42MDItOS4zMTUtNC4xMTljLTIuMDk2IDIuNjAyLTQuOCA0LjE4MS03LjYwNyA0LjE4MS00Ljc1IDAtNi4zNjEtNC4xOS00LjExMi02Ljk0OS40OS0uNjAyIDEuMzI0LTEuMTc1IDIuNjE3LTEuNDk3IDIuMDI1LS41MDIgNS4yNDcuMzEzIDguMjY2IDEuMzE3YTE2Ljc5NiAxNi43OTYgMCAwIDAgMS4zNDEtMy4zMDJINS43ODF2LS45NTJoNC43OTlWNi45NzVINC43N3YtLjk1M2g1LjgxVjMuNTkxczAtLjQwOS40MTEtLjQwOWgyLjM0N3YyLjg0aDUuNzQ0di45NTFoLTUuNzQ0djEuNzA0aDQuNjlhMTkuNDUzIDE5LjQ1MyAwIDAgMS0xLjk4NiA1LjA2YzEuNDI0LjUyIDIuNzAyIDEuMDExIDMuNjU0IDEuMzMzbS0xMy44MS0yLjAzMmMtLjU5Ni4wNi0xLjcxLjMyNS0yLjMyMS44NjktMS44MyAxLjYwOC0uNzM1IDQuNTUgMi45NjggNC41NSAyLjE1MSAwIDQuMzAxLTEuMzg4IDUuOTktMy42MS0yLjQwMy0xLjE4Mi00LjQzOC0yLjAyOC02LjYzNy0xLjgwOSIvPjwvc3ZnPg==" alt="Alipay"></span>
+          <span class="plogo"><img class="lg-wide" src="data:image/png;base64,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" alt="WeChat Pay"></span>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="pay__note reveal">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+      <span data-i18n="pay.note">Payment methods accepted at Tenjin Wagyu. Please ask our staff if you have any questions.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============================ UBER EATS ============================ -->
+<section class="section ue" id="order" aria-labelledby="ue-title">
+  <div class="container ue__grid">
+    <a class="ue__logo reveal" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" aria-label="Order Tenjin Wagyu on Uber Eats" data-i18n-aria="a11y.ueLogo">
+      <img src="https://i.ibb.co/mCYXzJSW/Uber-Eats-Logo.png" alt="Uber Eats logo — order Tenjin Wagyu on Uber Eats" width="196" height="196" data-img="ue" loading="lazy">
+    </a>
+
+    <div class="reveal">
+      <span class="kicker kicker--light" data-i18n="ue.kicker">Delivery</span>
+      <h2 class="ue__title" id="ue-title" data-i18n="ue.title">Your favorite burger, delivered.</h2>
+      <p class="ue__copy">
+        <span data-i18n="ue.p1">Can't make it to us?</span><br>
+        <span data-i18n="ue.p2">Enjoy Tenjin Wagyu wherever you are.</span><br>
+        <b data-i18n="ue.p3">Order online through Uber Eats.</b>
+      </p>
+      <div class="ue__cta">
+        <a class="btn btn--ue" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="ue.cta">Order on Uber Eats</span>
+          <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+        </a>
+        <span class="ue__note" data-i18n="ue.note">Opens the Tenjin Wagyu store on Uber Eats</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="foot">
+  <div class="container">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <img src="https://i.ibb.co/fVcD0vF9/logo.png" alt="Tenjin Wagyu Burger logo" width="132" height="132" data-img="logo" loading="lazy">
+        <p class="foot__name" data-i18n="foot.name">Tenjin Wagyu</p>
+        <p class="foot__tag" data-i18n="foot.tag">A good burger. A memorable experience.</p>
+        <p class="foot__loc">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <span data-i18n="foot.loc">Fukuoka, Japan.</span>
+        </p>
+
+        <div class="foot__share">
+          <h4 data-i18n="foot.share">Share</h4>
+          <div class="share">
+            <a class="share__btn share__btn--fb" href="https://www.facebook.com/share.php?u=https://tenjinwagyuburger.owst.jp/seats" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook" data-i18n-aria="a11y.shareFb">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+            </a>
+            <a class="share__btn share__btn--x" href="https://twitter.com/intent/tweet?url=https://tenjinwagyuburger.owst.jp/seats" target="_blank" rel="noopener noreferrer" aria-label="Share on X" data-i18n-aria="a11y.shareX">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4 data-i18n="foot.explore">Explore</h4>
+        <ul class="foot__list">
+          <li><a href="#menu" data-i18n="nav.menu">Menu</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#halal" data-i18n="nav.halal">Halal</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#location" data-i18n="nav.location">Location</a></li>
+          <li><a href="#hours" data-i18n="nav.hours">Hours</a></li>
+          <li><a href="#payments" data-i18n="nav.payments">Payments</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 data-i18n="foot.reservation">Reservation</h4>
+        <ul class="foot__list">
+          <li>
+            <a class="foot__phone" href="tel:+81922352107" dir="ltr">+81 92-235-2107</a>
+          </li>
+          <li>
+            <a href="https://drive.google.com/file/d/1-Ze8ctk0Kg0_cCmXcqZi_0jqLheW8E24/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+              <span data-i18n="foot.fullMenu">Full menu (PDF)</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+              <span data-i18n="foot.maps">Google Maps</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3z" opacity="0"/><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 12h8"/></svg>
+              <span data-i18n="foot.ueats">Uber Eats</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 17.27 5.18 3.13-1.37-5.89 4.57-3.96-6.02-.52L12 4.5 9.64 10.03l-6.02.52 4.57 3.96-1.37 5.89z"/></svg>
+              <span data-i18n="foot.greviews">Google Reviews</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <span data-i18n="foot.rights">© 2026 Tenjin Wagyu. All rights reserved.</span>
+      <span class="foot__badges">
+        <span class="badge" data-i18n="badge.halal">100% HALAL</span>
+      </span>
+      <span data-i18n="foot.made">Premium Wagyu burgers · Tenjin, Fukuoka</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+'use strict';
+
+/* ==========================================================
+   1. TRANSLATION DICTIONARY  (en / ja / ar)
+   English is the default language.
+   ========================================================== */
+var I18N = {
+  en: {
+    'meta.title': 'Tenjin Wagyu — Premium Wagyu Burgers in Fukuoka',
+    'meta.desc': 'Tenjin Wagyu — 100% halal premium Wagyu burgers in Tenjin, Fukuoka. Dine in, order on Uber Eats, get directions or call to reserve.',
+
+    'a11y.skip': 'Skip to content',
+    'a11y.home': 'Tenjin Wagyu — back to top',
+    'a11y.primary': 'Primary navigation',
+    'a11y.lang': 'Choose language',
+    'a11y.openMenu': 'Open menu',
+    'a11y.closeMenu': 'Close menu',
+    'a11y.mobile': 'Site menu',
+    'a11y.hero': 'Tenjin Wagyu — premium Wagyu burgers in Fukuoka',
+    'a11y.scroll': 'Scroll to the menu',
+    'a11y.revTrack': 'Guest reviews — scroll sideways for more',
+    'a11y.prev': 'Previous review',
+    'a11y.next': 'Next review',
+    'a11y.phone': 'Call +81 92-235-2107',
+    'a11y.ueLogo': 'Order Tenjin Wagyu on Uber Eats',
+    'a11y.shareFb': 'Share Tenjin Wagyu on Facebook',
+    'a11y.shareX': 'Share Tenjin Wagyu on X',
+
+    'nav.home': 'Home',
+    'nav.menu': 'Menu',
+    'nav.about': 'About',
+    'nav.halal': 'Halal',
+    'nav.reviews': 'Reviews',
+    'nav.location': 'Location',
+    'nav.hours': 'Hours',
+    'nav.payments': 'Payments',
+    'nav.reserve': 'Reserve',
+    'nav.order': 'Order',
+    'nav.orderOnline': 'Order online',
+
+    'badge.halal': '100% Halal',
+
+    'hero.l1': 'A good burger.',
+    'hero.l2': 'A better experience.',
+    'hero.sub': 'Discover the taste of Wagyu in the heart of Fukuoka.',
+    'hero.support': 'Quality, flavor and a burger worth coming back for.',
+    'hero.viewMenu': 'View our menu',
+    'hero.findUs': 'Find us',
+    'hero.order': 'Order online',
+    'hero.meta1': 'Premium Wagyu · Fukuoka',
+    'hero.meta2': 'Dine in · Delivery · Uber Eats',
+    'hero.meta3': 'Tenjin, Hakata',
+    'hero.scroll': 'Scroll',
+
+    'menu.kicker': 'The menu',
+    'menu.title': 'Our menu',
+    'menu.sub': 'Find your favorite.',
+    'menu.copy': 'Explore our menu and discover your next favorite burger.',
+    'menu.cta': 'View full menu',
+    'menu.file': 'Tenjin Wagyu — full menu (PDF)',
+    'menu.openTab': 'Open in new tab',
+    'menu.iframeTitle': 'Tenjin Wagyu full menu',
+    'menu.fallbackTitle': 'The menu could not be embedded in this browser.',
+    'menu.note': 'The menu is the official Tenjin Wagyu document, served straight from Google Drive — so it always stays up to date.',
+    'menu.order': 'Order on Uber Eats',
+
+    'about.kicker': 'About us',
+    'about.title': 'More than just a burger.',
+    'about.p1': 'Discover Tenjin Wagyu, where the burger takes center stage.',
+    'about.p2': "We believe a great burger is all about the details — quality ingredients, great flavor and an experience worth coming back for.",
+    'about.p3': "Whether you're exploring the streets of Tenjin, visiting Fukuoka or simply craving a great burger, Tenjin Wagyu is here to make your stop worth it.",
+    'about.li1': 'Premium Wagyu, grilled to order',
+    'about.li2': '100% halal — everyone is welcome',
+    'about.li3': 'In Tenjin, Hakata — Fukuoka',
+    'about.stampNum': 'A5',
+    'about.stampLabel': 'Kyushu wagyu · halal menu',
+
+    'halal.kicker': 'For everyone',
+    'halal.title': '100% halal. Every bite.',
+    'halal.sub': 'Enjoy your burger with confidence.',
+    'halal.copy': 'Tenjin Wagyu welcomes everyone to enjoy a delicious burger experience, including Muslim travelers exploring Fukuoka.',
+    'halal.t1': '100% halal menu',
+    'halal.t2': 'Muslim friendly',
+    'halal.t3': 'Tourist friendly',
+    'halal.t4': 'English · 日本語 · العربية',
+
+    'seal.num': '100%',
+    'seal.word': 'Halal',
+
+    'rev.kicker': 'Google reviews',
+    'rev.title': 'What our guests say.',
+    'rev.sub': 'Real experiences from our visitors.',
+    'rev.scoreLabel': 'Google rating',
+    'rev.count': '163 reviews',
+    'rev.cta': 'View all Google reviews',
+
+    'loc.kicker': 'Find us',
+    'loc.title': 'Find us in Tenjin.',
+    'loc.sub': 'Your next burger stop in Fukuoka.',
+    'loc.copy': "Whether you're exploring the city, shopping in Tenjin or visiting Fukuoka, stop by Tenjin Wagyu for your next burger.",
+    'loc.addressLabel': 'Address',
+    'loc.address': '〒812-0044 Fukuoka, Hakata Ward, Chiyo 4-Chome 30-8, EF Park Kencho-mae 101',
+    'loc.cta': 'Get directions',
+    'loc.iframeTitle': 'Map showing Tenjin Wagyu in Fukuoka',
+
+    'hours.kicker': 'Opening hours',
+    'hours.title': 'When to visit.',
+    'hours.sub': 'We look forward to welcoming you.',
+    'hours.note': 'Kitchen hours may change on public holidays — please call ahead if you are travelling a long way to visit.',
+
+    'res.kicker': 'Reservations',
+    'res.title': 'Reserve your visit.',
+    'res.sub': 'Planning to visit? Contact us directly.',
+    'res.cta': 'Call to reserve',
+    'res.hint': 'Tap the number to open your phone dialer. We are happy to help in English, 日本語 or العربية.',
+
+    'pay.kicker': 'How to pay',
+    'pay.title': 'Payment methods.',
+    'pay.sub': 'Pay the way that suits you.',
+    'pay.cards': 'Credit cards',
+    'pay.emoney': 'Electronic money',
+    'pay.qr': 'QR code payment',
+    'pay.yes': 'Available',
+    'pay.no': 'Not available',
+    'pay.emoney.meta': 'IC cards and other electronic money are not accepted.',
+    'pay.note': 'Payment methods accepted at Tenjin Wagyu. Please ask our staff if you have any questions.',
+
+    'ue.kicker': 'Delivery',
+    'ue.title': 'Your favorite burger, delivered.',
+    'ue.p1': "Can't make it to us?",
+    'ue.p2': 'Enjoy Tenjin Wagyu wherever you are.',
+    'ue.p3': 'Order online through Uber Eats.',
+    'ue.cta': 'Order on Uber Eats',
+    'ue.note': 'Opens the Tenjin Wagyu store on Uber Eats',
+
+    'foot.name': 'Tenjin Wagyu',
+    'foot.tag': 'A good burger. A memorable experience.',
+    'foot.loc': 'Fukuoka, Japan.',
+    'foot.explore': 'Explore',
+    'foot.reservation': 'Reservation',
+    'foot.fullMenu': 'Full menu (PDF)',
+    'foot.maps': 'Google Maps',
+    'foot.ueats': 'Uber Eats',
+    'foot.greviews': 'Google Reviews',
+    'foot.share': 'Share',
+    'foot.rights': '© 2026 Tenjin Wagyu. All rights reserved.',
+    'foot.made': 'Premium Wagyu burgers · Tenjin, Fukuoka',
+
+    'day.sat': 'Saturday',
+    'day.sun': 'Sunday',
+    'day.mon': 'Monday',
+    'day.tue': 'Tuesday',
+    'day.wed': 'Wednesday',
+    'day.thu': 'Thursday',
+    'day.fri': 'Friday',
+
+    't.2m': '2 months ago',
+    't.5m': '5 months ago',
+    't.4m': '4 months ago',
+    't.week': 'a week ago'
+  },
+
+  ja: {
+    'meta.title': '天神和牛バーガー | 福岡・天神のプレミアム和牛バーガー',
+    'meta.desc': '天神和牛バーガーは福岡・天神のハラール対応プレミアム和牛バーガー店。店内飲食、Uber Eatsでのお取り寄せ、地図、お電話でのご予約ができます。',
+
+    'a11y.skip': '本文へスキップ',
+    'a11y.home': '天神和牛バーガー — ページ上部へ',
+    'a11y.primary': 'メインナビゲーション',
+    'a11y.lang': '言語を選択',
+    'a11y.openMenu': 'メニューを開く',
+    'a11y.closeMenu': 'メニューを閉じる',
+    'a11y.mobile': 'サイトメニュー',
+    'a11y.hero': '天神和牛バーガー — 福岡のプレミアム和牛バーガー',
+    'a11y.scroll': 'メニューへスクロール',
+    'a11y.revTrack': 'お客様の声 — 横にスクロールできます',
+    'a11y.prev': '前の口コミ',
+    'a11y.next': '次の口コミ',
+    'a11y.phone': '+81 92-235-2107 に電話する',
+    'a11y.ueLogo': 'Uber Eatsで天神和牛バーガーを注文',
+    'a11y.shareFb': 'Facebookで天神和牛バーガーをシェア',
+    'a11y.shareX': 'Xで天神和牛バーガーをシェア',
+
+    'nav.home': 'ホーム',
+    'nav.menu': 'メニュー',
+    'nav.about': 'お店について',
+    'nav.halal': 'ハラール',
+    'nav.reviews': 'お客様の声',
+    'nav.location': 'アクセス',
+    'nav.hours': '営業時間',
+    'nav.payments': 'お支払い',
+    'nav.reserve': 'ご予約',
+    'nav.order': '注文する',
+    'nav.orderOnline': 'オンラインで注文',
+
+    'badge.halal': 'ハラール100%',
+
+    'hero.l1': '美味しいバーガーを。',
+    'hero.l2': '心に残る体験へ。',
+    'hero.sub': '福岡の中心で、和牛の味を。',
+    'hero.support': '品質、風味、また訪れたくなる一皿を。',
+    'hero.viewMenu': 'メニューを見る',
+    'hero.findUs': '場所を見る',
+    'hero.order': 'オンラインで注文',
+    'hero.meta1': 'プレミアム和牛 · 福岡',
+    'hero.meta2': '店内飲食 · デリバリー · Uber Eats',
+    'hero.meta3': '天神・博多',
+    'hero.scroll': 'スクロール',
+
+    'menu.kicker': 'メニュー',
+    'menu.title': 'メニュー',
+    'menu.sub': 'お気に入りを見つけて。',
+    'menu.copy': 'メニューをご覧いただき、次にお気に入りのバーガーを見つけてください。',
+    'menu.cta': '全メニューを見る',
+    'menu.file': '天神和牛バーガー — メニュー全体（PDF）',
+    'menu.openTab': '新しいタブで開く',
+    'menu.iframeTitle': '天神和牛バーガー メニュー全体',
+    'menu.fallbackTitle': 'このブラウザではメニューを埋め込めませんでした。',
+    'menu.note': 'メニューはGoogle Driveから直接配信している公式ドキュメントのため、常に最新版をご覧いただけます。',
+    'menu.order': 'Uber Eatsで注文',
+
+    'about.kicker': '私たちについて',
+    'about.title': 'バーガー、それ以上に。',
+    'about.p1': 'ここはバーガーが主役。天神和牛バーガーへようこそ。',
+    'about.p2': '私たちが大切にするのは、細部へのこだわり。厳選した素材、豊かな風味、そしてまた訪れたくなる体験です。',
+    'about.p3': '天神の街を散策中、福岡を訪れている、あるいはとにかく美味しいバーガーが食べたい——そんな時に、天神和牛バーガーがあなたの立ち寄りを特別なものにします。',
+    'about.li1': 'プレミアム和牛を一つずつ焼き上げ',
+    'about.li2': 'ハラール100% — 誰でも安心',
+    'about.li3': '福岡・博多 天神の中心に',
+    'about.stampNum': 'A5',
+    'about.stampLabel': '九州産和牛 · ハラールメニュー',
+
+    'halal.kicker': 'すべての方へ',
+    'halal.title': 'ハラール100%。一口ごとに。',
+    'halal.sub': '安心してお楽しみください。',
+    'halal.copy': '天神和牛バーガーは、福岡を旅するムスリムの方々を含め、すべての人に美味しいバーガー体験をお楽しみいただけるよう歓迎しています。',
+    'halal.t1': 'ハラール100%のメニュー',
+    'halal.t2': 'ムスリムに安心',
+    'halal.t3': '観光客に安心',
+    'halal.t4': 'English · 日本語 · العربية',
+
+    'seal.num': '100%',
+    'seal.word': 'ハラール',
+
+    'rev.kicker': 'Google口コミ',
+    'rev.title': 'お客様の声。',
+    'rev.sub': '実際のご来店者からの声です。',
+    'rev.scoreLabel': 'Google評価',
+    'rev.count': '163件のレビュー',
+    'rev.cta': 'すべてのGoogleレビューを見る',
+
+    'loc.kicker': 'アクセス',
+    'loc.title': '天神でお会いしましょう。',
+    'loc.sub': '福岡で次に立ち寄るバーガースポット。',
+    'loc.copy': '街を散策中、天神で買い物中、福岡を訪れているときも——次の一皿は天神和牛バーガーで。',
+    'loc.addressLabel': '住所',
+    'loc.address': '〒812-0044 福岡県福岡市博多区千代4丁目30-8 エフパルク県庁前101',
+    'loc.cta': '地図で見る',
+    'loc.iframeTitle': '天神和牛バーガーの所在地を示す地図',
+
+    'hours.kicker': '営業時間',
+    'hours.title': 'ご来店時間。',
+    'hours.sub': 'お待ちしております。',
+    'hours.note': '祝日は営業時間が変わることがあります。遠方からお越しの際は事前にお電話ください。',
+
+    'res.kicker': 'ご予約',
+    'res.title': 'ご予約はこちら。',
+    'res.sub': 'ご来店をご予定ですか？お気軽にお電話ください。',
+    'res.cta': '電話で予約する',
+    'res.hint': '番号をタップすると電話アプリが開きます。英語・日本語・アラビア語で対応いたします。',
+
+    'pay.kicker': 'お支払い方法',
+    'pay.title': 'お支払い方法。',
+    'pay.sub': 'お好きな方法でお支払いいただけます。',
+    'pay.cards': 'クレジットカード',
+    'pay.emoney': '電子マネー',
+    'pay.qr': 'QRコード決済',
+    'pay.yes': 'ご利用可能',
+    'pay.no': 'ご利用いただけません',
+    'pay.emoney.meta': 'ICカード等の電子マネーはご利用いただけません。',
+    'pay.note': 'Tenjin Wagyuでご利用いただける決済方法です。ご不明な点は店員にお尋ねください。',
+
+    'ue.kicker': 'デリバリー',
+    'ue.title': 'お気に入りのバーガーを、ご自宅へ。',
+    'ue.p1': 'お店に来られないときは？',
+    'ue.p2': 'どこにいても天神和牛バーガーを。',
+    'ue.p3': 'Uber Eatsでオンライン注文。',
+    'ue.cta': 'Uber Eatsで注文する',
+    'ue.note': 'Uber Eatsの天神和牛バーガー店舗が開きます',
+
+    'foot.name': '天神和牛バーガー',
+    'foot.tag': '美味しいバーガー、忘れられない体験。',
+    'foot.loc': '日本・福岡。',
+    'foot.explore': 'メニュー',
+    'foot.reservation': 'ご予約',
+    'foot.fullMenu': 'メニュー全体（PDF）',
+    'foot.maps': 'Googleマップ',
+    'foot.ueats': 'Uber Eats',
+    'foot.greviews': 'Googleレビュー',
+    'foot.share': 'シェア',
+    'foot.rights': '© 2026 Tenjin Wagyu. All rights reserved.',
+    'foot.made': 'プレミアム和牛バーガー · 福岡・天神',
+
+    'day.sat': '土曜日',
+    'day.sun': '日曜日',
+    'day.mon': '月曜日',
+    'day.tue': '火曜日',
+    'day.wed': '水曜日',
+    'day.thu': '木曜日',
+    'day.fri': '金曜日',
+
+    't.2m': '2ヶ月前',
+    't.5m': '5ヶ月前',
+    't.4m': '4ヶ月前',
+    't.week': '1週間前'
+  },
+
+  ar: {
+    'meta.title': 'تينجين واغيو — برجر الواغيو المميز في فوكوكا',
+    'meta.desc': 'تينجين واغيو — برجر واغيو مميز وحلال 100٪ في تنجين، فوكوكا. تناول الطعام في المطعم، أو اطلب عبر أوبر إتس، أو اتصل للحجز.',
+
+    'a11y.skip': 'تخطي إلى المحتوى',
+    'a11y.home': 'تينجين واغيو — العودة إلى الأعلى',
+    'a11y.primary': 'التنقل الرئيسي',
+    'a11y.lang': 'اختر اللغة',
+    'a11y.openMenu': 'فتح القائمة',
+    'a11y.closeMenu': 'إغلاق القائمة',
+    'a11y.mobile': 'قائمة الموقع',
+    'a11y.hero': 'تينجين واغيو — برجر الواغيو المميز في فوكوكا',
+    'a11y.scroll': 'الانتقال إلى القائمة',
+    'a11y.revTrack': 'آراء الضيوف — مرّر أفقيًا للمزيد',
+    'a11y.prev': 'الرأي السابق',
+    'a11y.next': 'الرأي التالي',
+    'a11y.phone': 'الاتصال بـ +81 92-235-2107',
+    'a11y.ueLogo': 'اطلب من تنجين واغيو عبر أوبر إتس',
+    'a11y.shareFb': 'شارك تنجين واغيو على فيسبوك',
+    'a11y.shareX': 'شارك تنجين واغيو على إكس',
+
+    'nav.home': 'الرئيسية',
+    'nav.menu': 'القائمة',
+    'nav.about': 'من نحن',
+    'nav.halal': 'حلال',
+    'nav.reviews': 'الآراء',
+    'nav.location': 'الموقع',
+    'nav.hours': 'أوقات العمل',
+    'nav.payments': 'طرق الدفع',
+    'nav.reserve': 'الحجز',
+    'nav.order': 'اطلب',
+    'nav.orderOnline': 'اطلب أونلاين',
+
+    'badge.halal': 'حلال 100٪',
+
+    'hero.l1': 'برجر لذيذ.',
+    'hero.l2': 'تجربة أروع.',
+    'hero.sub': 'اكتشف مذاق الواغيو في قلب فوكوكا.',
+    'hero.support': 'الجودة والنكهة، وبرجر يستحق أن تعود إليه.',
+    'hero.viewMenu': 'شاهد قائمتنا',
+    'hero.findUs': 'موقعنا',
+    'hero.order': 'اطلب أونلاين',
+    'hero.meta1': 'واغيو مميز · فوكوكا',
+    'hero.meta2': 'في المطعم · توصيل · أوبر إتس',
+    'hero.meta3': 'تنجين، هاكاتا',
+    'hero.scroll': 'مرّر',
+
+    'menu.kicker': 'القائمة',
+    'menu.title': 'قائمتنا',
+    'menu.sub': 'اكتشف ما يعجبك.',
+    'menu.copy': 'استكشف قائمتنا واعثر على برجرك المفضل التالي.',
+    'menu.cta': 'عرض القائمة كاملة',
+    'menu.file': 'تينجين واغيو — القائمة الكاملة (PDF)',
+    'menu.openTab': 'فتح في تبويب جديد',
+    'menu.iframeTitle': 'قائمة تنجين واغيو الكاملة',
+    'menu.fallbackTitle': 'تعذّر تضمين القائمة في هذا المتصفح.',
+    'menu.note': 'القائمة هي الوثيقة الرسمية لتينجين واغيو مباشرة من Google Drive — لذا تبقى دائمًا محدّثة.',
+    'menu.order': 'اطلب عبر أوبر إتس',
+
+    'about.kicker': 'من نحن',
+    'about.title': 'أكثر من مجرد برجر.',
+    'about.p1': 'اكتشف تنجين واغيو، حيث يحتل البرجر الصدارة.',
+    'about.p2': 'نؤمن بأن البرجر الرائع يكمن في التفاصيل — مكوّنات عالية الجودة، نكهة رائعة، وتجربة تستحق العودة لها.',
+    'about.p3': 'سواء كنت تستكشف شوارع تنجين، أو تزور فوكوكا، أو ترغب ببساطة في برجر لذيذ — تنجين واغيو هنا لتجعل توقفك يستحق.',
+    'about.li1': 'واغيو مميز يُشوى عند الطلب',
+    'about.li2': 'حلال 100٪ — الجميع مرحّب بهم',
+    'about.li3': 'في تنجين، هاكاتا — فوكوكا',
+    'about.stampNum': 'A5',
+    'about.stampLabel': 'واغيو كيوشو · قائمة حلال',
+
+    'halal.kicker': 'للجميع',
+    'halal.title': 'حلال 100٪. في كل قضمة.',
+    'halal.sub': 'استمتع بوجبتك بكل ثقة.',
+    'halal.copy': 'يستقبل تنجين واغيو الجميع للاستمتاع بتجربة برجر لذيذة، بما في ذلك المسافرون المسلمون الذين يستكشفون فوكوكا.',
+    'halal.t1': 'قائمة حلال 100٪',
+    'halal.t2': 'مناسب للمسلمين',
+    'halal.t3': 'مناسب للسياح',
+    'halal.t4': 'English · 日本語 · العربية',
+
+    'seal.num': '100٪',
+    'seal.word': 'حلال',
+
+    'rev.kicker': 'مراجعات جوجل',
+    'rev.title': 'ما يقوله ضيوفنا.',
+    'rev.sub': 'تجارب حقيقية من زوارنا.',
+    'rev.scoreLabel': 'تقييم جوجل',
+    'rev.count': '163 مراجعة',
+    'rev.cta': 'عرض كل مراجعات جوجل',
+
+    'loc.kicker': 'موقعنا',
+    'loc.title': 'اعثر علينا في تنجين.',
+    'loc.sub': 'وجهتك التالية للبرجر في فوكوكا.',
+    'loc.copy': 'سواء كنت تستكشف المدينة أو تتسوق في تنجين أو تزور فوكوكا، مرّ على تنجين واغيو لبرجرك القادم.',
+    'loc.addressLabel': 'العنوان',
+    'loc.address': '〒812-0044 فوكوكا، حي هاكاتا، تشييو 4-30-8، مبنى EF Park أمام مبنى المحافظة 101',
+    'loc.cta': 'احصل على الاتجاهات',
+    'loc.iframeTitle': 'خريطة تُظهر موقع تنجين واغيو في فوكوكا',
+
+    'hours.kicker': 'أوقات العمل',
+    'hours.title': 'مواعيد الزيارة.',
+    'hours.sub': 'نتطلع لاستقبالك.',
+    'hours.note': 'قد تتغيّر أوقات المطبخ في العطل الرسمية — يرجى الاتصال مسبقًا إذا كنت قادمًا من بعيد.',
+
+    'res.kicker': 'الحجوزات',
+    'res.title': 'احجز زيارتك.',
+    'res.sub': 'تخطط لزيارتنا؟ تواصل معنا مباشرة.',
+    'res.cta': 'اتصل للحجز',
+    'res.hint': 'اضغط الرقم لفتح تطبيق الهاتف. يسعدنا مساعدتك بالإنجليزية أو اليابانية أو العربية.',
+
+    'pay.kicker': 'طرق الدفع',
+    'pay.title': 'طرق الدفع.',
+    'pay.sub': 'ادفع بالطريقة التي تناسبك.',
+    'pay.cards': 'بطاقات الائتمان',
+    'pay.emoney': 'المحافظ الإلكترونية',
+    'pay.qr': 'الدفع عبر رمز QR',
+    'pay.yes': 'متاح',
+    'pay.no': 'غير متاح',
+    'pay.emoney.meta': 'لا تُقبل بطاقات IC والمحافظ الإلكترونية.',
+    'pay.note': 'طرق الدفع المقبولة في تنجين واغيو. يرجى سؤال موظفينا إذا كان لديك أي استفسار.',
+
+    'ue.kicker': 'التوصيل',
+    'ue.title': 'برجرك المفضل، يصل إلى بابك.',
+    'ue.p1': 'لا تستطيع المجيء إلينا؟',
+    'ue.p2': 'استمتع بتينجين واغيو أينما كنت.',
+    'ue.p3': 'اطلب أونلاين عبر أوبر إتس.',
+    'ue.cta': 'اطلب عبر أوبر إتس',
+    'ue.note': 'يفتح متجر تنجين واغيو على أوبر إتس',
+
+    'foot.name': 'تينجين واغيو',
+    'foot.tag': 'برجر لذيذ. تجربة لا تُنسى.',
+    'foot.loc': 'فوكوكا، اليابان.',
+    'foot.explore': 'استكشف',
+    'foot.reservation': 'الحجز',
+    'foot.fullMenu': 'القائمة الكاملة (PDF)',
+    'foot.maps': 'خرائط جوجل',
+    'foot.ueats': 'أوبر إتس',
+    'foot.greviews': 'مراجعات جوجل',
+    'foot.share': 'مشاركة',
+    'foot.rights': '© 2026 تنجين واغيو. جميع الحقوق محفوظة.',
+    'foot.made': 'برجر واغيو مميز · تنجين، فوكوكا',
+
+    'day.sat': 'السبت',
+    'day.sun': 'الأحد',
+    'day.mon': 'الاثنين',
+    'day.tue': 'الثلاثاء',
+    'day.wed': 'الأربعاء',
+    'day.thu': 'الخميس',
+    'day.fri': 'الجمعة',
+
+    't.2m': 'قبل شهرين',
+    't.5m': 'قبل 5 أشهر',
+    't.4m': 'قبل 4 أشهر',
+    't.week': 'قبل أسبوع'
+  }
+};
+
+/* ==========================================================
+   2. REAL GOOGLE REVIEWS
+   Sourced from the restaurant's public Google Maps listing
+   (place id ChIJL6w49ICRQTUR3FuBGkMni8Q) — 4.7★ / 163 reviews.
+   To refresh or extend: replace the entries below with data
+   from the Google Places API (or manually verified reviews).
+   Do NOT invent names, ratings or review text.
+   ========================================================== */
+var REVIEWS = [
+  {
+    name: 'Manan',
+    rating: 5,
+    timeKey: 't.2m',
+    avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjXblIe6vabCDtFC20QhhcCdk1PZQOj0gg-xTLHfM5UMMCPJ-j4=s120-c-rp-mo-ba12-br100',
+    text: 'Came here because offcourse it’s a halal option. Took the American Wagyu burger that came with fries. It’s a little off the main transport lines so you have to take a bus to get here.\nThe food was really good an fulfilling. The owner was also sitting there and I had a really nice time chatting with him. Wishing the best. Having halal places is really a blessing.'
+  },
+  {
+    name: 'Eman Ibrahim',
+    rating: 5,
+    timeKey: 't.5m',
+    avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjXb8_49Nlu6ILyVqcq0TrgtM1S4uC-dYbA6sFGlM61R3HloE7Vpqg=s120-c-rp-mo-ba12-br100',
+    text: 'Very delicious food..\nOne of the best meals we had in Fukuoka.\n\nThe staff are incredibly friendly and kind.\nThe prices are very reasonable..\n\nHighly recommended.. my husband and I have enjoyed our dinner there.\n\nFood is halal as well.\n\nThank you 🤩'
+  },
+  {
+    name: 'Nurlina Rahmat',
+    rating: 5,
+    timeKey: 't.4m',
+    avatar: 'https://lh3.googleusercontent.com/a/ACg8ocKiKG3l5k8Tv9VNebE-yPLZ-PPTa4EEMk55774DoR95Uz4QoA=s120-c-rp-mo-ba12-br100',
+    text: "Had the Wagyu burger and it was honestly good. The patty was juicy, flavourful, and cooked just right, with fresh ingredients that came together really well. Definitely worth checking out if you're craving a good burger - halal too! Wishing the team all the best!"
+  },
+  {
+    name: 'Wahyuning Yurita Mohd Noor',
+    rating: 5,
+    timeKey: 't.week',
+    avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjWs9KMhQpUTs2vi0j-4sD2s8QJXUceB7hM71W2PTpVWsF7-q6y5=s120-c-rp-mo-ba12-br100',
+    text: 'The halal wagyu is soooo gooood & cheap. The sides like soup, rice, & salad is free refill. So it is really worth it. for 300g of wagyu cost 3000 yen (without sides). There is free sky juice as well. Just that the seat is so narrow (normal for japan restaurant) but the services is very good. They change my hot stone for 3x & it’s very fast. To find the shop, walk along the outside road near bus terminal.'
+  },
+  {
+    name: 'EE Elmira',
+    rating: 5,
+    timeKey: 't.2m',
+    avatar: 'https://lh3.googleusercontent.com/a/ACg8ocI_l_-s0vETvM9kLgs-1XjFkKRR2F1fh9gejLjczoV2gKjQljIP=s120-c-rp-mo-ba12-br100',
+    text: 'Compared to other cities in Japan, halal restaurants that serve something different than South Asian food is rare in Fukuoka let alone Kyushu. This is one of best and latest addition.\n\nWe ordered USA wagyu burger and Premium A5 wagyu burger. Even though USA burger is cheaper, but it tastes really good. The premium is another level, there is no regret if you take this. It’s still cheaper than wagyu ramen at most places but in this burger you get thick juicy wagyu. I love the bun, it’s soft and sweet and fried potatoes are big. They have other things but I haven’t tried yet.\n\nThe owner was friendly and the place is comfortable. Definitely will come back again to this place.'
+  }
+];
+
+/* ==========================================================
+   3. OPENING HOURS  (as supplied by the restaurant)
+   ========================================================== */
+var DAYS = ['day.sat', 'day.sun', 'day.mon', 'day.tue', 'day.wed', 'day.thu', 'day.fri'];
+var RANGES = ['11:00 AM – 3:00 PM', '5:00 PM – 8:00 PM'];
+
+/* ==========================================================
+   4. HELPERS
+   ========================================================== */
+var $ = function (s, c) { return (c || document).querySelector(s); };
+var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+var currentLang = 'en';
+var MAP_SRC = 'https://maps.google.com/maps?q=33.6073344%2C130.4175171&z=17&hl=en&output=embed';
+
+function starSVG(fill) {
+  return '<svg viewBox="0 0 24 24" fill="' + (fill || '#FBBC05') + '" aria-hidden="true"><path d="m12 17.27 5.18 3.13-1.37-5.89 4.57-3.96-6.02-.52L12 4.5 9.64 10.03l-6.02.52 4.57 3.96-1.37 5.89z"/></svg>';
+}
+function starsHTML(rating) {
+  var out = '';
+  for (var i = 1; i <= 5; i++) out += starSVG(i <= Math.round(rating) ? '#FBBC05' : '#E4DED4');
+  return out;
+}
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+  });
+}
+
+/* ==========================================================
+   5. RENDER — Google review cards
+   ========================================================== */
+function renderReviews() {
+  var track = $('#revTrack');
+  if (!track) return;
+  var html = '';
+  REVIEWS.forEach(function (r) {
+    var initial = esc(r.name.trim().charAt(0).toUpperCase());
+    html +=
+      '<article class="rcard">' +
+        '<div class="rcard__head">' +
+          '<img class="rcard__ava" src="' + esc(r.avatar) + '" alt="" width="48" height="48" loading="lazy" data-avatar="' + initial + '">' +
+          '<span class="rcard__ava-fb" aria-hidden="true">' + initial + '</span>' +
+          '<span class="rcard__who">' +
+            '<span class="rcard__name">' + esc(r.name) + '</span>' +
+            '<span class="rcard__time" data-i18n="' + esc(r.timeKey) + '">' + esc(r.timeKey) + '</span>' +
+          '</span>' +
+          '<span class="rcard__g" title="Google">' +
+            '<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>' +
+          '</span>' +
+        '</div>' +
+        '<div class="rcard__stars">' +
+          '<span class="stars">' + starsHTML(r.rating) + '</span>' +
+          '<span class="rcard__score">' + r.rating + '.0</span>' +
+        '</div>' +
+        '<p class="rcard__text">' + esc(r.text) + '</p>' +
+      '</article>';
+  });
+  track.innerHTML = html;
+
+  $$('.rcard__ava', track).forEach(function (img) {
+    img.addEventListener('error', function () {
+      img.style.display = 'none';
+      var fb = img.nextElementSibling;
+      if (fb && fb.classList.contains('rcard__ava-fb')) fb.style.display = 'flex';
+    });
+    if (img.complete && img.naturalWidth === 0) img.dispatchEvent(new Event('error'));
+  });
+}
+
+/* ==========================================================
+   6. RENDER — opening hours
+   ========================================================== */
+function renderHours() {
+  var box = $('#hoursTable');
+  if (!box) return;
+  var html = '';
+  DAYS.forEach(function (key) {
+    html +=
+      '<div class="hours__row">' +
+        '<div class="hours__day"><i aria-hidden="true"></i><span data-i18n="' + key + '">' + key + '</span></div>' +
+        '<div class="hours__times">' +
+          RANGES.map(function (t) { return '<span dir="ltr">' + t + '</span>'; }).join('') +
+        '</div>' +
+      '</div>';
+  });
+  box.innerHTML = html;
+}
+
+/* ==========================================================
+   7. LANGUAGE SYSTEM
+   ========================================================== */
+function applyLang(lang) {
+  var D = I18N[lang] || I18N.en;
+  if (!I18N[lang]) lang = 'en';
+  currentLang = lang;
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+
+  $$('[data-i18n]').forEach(function (el) {
+    var k = el.getAttribute('data-i18n');
+    var v = (D[k] !== undefined) ? D[k] : I18N.en[k];
+    if (v !== undefined) el.textContent = v;
+  });
+
+  $$('[data-i18n-aria]').forEach(function (el) {
+    var k = el.getAttribute('data-i18n-aria');
+    var v = (D[k] !== undefined) ? D[k] : I18N.en[k];
+    if (v !== undefined) el.setAttribute('aria-label', v);
+  });
+
+  $$('[data-i18n-title]').forEach(function (el) {
+    var k = el.getAttribute('data-i18n-title');
+    var v = (D[k] !== undefined) ? D[k] : I18N.en[k];
+    if (v !== undefined) el.setAttribute('title', v);
+  });
+
+  $$('.lang button').forEach(function (b) {
+    b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
+  });
+
+  document.title = D['meta.title'] || I18N.en['meta.title'];
+  var md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute('content', D['meta.desc'] || I18N.en['meta.desc']);
+
+  updateMap(lang);
+  syncBurgerLabel();
+
+  try { localStorage.setItem('tw-lang', lang); } catch (e) {}
+}
+
+function updateMap(lang) {
+  var f = $('#mapFrame');
+  if (!f) return;
+  var hl = (lang === 'ja') ? 'ja' : (lang === 'ar') ? 'ar' : 'en';
+  var src = MAP_SRC.replace('hl=en', 'hl=' + hl);
+  if (f.getAttribute('src') !== src) f.setAttribute('src', src);
+}
+
+function syncBurgerLabel() {
+  var b = $('#burger');
+  if (!b) return;
+  var D = I18N[currentLang] || I18N.en;
+  var open = b.getAttribute('aria-expanded') === 'true';
+  b.setAttribute('aria-label', open ? D['a11y.closeMenu'] : D['a11y.openMenu']);
+}
+
+/* ==========================================================
+   8. NAVIGATION
+   ========================================================== */
+var nav = $('#nav');
+function onScroll() {
+  if (!nav) return;
+  nav.classList.toggle('is-scrolled', window.scrollY > 40);
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* active link */
+if ('IntersectionObserver' in window) {
+  var links = $$('.nav__link');
+  var secObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var id = e.target.id;
+      links.forEach(function (l) {
+        l.classList.toggle('is-active', l.getAttribute('data-nav') === id);
+      });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  ['home', 'menu', 'about', 'halal', 'reviews', 'location'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) secObserver.observe(el);
+  });
+}
+
+/* ==========================================================
+   9. MOBILE MENU
+   ========================================================== */
+var burger = $('#burger');
+var mobile = $('#mobileMenu');
+var lastFocus = null;
+
+function openMenu() {
+  if (!mobile) return;
+  lastFocus = document.activeElement;
+  mobile.classList.add('is-open');
+  burger.setAttribute('aria-expanded', 'true');
+  document.body.style.overflow = 'hidden';
+  syncBurgerLabel();
+  var first = mobile.querySelector('a');
+  if (first) setTimeout(function () { first.focus(); }, 60);
+}
+function closeMenu() {
+  if (!mobile) return;
+  mobile.classList.remove('is-open');
+  burger.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+  syncBurgerLabel();
+  if (lastFocus && lastFocus.focus) lastFocus.focus();
+}
+function toggleMenu() {
+  if (burger.getAttribute('aria-expanded') === 'true') closeMenu(); else openMenu();
+}
+
+if (burger && mobile) {
+  burger.addEventListener('click', toggleMenu);
+  $$('a', mobile).forEach(function (a) { a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && burger.getAttribute('aria-expanded') === 'true') closeMenu();
+    if (e.key === 'Tab' && burger.getAttribute('aria-expanded') === 'true') {
+      var f = $$('a, button', mobile).filter(function (n) { return n.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 1080 && burger.getAttribute('aria-expanded') === 'true') closeMenu();
+  });
+}
+
+/* ==========================================================
+   10. REVIEW CAROUSEL
+   ========================================================== */
+var track = $('#revTrack');
+var prevBtn = $('#revPrev');
+var nextBtn = $('#revNext');
+
+function stepSize() {
+  var card = track && track.querySelector('.rcard');
+  if (!card) return 320;
+  var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap || '20') || 20;
+  return card.getBoundingClientRect().width + gap;
+}
+function moveTrack(dir) {
+  if (!track) return;
+  var rtl = document.documentElement.dir === 'rtl';
+  var sign = rtl ? -1 : 1;
+  try { track.scrollBy({ left: sign * stepSize() * dir, behavior: 'smooth' }); }
+  catch (e) { track.scrollLeft += sign * stepSize() * dir; }
+}
+function syncCbtns() {
+  if (!track || !prevBtn || !nextBtn) return;
+  var max = track.scrollWidth - track.clientWidth;
+  var pos = Math.abs(track.scrollLeft);
+  prevBtn.disabled = pos <= 4;
+  nextBtn.disabled = max <= 4 || pos >= max - 4;
+}
+if (track) {
+  if (prevBtn) prevBtn.addEventListener('click', function () { moveTrack(-1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { moveTrack(1); });
+  track.addEventListener('scroll', syncCbtns, { passive: true });
+  window.addEventListener('resize', syncCbtns);
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); moveTrack(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); moveTrack(-1); }
+  });
+}
+
+/* ==========================================================
+   11. REVEAL ON SCROLL
+   ========================================================== */
+if ('IntersectionObserver' in window) {
+  var revObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); revObs.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  $$('.reveal').forEach(function (el) { revObs.observe(el); });
+} else {
+  $$('.reveal').forEach(function (el) { el.classList.add('is-in'); });
+}
+
+/* ==========================================================
+   12. IMAGE FALLBACKS
+   ========================================================== */
+$$('img').forEach(function (img) {
+  var fail = function () {
+    if (img.getAttribute('data-failed')) return;
+    img.setAttribute('data-failed', '1');
+    img.classList.add('img-failed');
+    var logoWrap = img.closest ? img.closest('.nav__logo') : null;
+    if (logoWrap) logoWrap.classList.add('img-failed');
+  };
+  img.addEventListener('error', fail);
+  if (img.complete && img.naturalWidth === 0) fail();
+});
+
+/* ==========================================================
+   13. MENU EMBED GRACEFUL FALLBACK
+   ========================================================== */
+(function () {
+  var frame = $('.menu__frame iframe');
+  var fb = $('#menuFallback');
+  if (!frame || !fb) return;
+  var loaded = false;
+  frame.addEventListener('load', function () { loaded = true; });
+  setTimeout(function () {
+    if (!loaded) fb.classList.add('is-shown');
+  }, 12000);
+})();
+
+/* ==========================================================
+   14. LANGUAGE SWITCHER BINDING
+   ========================================================== */
+$$('.lang button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    applyLang(b.getAttribute('data-lang'));
+  });
+});
+
+/* ==========================================================
+   15. INIT
+   ========================================================== */
+renderReviews();
+renderHours();
+
+var scoreStars = $('#scoreStars');
+if (scoreStars) scoreStars.innerHTML = starsHTML(4.7);
+
+var stored = null;
+try { stored = localStorage.getItem('tw-lang'); } catch (e) {}
+var initial = stored && I18N[stored] ? stored : 'en';
+applyLang(initial);
+
+syncCbtns();
+setTimeout(syncCbtns, 400);
+
+})();
+</script>
+</body>
+</html>
