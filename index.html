@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://i.ibb.co">
 <link rel="preconnect" href="https://lh3.googleusercontent.com">
 <link rel="preload" as="image" href="https://i.ibb.co/84Kf0PZS/cover-photo.jpg" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 /* ==========================================================
    TENJIN WAGYU
@@ -44,7 +44,6 @@
   --section-y:clamp(64px,9vw,116px);
   --font:'Noto Sans','Noto Sans JP',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   --font-jp:'Noto Sans JP','Noto Sans',system-ui,sans-serif;
-  --font-ar:'Noto Sans Arabic','Noto Sans',system-ui,sans-serif;
   --shadow:0 18px 50px -22px rgba(26,21,18,.35);
   --shadow-sm:0 8px 26px -16px rgba(26,21,18,.4);
 }
@@ -63,7 +62,6 @@ body{
   overflow-x:hidden;
 }
 html[lang="ja"] body{font-family:var(--font-jp)}
-html[lang="ar"] body{font-family:var(--font-ar)}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
@@ -252,12 +250,6 @@ ul{margin:0;padding:0;list-style:none}
     linear-gradient(to bottom,rgba(6,5,4,.86) 0%,rgba(6,5,4,.54) 34%,rgba(6,5,4,.64) 70%,rgba(6,5,4,.93) 100%),
     linear-gradient(to right,rgba(6,5,4,.56) 0%,rgba(6,5,4,.26) 60%,rgba(6,5,4,.42) 100%);
 }
-html[dir="rtl"] .hero__scrim{
-  background:
-    radial-gradient(ellipse 80% 70% at 50% 54%,rgba(6,5,4,.48) 0%,rgba(6,5,4,.26) 54%,rgba(6,5,4,.06) 80%),
-    linear-gradient(to bottom,rgba(6,5,4,.86) 0%,rgba(6,5,4,.54) 34%,rgba(6,5,4,.64) 70%,rgba(6,5,4,.93) 100%),
-    linear-gradient(to left,rgba(6,5,4,.56) 0%,rgba(6,5,4,.26) 60%,rgba(6,5,4,.42) 100%);
-}
 .hero__inner{width:100%;max-width:920px;margin-inline:auto;text-align:center;color:#fff}
 .hero__logo{
   width:clamp(108px,min(17vw,19vh),184px);height:auto;margin-inline:auto;
@@ -265,7 +257,6 @@ html[dir="rtl"] .hero__scrim{
 }
 .hero__logo-wrap{position:relative;display:inline-block}
 .hero__badge{position:absolute;inset-inline-end:-14px;bottom:-10px;transform:rotate(-4deg)}
-html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
 .hero__title{
   margin-top:clamp(18px,3vh,34px);font-size:clamp(34px,min(7.2vw,9.4vh),86px);font-weight:900;
   letter-spacing:-.035em;text-transform:uppercase;line-height:1.02;
@@ -326,10 +317,15 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
 .menu__fallback.is-shown{display:block}
 
 /* ---------- about ---------- */
-.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,64px);align-items:center}
-.about__media{position:relative}
+.about{display:grid;grid-template-columns:1fr 1.06fr;gap:clamp(34px,5vw,72px);align-items:stretch}
+.about__media{position:relative;min-height:clamp(320px,42vw,520px)}
+.about__media::before{
+  content:"";position:absolute;top:-14px;right:14px;bottom:14px;left:-14px;
+  border:2.5px solid var(--amber);border-radius:10px;pointer-events:none;
+}
 .about__img{
-  width:100%;aspect-ratio:4/3.9;object-fit:cover;object-position:38% 62%;
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:38% 62%;
   border-radius:8px;box-shadow:var(--shadow);background:linear-gradient(150deg,#D00201,#FDA602);
 }
 .about__stamp{
@@ -339,10 +335,16 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
 }
 .about__stamp b{display:block;font-size:clamp(26px,3vw,34px);font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--yellow)}
 .about__stamp small{display:block;margin-top:7px;font-size:11.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;opacity:.92;line-height:1.5}
-.about__body p{margin-top:18px;color:var(--ink-2);font-size:17px;line-height:1.75}
-.about__body p:first-child{color:var(--ink);font-size:clamp(18px,2.2vw,21px);font-weight:600;line-height:1.6}
-.about__list{margin-top:30px;display:grid;gap:14px}
+.about__body{display:flex;flex-direction:column;justify-content:center}
+.about__body p{margin-top:16px;color:var(--ink-2);font-size:16.5px;line-height:1.78}
+.about__body p:first-of-type{color:var(--ink);font-size:clamp(18px,2.2vw,21px);font-weight:600;line-height:1.6;margin-top:22px}
+.about__list{
+  margin-top:30px;display:grid;gap:13px;
+  background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;box-shadow:var(--shadow-sm);
+}
 .about__list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--ink-2)}
+.about__list li:first-child{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
 .about__list li::before{
   content:"";flex:none;width:22px;height:22px;border-radius:50%;margin-top:2px;
   background:var(--yellow);
@@ -473,6 +475,110 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
 .hours__note{margin-top:22px;font-size:14px;color:var(--ink-2);display:flex;gap:10px;align-items:flex-start}
 .hours__note svg{width:17px;height:17px;flex:none;color:var(--red);margin-top:2px}
 
+/* welcome + language chooser — shown on every visit until a language is picked */
+.splash{
+  position:fixed;inset:0;z-index:150;
+  display:flex;align-items:center;justify-content:center;
+  padding:24px;text-align:center;overflow-y:auto;
+  background:linear-gradient(160deg,#FDFDFD 0%,#FBF7F1 55%,#F5EDE3 100%);
+  opacity:1;transition:opacity .45s ease;
+}
+.splash.is-done{opacity:0;pointer-events:none}
+.splash__inner{display:flex;flex-direction:column;align-items:center;max-width:760px;margin:auto}
+.splash__prompt{
+  margin:26px 0 0;font-size:12.5px;font-weight:800;
+  letter-spacing:.16em;color:var(--ink-2);
+}
+.splash__langs{
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:center;
+  margin-top:18px;width:100%;
+}
+.splash__lang{
+  font:inherit;font-weight:800;font-size:14.5px;letter-spacing:.03em;
+  padding:14px 30px;min-width:190px;cursor:pointer;
+  border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;color:var(--ink);
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease,
+             background .2s ease, color .2s ease;
+}
+.splash__lang:hover{
+  transform:translateY(-2px);border-color:var(--amber);
+  box-shadow:0 12px 26px rgba(26,21,18,.16);
+}
+.splash__lang.is-active{
+  background:linear-gradient(135deg,var(--red) 0%,#A50101 100%);
+  color:#fff;border-color:transparent;
+  box-shadow:0 12px 26px rgba(208,2,1,.35);
+}
+.splash__lang:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+
+.welcome__logo{position:relative;display:inline-flex;align-items:center;justify-content:center}
+.welcome__logo img{
+  width:clamp(110px,15vw,160px);height:auto;
+  filter:drop-shadow(0 14px 30px rgba(26,21,18,.28));
+}
+.welcome__logo .logo-fallback{
+  display:none;font-weight:900;font-size:23px;line-height:1.05;
+  letter-spacing:-.02em;text-transform:uppercase;text-align:center;color:var(--red);
+}
+.welcome__logo.img-failed img{display:none}
+.welcome__logo.img-failed .logo-fallback{display:block}
+.welcome__title{
+  margin:22px 0 0;font-size:clamp(21px,3vw,34px);font-weight:900;
+  letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance;
+}
+.welcome__text{
+  margin:14px 0 0;max-width:64ch;color:var(--ink-2);
+  font-size:clamp(15.5px,1.5vw,17.5px);line-height:1.78;
+}
+
+/* schedule + photo carousel, side by side */
+.hours-grid{
+  margin-top:clamp(34px,4.5vw,56px);
+  display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(30px,4.5vw,60px);align-items:stretch;
+}
+.hours-grid .hours{margin-top:0}
+.hours__gallery{margin-top:0;display:flex;flex-direction:column}
+/* elegant brand-palette frame around the restaurant photos */
+.gal-frame{
+  --mat:clamp(14px,1.8vw,22px);
+  position:relative;flex:1;min-height:0;display:flex;flex-direction:column;
+  padding:var(--mat);border-radius:16px;
+  background:linear-gradient(var(--paper),var(--paper)) padding-box,
+             linear-gradient(135deg,var(--red) 0%,var(--amber) 52%,var(--yellow) 100%) border-box;
+  border:2.5px solid transparent;
+  box-shadow:var(--shadow-sm), inset 0 0 0 1px rgba(255,255,255,.65);
+  transition:box-shadow .25s ease;
+}
+.gal-frame:hover{box-shadow:var(--shadow), inset 0 0 0 1px rgba(255,255,255,.65)}
+/* thin inner hairline */
+.gal-frame::before{
+  content:"";position:absolute;inset:6px;border-radius:10px;
+  border:1px solid rgba(208,2,1,.26);pointer-events:none;
+}
+/* four palette corner marks, resting on the photo corners like album tabs */
+.gal-frame::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(var(--red),var(--red)) right calc(var(--mat) - 7px) top calc(var(--mat) - 7px)/11px 11px no-repeat,
+    linear-gradient(var(--yellow),var(--yellow)) left calc(var(--mat) - 7px) top calc(var(--mat) - 7px)/11px 11px no-repeat,
+    linear-gradient(var(--yellow),var(--yellow)) right calc(var(--mat) - 7px) bottom calc(var(--mat) - 7px)/11px 11px no-repeat,
+    linear-gradient(var(--red),var(--red)) left calc(var(--mat) - 7px) bottom calc(var(--mat) - 7px)/11px 11px no-repeat;
+}
+.gal-frame .carousel__track{flex:1;min-height:0}
+.hours__gallery-title{
+  margin:0 0 20px;text-align:center;
+  font-size:12.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2);
+}
+.gslide{
+  flex:0 0 calc(100% - 46px);margin:0;scroll-snap-align:start;
+  border-radius:10px;overflow:hidden;
+  background:linear-gradient(150deg,#D00201,#FDA602);
+  box-shadow:var(--shadow-sm);transition:box-shadow .25s ease;
+}
+.gslide:hover{box-shadow:var(--shadow)}
+.gslide img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+
 /* ---------- reservation ---------- */
 .res{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
 .res::before,.res::after{
@@ -599,9 +705,12 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
   .nav__halal{display:none}
   .burger{display:flex}
   .nav__actions{margin-inline-start:auto}
+  /* schedule gets the full width so the time pills never wrap */
+  .hours-grid{grid-template-columns:1fr}
+  .hours__gallery{max-width:660px;margin-inline:auto;width:100%}
 }
 @media (max-width:900px){
-  .about,.loc,.ue__grid{grid-template-columns:1fr}
+  .about,.loc,.ue__grid,.hours-grid{grid-template-columns:1fr}
   .pay__grid{grid-template-columns:1fr 1fr}
   .about__stamp{inset-inline-end:14px;bottom:-14px}
   .halal__grid{grid-template-columns:1fr;text-align:center;justify-items:center}
@@ -621,12 +730,12 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
   .hero__cta{flex-direction:column;align-items:stretch}
   .hero__cta .btn{width:100%}
   .hero__badge{inset-inline-end:-6px;bottom:-8px;transform:rotate(-4deg) scale(.86)}
-  html[dir="rtl"] .hero__badge{transform:rotate(4deg) scale(.86)}
   .hero__scroll{display:none}
   .menu__foot{flex-direction:column;align-items:stretch}
   .menu__foot .btn{width:100%}
-  .about__img{aspect-ratio:4/3.4}
+  .about__media{min-height:clamp(250px,66vw,340px)}
   .rcard{flex-basis:86vw;padding:22px}
+  .gslide{flex-basis:100%}
   .carousel__nav{justify-content:center}
   .hours__row{grid-template-columns:1fr;gap:11px}
   .hours__times{justify-content:flex-start}
@@ -651,6 +760,24 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<!-- ============================ WELCOME + LANGUAGE CHOOSER ============================ -->
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splashTitle">
+  <div class="splash__inner">
+    <span class="welcome__logo">
+      <img src="https://i.ibb.co/fVcD0vF9/logo.png" alt="Tenjin Wagyu Burger logo" data-img="logo" width="160" height="160">
+      <span class="logo-fallback">Tenjin<br>Wagyu</span>
+    </span>
+    <p class="welcome__title" id="splashTitle" data-i18n="splash.title">Welcome to Tenjin Wagyu Burger</p>
+    <p class="welcome__text" data-i18n="splash.text">Thank you for visiting us. Enjoy A5-grade wagyu burgers grilled to order, 100% halal, in the heart of Tenjin — dine in with us or order through Uber Eats.</p>
+    <p class="splash__prompt" data-i18n="splash.prompt">Choose your language</p>
+    <div class="splash__langs">
+      <button type="button" class="splash__lang" data-lang="en" lang="en">English</button>
+      <button type="button" class="splash__lang" data-lang="ja" lang="ja">日本語</button>
+      <button type="button" class="splash__lang" data-lang="ms" lang="ms">Bahasa Melayu</button>
+    </div>
+  </div>
+</div>
 
 <!-- ============================ NAV ============================ -->
 <header class="nav" id="nav">
@@ -678,7 +805,7 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
       <div class="lang" role="group" aria-label="Choose language" data-i18n-aria="a11y.lang">
         <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
         <button type="button" data-lang="ja" aria-pressed="false" lang="ja">JP</button>
-        <button type="button" data-lang="ar" aria-pressed="false" lang="ar">AR</button>
+        <button type="button" data-lang="ms" aria-pressed="false" lang="ms">MY</button>
       </div>
 
       <a class="btn btn--red btn--sm nav__order" href="https://www.ubereats.com/store-browse-uuid/4d283210-a0cd-469c-af36-18c9a694f548?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" data-i18n="nav.order">Order</a>
@@ -821,6 +948,7 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
       <p data-i18n="about.p3">Whether you're exploring the streets of Tenjin, visiting Fukuoka or simply craving a great burger, Tenjin Wagyu is here to make your stop worth it.</p>
 
       <ul class="about__list">
+        <li data-i18n="about.liA5">A5-grade wagyu — Japan’s highest quality rating</li>
         <li data-i18n="about.li1">Premium Wagyu, grilled to order</li>
         <li data-i18n="about.li2">100% halal — everyone is welcome</li>
         <li data-i18n="about.li3">In Tenjin, Hakata — Fukuoka</li>
@@ -847,7 +975,7 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
         <span data-i18n="halal.t1">Halal ingredients</span>
         <span data-i18n="halal.t2">Muslim friendly</span>
         <span data-i18n="halal.t3">Tourist friendly</span>
-        <span data-i18n="halal.t4">English · 日本語 · العربية</span>
+        <span data-i18n="halal.t4">English · 日本語 · Bahasa Melayu</span>
       </div>
     </div>
   </div>
@@ -943,15 +1071,42 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
     <div class="sec-head sec-head--center reveal">
       <span class="kicker" data-i18n="hours.kicker">Opening hours</span>
       <h2 class="sec-title" id="hours-title" data-i18n="hours.title">When to visit.</h2>
-      <p class="sec-sub" data-i18n="hours.sub">We look forward to welcoming you.</p>
     </div>
 
-    <div class="hours reveal" id="hoursTable"></div>
+    <div class="hours-grid">
+      <!-- Photo carousel beside the schedule -->
+      <div class="carousel hours__gallery reveal">
+        <p class="hours__gallery-title" data-i18n="hours.gallery">Tenjin Wagyu in pictures.</p>
+        <div class="gal-frame">
+          <div class="carousel__track" id="galTrack" tabindex="0" role="region" aria-label="Restaurant photos" data-i18n-aria="a11y.hoursTrack">
+            <figure class="gslide">
+              <img src="https://i.ibb.co/GfvrsNMZ/Screenshot-2026-12-04-191356.png" alt="Photo of the Tenjin Wagyu restaurant" loading="lazy">
+            </figure>
+            <figure class="gslide">
+              <img src="https://i.ibb.co/Gf7P8cSQ/Screenshot-2026-12-04-191340.png" alt="Photo of the Tenjin Wagyu restaurant" loading="lazy">
+            </figure>
+          </div>
+        </div>
+        <div class="carousel__nav">
+          <button class="cbtn" type="button" id="galPrev" aria-label="Previous photo" data-i18n-aria="a11y.prevPhoto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          </button>
+          <button class="cbtn" type="button" id="galNext" aria-label="Next photo" data-i18n-aria="a11y.nextPhoto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
 
-    <p class="hours__note reveal">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-      <span data-i18n="hours.note">Kitchen hours may change on public holidays — please call ahead if you are travelling a long way to visit.</span>
-    </p>
+      <!-- Weekly schedule -->
+      <div class="hours__info reveal">
+        <div class="hours" id="hoursTable"></div>
+
+        <p class="hours__note">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span data-i18n="hours.note">Kitchen hours may change on public holidays — please call ahead if you are travelling a long way to visit.</span>
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -972,7 +1127,7 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
       <a class="btn btn--ghost" href="https://maps.app.goo.gl/MZEdr6yCDyHencQb8" target="_blank" rel="noopener noreferrer" data-i18n="loc.cta">Get directions</a>
     </div>
 
-    <p class="res__hint" data-i18n="res.hint">Tap the number to open your phone dialer. We are happy to help in English, 日本語 or العربية.</p>
+    <p class="res__hint" data-i18n="res.hint">Tap the number to open your phone dialer. We are happy to help in English, 日本語 or Bahasa Melayu.</p>
   </div>
 </section>
 
@@ -1180,7 +1335,7 @@ html[dir="rtl"] .hero__badge{transform:rotate(4deg)}
 'use strict';
 
 /* ==========================================================
-   1. TRANSLATION DICTIONARY  (en / ja / ar)
+   1. TRANSLATION DICTIONARY  (en / ja / ms)
    English is the default language.
    ========================================================== */
 var I18N = {
@@ -1198,8 +1353,11 @@ var I18N = {
     'a11y.hero': 'Tenjin Wagyu — premium Wagyu burgers in Fukuoka',
     'a11y.scroll': 'Scroll to the menu',
     'a11y.revTrack': 'Guest reviews — scroll sideways for more',
+    'a11y.hoursTrack': 'Restaurant photos — scroll sideways for more',
     'a11y.prev': 'Previous review',
     'a11y.next': 'Next review',
+    'a11y.prevPhoto': 'Previous photo',
+    'a11y.nextPhoto': 'Next photo',
     'a11y.phone': 'Call +81 92-235-2107',
     'a11y.ueLogo': 'Order Tenjin Wagyu on Uber Eats',
     'a11y.shareFb': 'Share Tenjin Wagyu on Facebook',
@@ -1248,6 +1406,7 @@ var I18N = {
     'about.p1': 'Discover Tenjin Wagyu, where the burger takes center stage.',
     'about.p2': "We believe a great burger is all about the details — quality ingredients, great flavor and an experience worth coming back for.",
     'about.p3': "Whether you're exploring the streets of Tenjin, visiting Fukuoka or simply craving a great burger, Tenjin Wagyu is here to make your stop worth it.",
+    'about.liA5': 'A5-grade wagyu — Japan’s highest quality rating',
     'about.li1': 'Premium Wagyu, grilled to order',
     'about.li2': '100% halal — everyone is welcome',
     'about.li3': 'In Tenjin, Hakata — Fukuoka',
@@ -1261,7 +1420,7 @@ var I18N = {
     'halal.t1': '100% halal menu',
     'halal.t2': 'Muslim friendly',
     'halal.t3': 'Tourist friendly',
-    'halal.t4': 'English · 日本語 · العربية',
+    'halal.t4': 'English · 日本語 · Bahasa Melayu',
 
     'seal.num': '100%',
     'seal.word': 'Halal',
@@ -1284,14 +1443,17 @@ var I18N = {
 
     'hours.kicker': 'Opening hours',
     'hours.title': 'When to visit.',
-    'hours.sub': 'We look forward to welcoming you.',
+    'splash.title': 'Welcome to Tenjin Wagyu Burger',
+    'splash.text': 'Thank you for visiting us. Enjoy A5-grade wagyu burgers grilled to order, 100% halal, in the heart of Tenjin — dine in with us or order through Uber Eats.',
+    'splash.prompt': 'Choose your language',
     'hours.note': 'Kitchen hours may change on public holidays — please call ahead if you are travelling a long way to visit.',
+    'hours.gallery': 'Tenjin Wagyu in pictures.',
 
     'res.kicker': 'Reservations',
     'res.title': 'Reserve your visit.',
     'res.sub': 'Planning to visit? Contact us directly.',
     'res.cta': 'Call to reserve',
-    'res.hint': 'Tap the number to open your phone dialer. We are happy to help in English, 日本語 or العربية.',
+    'res.hint': 'Tap the number to open your phone dialer. We are happy to help in English, 日本語 or Bahasa Melayu.',
 
     'pay.kicker': 'How to pay',
     'pay.title': 'Payment methods.',
@@ -1353,8 +1515,11 @@ var I18N = {
     'a11y.hero': '天神和牛バーガー — 福岡のプレミアム和牛バーガー',
     'a11y.scroll': 'メニューへスクロール',
     'a11y.revTrack': 'お客様の声 — 横にスクロールできます',
+    'a11y.hoursTrack': '店内写真 — 横にスクロールできます',
     'a11y.prev': '前の口コミ',
     'a11y.next': '次の口コミ',
+    'a11y.prevPhoto': '前の写真',
+    'a11y.nextPhoto': '次の写真',
     'a11y.phone': '+81 92-235-2107 に電話する',
     'a11y.ueLogo': 'Uber Eatsで天神和牛バーガーを注文',
     'a11y.shareFb': 'Facebookで天神和牛バーガーをシェア',
@@ -1403,6 +1568,7 @@ var I18N = {
     'about.p1': 'ここはバーガーが主役。天神和牛バーガーへようこそ。',
     'about.p2': '私たちが大切にするのは、細部へのこだわり。厳選した素材、豊かな風味、そしてまた訪れたくなる体験です。',
     'about.p3': '天神の街を散策中、福岡を訪れている、あるいはとにかく美味しいバーガーが食べたい——そんな時に、天神和牛バーガーがあなたの立ち寄りを特別なものにします。',
+    'about.liA5': 'A5等級の和牛 — 日本の最高格付け',
     'about.li1': 'プレミアム和牛を一つずつ焼き上げ',
     'about.li2': 'ハラール100% — 誰でも安心',
     'about.li3': '福岡・博多 天神の中心に',
@@ -1416,7 +1582,7 @@ var I18N = {
     'halal.t1': 'ハラール100%のメニュー',
     'halal.t2': 'ムスリムに安心',
     'halal.t3': '観光客に安心',
-    'halal.t4': 'English · 日本語 · العربية',
+    'halal.t4': 'English · 日本語 · Bahasa Melayu',
 
     'seal.num': '100%',
     'seal.word': 'ハラール',
@@ -1439,14 +1605,17 @@ var I18N = {
 
     'hours.kicker': '営業時間',
     'hours.title': 'ご来店時間。',
-    'hours.sub': 'お待ちしております。',
+    'splash.title': '天神和牛バーガーへようこそ',
+    'splash.text': 'ご来店ありがとうございます。天神の中心で、注文ごとに焼き上げたA5等級の和牛バーガーを、100%ハラールのままお楽しみください。店内でもUber Eatsでもご注文いただけます。',
+    'splash.prompt': '言語を選択してください',
     'hours.note': '祝日は営業時間が変わることがあります。遠方からお越しの際は事前にお電話ください。',
+    'hours.gallery': '天神和牛バーガーの様子。',
 
     'res.kicker': 'ご予約',
     'res.title': 'ご予約はこちら。',
     'res.sub': 'ご来店をご予定ですか？お気軽にお電話ください。',
     'res.cta': '電話で予約する',
-    'res.hint': '番号をタップすると電話アプリが開きます。英語・日本語・アラビア語で対応いたします。',
+    'res.hint': '番号をタップすると電話アプリが開きます。英語・日本語・マレー語で対応いたします。',
 
     'pay.kicker': 'お支払い方法',
     'pay.title': 'お支払い方法。',
@@ -1494,159 +1663,166 @@ var I18N = {
     't.week': '1週間前'
   },
 
-  ar: {
-    'meta.title': 'تينجين واغيو — برجر الواغيو المميز في فوكوكا',
-    'meta.desc': 'تينجين واغيو — برجر واغيو مميز وحلال 100٪ في تنجين، فوكوكا. تناول الطعام في المطعم، أو اطلب عبر أوبر إتس، أو اتصل للحجز.',
+  ms: {
+    'meta.title': 'Tenjin Wagyu — Burger Wagyu Premium di Fukuoka',
+    'meta.desc': 'Tenjin Wagyu — burger wagyu premium 100% halal di Tenjin, Fukuoka. Makan di restoran, pesan melalui Uber Eats, dapatkan arah atau telefon untuk membuat tempahan.',
 
-    'a11y.skip': 'تخطي إلى المحتوى',
-    'a11y.home': 'تينجين واغيو — العودة إلى الأعلى',
-    'a11y.primary': 'التنقل الرئيسي',
-    'a11y.lang': 'اختر اللغة',
-    'a11y.openMenu': 'فتح القائمة',
-    'a11y.closeMenu': 'إغلاق القائمة',
-    'a11y.mobile': 'قائمة الموقع',
-    'a11y.hero': 'تينجين واغيو — برجر الواغيو المميز في فوكوكا',
-    'a11y.scroll': 'الانتقال إلى القائمة',
-    'a11y.revTrack': 'آراء الضيوف — مرّر أفقيًا للمزيد',
-    'a11y.prev': 'الرأي السابق',
-    'a11y.next': 'الرأي التالي',
-    'a11y.phone': 'الاتصال بـ +81 92-235-2107',
-    'a11y.ueLogo': 'اطلب من تنجين واغيو عبر أوبر إتس',
-    'a11y.shareFb': 'شارك تنجين واغيو على فيسبوك',
-    'a11y.shareX': 'شارك تنجين واغيو على إكس',
+    'a11y.skip': 'Langkau ke kandungan',
+    'a11y.home': 'Tenjin Wagyu — kembali ke atas',
+    'a11y.primary': 'Navigasi utama',
+    'a11y.lang': 'Pilih bahasa',
+    'a11y.openMenu': 'Buka menu',
+    'a11y.closeMenu': 'Tutup menu',
+    'a11y.mobile': 'Menu laman web',
+    'a11y.hero': 'Tenjin Wagyu — burger wagyu premium di Fukuoka',
+    'a11y.scroll': 'Tatal ke menu',
+    'a11y.revTrack': 'Ulasan tetamu — tatal ke samping untuk lanjutan',
+    'a11y.hoursTrack': 'Gambar restoran — tatal ke samping untuk lanjutan',
+    'a11y.prev': 'Ulasan sebelumnya',
+    'a11y.next': 'Ulasan seterusnya',
+    'a11y.prevPhoto': 'Gambar sebelumnya',
+    'a11y.nextPhoto': 'Gambar seterusnya',
+    'a11y.phone': 'Telefon +81 92-235-2107',
+    'a11y.ueLogo': 'Pesan Tenjin Wagyu di Uber Eats',
+    'a11y.shareFb': 'Kongsi Tenjin Wagyu di Facebook',
+    'a11y.shareX': 'Kongsi Tenjin Wagyu di X',
 
-    'nav.home': 'الرئيسية',
-    'nav.menu': 'القائمة',
-    'nav.about': 'من نحن',
-    'nav.halal': 'حلال',
-    'nav.reviews': 'الآراء',
-    'nav.location': 'الموقع',
-    'nav.hours': 'أوقات العمل',
-    'nav.payments': 'طرق الدفع',
-    'nav.reserve': 'الحجز',
-    'nav.order': 'اطلب',
-    'nav.orderOnline': 'اطلب أونلاين',
+    'nav.home': 'Utama',
+    'nav.menu': 'Menu',
+    'nav.about': 'Tentang kami',
+    'nav.halal': 'Halal',
+    'nav.reviews': 'Ulasan',
+    'nav.location': 'Lokasi',
+    'nav.hours': 'Waktu operasi',
+    'nav.payments': 'Cara bayar',
+    'nav.reserve': 'Tempahan',
+    'nav.order': 'Pesan',
+    'nav.orderOnline': 'Pesan dalam talian',
 
-    'badge.halal': 'حلال 100٪',
+    'badge.halal': '100% Halal',
 
-    'hero.l1': 'برجر لذيذ.',
-    'hero.l2': 'تجربة أروع.',
-    'hero.sub': 'اكتشف مذاق الواغيو في قلب فوكوكا.',
-    'hero.support': 'الجودة والنكهة، وبرجر يستحق أن تعود إليه.',
-    'hero.viewMenu': 'شاهد قائمتنا',
-    'hero.findUs': 'موقعنا',
-    'hero.order': 'اطلب أونلاين',
-    'hero.meta1': 'واغيو مميز · فوكوكا',
-    'hero.meta2': 'في المطعم · توصيل · أوبر إتس',
-    'hero.meta3': 'تنجين، هاكاتا',
-    'hero.scroll': 'مرّر',
+    'hero.l1': 'Burger yang sedap.',
+    'hero.l2': 'Pengalaman yang lebih hebat.',
+    'hero.sub': 'Rasai keenakan wagyu di jantung Fukuoka.',
+    'hero.support': 'Kualiti, rasa dan burger yang berbaloi untuk dikunjungi semula.',
+    'hero.viewMenu': 'Lihat menu kami',
+    'hero.findUs': 'Cari kami',
+    'hero.order': 'Pesan dalam talian',
+    'hero.meta1': 'Wagyu premium · Fukuoka',
+    'hero.meta2': 'Makan di restoran · Penghantaran · Uber Eats',
+    'hero.meta3': 'Tenjin, Hakata',
+    'hero.scroll': 'Tatal',
 
-    'menu.kicker': 'القائمة',
-    'menu.title': 'قائمتنا',
-    'menu.sub': 'اكتشف ما يعجبك.',
-    'menu.copy': 'استكشف قائمتنا واعثر على برجرك المفضل التالي.',
-    'menu.cta': 'عرض القائمة كاملة',
-    'menu.file': 'تينجين واغيو — القائمة الكاملة (PDF)',
-    'menu.openTab': 'فتح في تبويب جديد',
-    'menu.iframeTitle': 'قائمة تنجين واغيو الكاملة',
-    'menu.fallbackTitle': 'تعذّر تضمين القائمة في هذا المتصفح.',
-    'menu.note': 'القائمة هي الوثيقة الرسمية لتينجين واغيو مباشرة من Google Drive — لذا تبقى دائمًا محدّثة.',
-    'menu.order': 'اطلب عبر أوبر إتس',
+    'menu.kicker': 'Menu',
+    'menu.title': 'Menu kami',
+    'menu.sub': 'Cari kegemaran anda.',
+    'menu.copy': 'Lihat menu kami dan temui burger kegemaran anda yang seterusnya.',
+    'menu.cta': 'Lihat menu penuh',
+    'menu.file': 'Tenjin Wagyu — menu penuh (PDF)',
+    'menu.openTab': 'Buka dalam tab baharu',
+    'menu.iframeTitle': 'Menu penuh Tenjin Wagyu',
+    'menu.fallbackTitle': 'Menu tidak dapat dipapar dalam pelayar ini.',
+    'menu.note': 'Menu ini ialah dokumen rasmi Tenjin Wagyu terus dari Google Drive — jadi sentiasa dikemas kini.',
+    'menu.order': 'Pesan di Uber Eats',
 
-    'about.kicker': 'من نحن',
-    'about.title': 'أكثر من مجرد برجر.',
-    'about.p1': 'اكتشف تنجين واغيو، حيث يحتل البرجر الصدارة.',
-    'about.p2': 'نؤمن بأن البرجر الرائع يكمن في التفاصيل — مكوّنات عالية الجودة، نكهة رائعة، وتجربة تستحق العودة لها.',
-    'about.p3': 'سواء كنت تستكشف شوارع تنجين، أو تزور فوكوكا، أو ترغب ببساطة في برجر لذيذ — تنجين واغيو هنا لتجعل توقفك يستحق.',
-    'about.li1': 'واغيو مميز يُشوى عند الطلب',
-    'about.li2': 'حلال 100٪ — الجميع مرحّب بهم',
-    'about.li3': 'في تنجين، هاكاتا — فوكوكا',
+    'about.kicker': 'Tentang kami',
+    'about.title': 'Lebih daripada sekadar burger.',
+    'about.p1': 'Kenali Tenjin Wagyu, tempat burger menjadi tarikan utama.',
+    'about.p2': 'Kami percaya burger yang hebat terletak pada setiap butiran — bahan berkualiti, rasa yang hebat dan pengalaman yang berbaloi untuk dikunjungi semula.',
+    'about.p3': 'Sama ada anda meneroka jalan-jalan di Tenjin, melawat Fukuoka atau sekadar mahukan burger yang enak, Tenjin Wagyu sedia untuk menjadikan singgahan anda berbaloi.',
+    'about.liA5': 'Wagyu gred A5 — penarafan kualiti tertinggi Jepun',
+    'about.li1': 'Wagyu premium, dipanggang apabila dipesan',
+    'about.li2': '100% halal — semua dialu-alukan',
+    'about.li3': 'Di Tenjin, Hakata — Fukuoka',
     'about.stampNum': 'A5',
-    'about.stampLabel': 'واغيو كيوشو · قائمة حلال',
+    'about.stampLabel': 'Wagyu Kyushu · menu halal',
 
-    'halal.kicker': 'للجميع',
-    'halal.title': 'حلال 100٪. في كل قضمة.',
-    'halal.sub': 'استمتع بوجبتك بكل ثقة.',
-    'halal.copy': 'يستقبل تنجين واغيو الجميع للاستمتاع بتجربة برجر لذيذة، بما في ذلك المسافرون المسلمون الذين يستكشفون فوكوكا.',
-    'halal.t1': 'قائمة حلال 100٪',
-    'halal.t2': 'مناسب للمسلمين',
-    'halal.t3': 'مناسب للسياح',
-    'halal.t4': 'English · 日本語 · العربية',
+    'halal.kicker': 'Untuk semua',
+    'halal.title': '100% halal. Setiap gigitan.',
+    'halal.sub': 'Nikmati burger anda dengan penuh yakin.',
+    'halal.copy': 'Tenjin Wagyu mengalu-alukan semua orang untuk menikmati pengalaman burger yang enak, termasuk pelancong Muslim yang meneroka Fukuoka.',
+    'halal.t1': 'Menu 100% halal',
+    'halal.t2': 'Mesra Muslim',
+    'halal.t3': 'Mesra pelancong',
+    'halal.t4': 'English · 日本語 · Bahasa Melayu',
 
-    'seal.num': '100٪',
-    'seal.word': 'حلال',
+    'seal.num': '100%',
+    'seal.word': 'Halal',
 
-    'rev.kicker': 'مراجعات جوجل',
-    'rev.title': 'ما يقوله ضيوفنا.',
-    'rev.sub': 'تجارب حقيقية من زوارنا.',
-    'rev.scoreLabel': 'تقييم جوجل',
-    'rev.count': '163 مراجعة',
-    'rev.cta': 'عرض كل مراجعات جوجل',
+    'rev.kicker': 'Ulasan Google',
+    'rev.title': 'Apa kata tetamu kami.',
+    'rev.sub': 'Pengalaman sebenar daripada pelawat kami.',
+    'rev.scoreLabel': 'Penarafan Google',
+    'rev.count': '163 ulasan',
+    'rev.cta': 'Lihat semua ulasan Google',
 
-    'loc.kicker': 'موقعنا',
-    'loc.title': 'اعثر علينا في تنجين.',
-    'loc.sub': 'وجهتك التالية للبرجر في فوكوكا.',
-    'loc.copy': 'سواء كنت تستكشف المدينة أو تتسوق في تنجين أو تزور فوكوكا، مرّ على تنجين واغيو لبرجرك القادم.',
-    'loc.addressLabel': 'العنوان',
-    'loc.address': '〒812-0044 فوكوكا، حي هاكاتا، تشييو 4-30-8، مبنى EF Park أمام مبنى المحافظة 101',
-    'loc.cta': 'احصل على الاتجاهات',
-    'loc.iframeTitle': 'خريطة تُظهر موقع تنجين واغيو في فوكوكا',
+    'loc.kicker': 'Cari kami',
+    'loc.title': 'Temui kami di Tenjin.',
+    'loc.sub': 'Destinasi burger anda yang seterusnya di Fukuoka.',
+    'loc.copy': 'Sama ada anda meneroka bandar, membeli-belah di Tenjin atau melawat Fukuoka, singgahlah ke Tenjin Wagyu untuk burger anda yang seterusnya.',
+    'loc.addressLabel': 'Alamat',
+    'loc.address': '〒812-0044 Fukuoka, Hakata Ward, Chiyo 4-Chome 30-8, EF Park Kencho-mae 101',
+    'loc.cta': 'Dapatkan arah ke sana',
+    'loc.iframeTitle': 'Peta yang menunjukkan Tenjin Wagyu di Fukuoka',
 
-    'hours.kicker': 'أوقات العمل',
-    'hours.title': 'مواعيد الزيارة.',
-    'hours.sub': 'نتطلع لاستقبالك.',
-    'hours.note': 'قد تتغيّر أوقات المطبخ في العطل الرسمية — يرجى الاتصال مسبقًا إذا كنت قادمًا من بعيد.',
+    'hours.kicker': 'Waktu operasi',
+    'hours.title': 'Bila hendak datang.',
+    'splash.title': 'Selamat datang ke Tenjin Wagyu Burger',
+    'splash.text': 'Terima kasih kerana singgah. Nikmati burger wagyu gred A5 yang dipanggang apabila dipesan, 100% halal, di tengah Tenjin — makan di restoran atau pesan melalui Uber Eats.',
+    'splash.prompt': 'Pilih bahasa anda',
+    'hours.note': 'Waktu dapur mungkin berubah pada hari cuti umum — sila telefon dahulu jika anda datang dari jauh.',
+    'hours.gallery': 'Tenjin Wagyu dalam gambar.',
 
-    'res.kicker': 'الحجوزات',
-    'res.title': 'احجز زيارتك.',
-    'res.sub': 'تخطط لزيارتنا؟ تواصل معنا مباشرة.',
-    'res.cta': 'اتصل للحجز',
-    'res.hint': 'اضغط الرقم لفتح تطبيق الهاتف. يسعدنا مساعدتك بالإنجليزية أو اليابانية أو العربية.',
+    'res.kicker': 'Tempahan',
+    'res.title': 'Tempah lawatan anda.',
+    'res.sub': 'Merancang untuk datang? Hubungi kami terus.',
+    'res.cta': 'Telefon untuk tempah',
+    'res.hint': 'Ketik nombor untuk membuka pemberi panggilan telefon anda. Kami gembira membantu dalam Bahasa Inggeris, 日本語 atau Bahasa Melayu.',
 
-    'pay.kicker': 'طرق الدفع',
-    'pay.title': 'طرق الدفع.',
-    'pay.sub': 'ادفع بالطريقة التي تناسبك.',
-    'pay.cards': 'بطاقات الائتمان',
-    'pay.emoney': 'المحافظ الإلكترونية',
-    'pay.qr': 'الدفع عبر رمز QR',
-    'pay.yes': 'متاح',
-    'pay.no': 'غير متاح',
-    'pay.emoney.meta': 'لا تُقبل بطاقات IC والمحافظ الإلكترونية.',
-    'pay.note': 'طرق الدفع المقبولة في تنجين واغيو. يرجى سؤال موظفينا إذا كان لديك أي استفسار.',
+    'pay.kicker': 'Cara bayar',
+    'pay.title': 'Kaedah pembayaran.',
+    'pay.sub': 'Bayar mengikut cara yang sesuai untuk anda.',
+    'pay.cards': 'Kad kredit',
+    'pay.emoney': 'Wang elektronik',
+    'pay.qr': 'Pembayaran kod QR',
+    'pay.yes': 'Tersedia',
+    'pay.no': 'Tidak tersedia',
+    'pay.emoney.meta': 'Kad IC dan wang elektronik lain tidak diterima.',
+    'pay.note': 'Kaedah pembayaran yang diterima di Tenjin Wagyu. Sila tanya kakitangan kami jika anda ada sebarang persoalan.',
 
-    'ue.kicker': 'التوصيل',
-    'ue.title': 'برجرك المفضل، يصل إلى بابك.',
-    'ue.p1': 'لا تستطيع المجيء إلينا؟',
-    'ue.p2': 'استمتع بتينجين واغيو أينما كنت.',
-    'ue.p3': 'اطلب أونلاين عبر أوبر إتس.',
-    'ue.cta': 'اطلب عبر أوبر إتس',
-    'ue.note': 'يفتح متجر تنجين واغيو على أوبر إتس',
+    'ue.kicker': 'Penghantaran',
+    'ue.title': 'Burger kegemaran anda, dihantar.',
+    'ue.p1': 'Tidak dapat datang kepada kami?',
+    'ue.p2': 'Nikmati Tenjin Wagyu di mana sahaja anda berada.',
+    'ue.p3': 'Pesan dalam talian melalui Uber Eats.',
+    'ue.cta': 'Pesan di Uber Eats',
+    'ue.note': 'Membuka kedai Tenjin Wagyu di Uber Eats',
 
-    'foot.name': 'تينجين واغيو',
-    'foot.tag': 'برجر لذيذ. تجربة لا تُنسى.',
-    'foot.loc': 'فوكوكا، اليابان.',
-    'foot.explore': 'استكشف',
-    'foot.reservation': 'الحجز',
-    'foot.fullMenu': 'القائمة الكاملة (PDF)',
-    'foot.maps': 'خرائط جوجل',
-    'foot.ueats': 'أوبر إتس',
-    'foot.greviews': 'مراجعات جوجل',
-    'foot.share': 'مشاركة',
-    'foot.rights': '© 2026 تنجين واغيو. جميع الحقوق محفوظة.',
-    'foot.made': 'برجر واغيو مميز · تنجين، فوكوكا',
+    'foot.name': 'Tenjin Wagyu',
+    'foot.tag': 'Burger yang sedap. Pengalaman yang diingati.',
+    'foot.loc': 'Fukuoka, Jepun.',
+    'foot.explore': 'Teroka',
+    'foot.reservation': 'Tempahan',
+    'foot.fullMenu': 'Menu penuh (PDF)',
+    'foot.maps': 'Google Maps',
+    'foot.ueats': 'Uber Eats',
+    'foot.greviews': 'Ulasan Google',
+    'foot.share': 'Kongsi',
+    'foot.rights': '© 2026 Tenjin Wagyu. Hak cipta terpelihara.',
+    'foot.made': 'Burger wagyu premium · Tenjin, Fukuoka',
 
-    'day.sat': 'السبت',
-    'day.sun': 'الأحد',
-    'day.mon': 'الاثنين',
-    'day.tue': 'الثلاثاء',
-    'day.wed': 'الأربعاء',
-    'day.thu': 'الخميس',
-    'day.fri': 'الجمعة',
+    'day.sat': 'Sabtu',
+    'day.sun': 'Ahad',
+    'day.mon': 'Isnin',
+    'day.tue': 'Selasa',
+    'day.wed': 'Rabu',
+    'day.thu': 'Khamis',
+    'day.fri': 'Jumaat',
 
-    't.2m': 'قبل شهرين',
-    't.5m': 'قبل 5 أشهر',
-    't.4m': 'قبل 4 أشهر',
-    't.week': 'قبل أسبوع'
+    't.2m': '2 bulan yang lalu',
+    't.5m': '5 bulan yang lalu',
+    't.4m': '4 bulan yang lalu',
+    't.week': 'seminggu yang lalu'
   }
 };
 
@@ -1793,7 +1969,7 @@ function applyLang(lang) {
   currentLang = lang;
 
   document.documentElement.lang = lang;
-  document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+  document.documentElement.dir = 'ltr';
 
   $$('[data-i18n]').forEach(function (el) {
     var k = el.getAttribute('data-i18n');
@@ -1830,7 +2006,7 @@ function applyLang(lang) {
 function updateMap(lang) {
   var f = $('#mapFrame');
   if (!f) return;
-  var hl = (lang === 'ja') ? 'ja' : (lang === 'ar') ? 'ar' : 'en';
+  var hl = (lang === 'ja') ? 'ja' : (lang === 'ms') ? 'ms' : 'en';
   var src = MAP_SRC.replace('hl=en', 'hl=' + hl);
   if (f.getAttribute('src') !== src) f.setAttribute('src', src);
 }
@@ -1920,42 +2096,54 @@ if (burger && mobile) {
 }
 
 /* ==========================================================
-   10. REVIEW CAROUSEL
+   10. CAROUSELS (guest reviews + restaurant photos)
    ========================================================== */
-var track = $('#revTrack');
-var prevBtn = $('#revPrev');
-var nextBtn = $('#revNext');
+function initCarousel(trackId, prevId, nextId, itemSel) {
+  var track = $(trackId);
+  var prevBtn = $(prevId);
+  var nextBtn = $(nextId);
+  if (!track) return null;
 
-function stepSize() {
-  var card = track && track.querySelector('.rcard');
-  if (!card) return 320;
-  var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap || '20') || 20;
-  return card.getBoundingClientRect().width + gap;
-}
-function moveTrack(dir) {
-  if (!track) return;
-  var rtl = document.documentElement.dir === 'rtl';
-  var sign = rtl ? -1 : 1;
-  try { track.scrollBy({ left: sign * stepSize() * dir, behavior: 'smooth' }); }
-  catch (e) { track.scrollLeft += sign * stepSize() * dir; }
-}
-function syncCbtns() {
-  if (!track || !prevBtn || !nextBtn) return;
-  var max = track.scrollWidth - track.clientWidth;
-  var pos = Math.abs(track.scrollLeft);
-  prevBtn.disabled = pos <= 4;
-  nextBtn.disabled = max <= 4 || pos >= max - 4;
-}
-if (track) {
-  if (prevBtn) prevBtn.addEventListener('click', function () { moveTrack(-1); });
-  if (nextBtn) nextBtn.addEventListener('click', function () { moveTrack(1); });
-  track.addEventListener('scroll', syncCbtns, { passive: true });
-  window.addEventListener('resize', syncCbtns);
+  function stepSize() {
+    var card = track.querySelector(itemSel);
+    if (!card) return 320;
+    var cs = getComputedStyle(track);
+    var gap = parseFloat(cs.columnGap || cs.gap || '20') || 20;
+    return card.getBoundingClientRect().width + gap;
+  }
+  function move(dir) {
+    var step = stepSize();
+    try { track.scrollBy({ left: step * dir, behavior: 'smooth' }); }
+    catch (e) { track.scrollLeft += step * dir; }
+  }
+  function sync() {
+    var max = track.scrollWidth - track.clientWidth;
+    var pos = Math.abs(track.scrollLeft);
+    if (prevBtn) prevBtn.disabled = pos <= 4;
+    if (nextBtn) nextBtn.disabled = max <= 4 || pos >= max - 4;
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', function () { move(-1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { move(1); });
+  track.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
   track.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight') { e.preventDefault(); moveTrack(1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); moveTrack(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); move(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); move(-1); }
   });
+
+  sync();
+  return sync;
 }
+
+var syncRev = initCarousel('#revTrack', '#revPrev', '#revNext', '.rcard');
+var syncGal = initCarousel('#galTrack', '#galPrev', '#galNext', '.gslide');
+function syncCarousels() {
+  if (syncRev) syncRev();
+  if (syncGal) syncGal();
+}
+window.addEventListener('load', syncCarousels);
+setTimeout(syncCarousels, 400);
 
 /* ==========================================================
    11. REVEAL ON SCROLL
@@ -1979,7 +2167,7 @@ $$('img').forEach(function (img) {
     if (img.getAttribute('data-failed')) return;
     img.setAttribute('data-failed', '1');
     img.classList.add('img-failed');
-    var logoWrap = img.closest ? img.closest('.nav__logo') : null;
+    var logoWrap = img.closest ? img.closest('.nav__logo, .welcome__logo') : null;
     if (logoWrap) logoWrap.classList.add('img-failed');
   };
   img.addEventListener('error', fail);
@@ -2023,8 +2211,76 @@ try { stored = localStorage.getItem('tw-lang'); } catch (e) {}
 var initial = stored && I18N[stored] ? stored : 'en';
 applyLang(initial);
 
-syncCbtns();
-setTimeout(syncCbtns, 400);
+/* Welcome + language chooser: shown on every visit until a language is picked.
+   ESC or a click on the backdrop dismisses it (keeps the current language). */
+var splash = document.getElementById('splash');
+if (splash) {
+  var splashBtns = Array.prototype.slice.call(splash.querySelectorAll('.splash__lang'));
+  var splashTitle = splash.querySelector('.welcome__title');
+  var splashText = splash.querySelector('.welcome__text');
+  var lastFocus = document.activeElement;
+
+  var markActive = function (lang) {
+    splashBtns.forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-lang') === lang);
+    });
+  };
+  markActive(currentLang);
+
+  /* live preview of the welcome copy while hovering/focusing a language */
+  var preview = function (lang) {
+    var D = I18N[lang] || I18N.en;
+    if (splashTitle && D['splash.title']) splashTitle.textContent = D['splash.title'];
+    if (splashText && D['splash.text']) splashText.textContent = D['splash.text'];
+  };
+  var restore = function () { preview(currentLang); };
+
+  document.documentElement.style.overflow = 'hidden';
+
+  var closeSplash = function (lang) {
+    if (lang) applyLang(lang);
+    splash.classList.add('is-done');
+    splash.setAttribute('aria-hidden', 'true');
+    document.documentElement.style.overflow = '';
+    document.removeEventListener('keydown', onSplashKey, true);
+    window.setTimeout(function () {
+      if (splash.parentNode) splash.parentNode.removeChild(splash);
+    }, 500);
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+  };
+
+  var onSplashKey = function (e) {
+    if (e.key === 'Escape') { e.preventDefault(); closeSplash(null); return; }
+    if (e.key === 'Tab') { /* keep focus inside the dialog */
+      var f = splashBtns;
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      else if (f.indexOf(document.activeElement) === -1) { e.preventDefault(); first.focus(); }
+    }
+  };
+  document.addEventListener('keydown', onSplashKey, true);
+
+  splash.addEventListener('click', function (e) {
+    if (e.target === splash) closeSplash(null); /* backdrop click */
+  });
+
+  splashBtns.forEach(function (b) {
+    var lang = b.getAttribute('data-lang');
+    b.addEventListener('click', function () { closeSplash(lang); });
+    b.addEventListener('mouseenter', function () { preview(lang); });
+    b.addEventListener('mouseleave', restore);
+    b.addEventListener('focus', function () { preview(lang); });
+    b.addEventListener('blur', restore);
+  });
+
+  /* focus the remembered language so Enter picks it immediately */
+  window.setTimeout(function () {
+    var active = splash.querySelector('.splash__lang.is-active') || splashBtns[0];
+    if (active && active.focus) { try { active.focus(); } catch (e) {} }
+  }, 60);
+}
 
 })();
 </script>
